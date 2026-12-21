@@ -1,0 +1,54 @@
+{
+  "case_id": "LAB-012",
+  "profile": "sentinel",
+  "source": "Sentinel export",
+  "complete": true,
+  "rows": {
+    "tables": [
+      {
+        "name": "PrimaryResult",
+        "columns": [
+          {
+            "name": "TimeGenerated",
+            "type": "datetime"
+          },
+          {
+            "name": "ingestion_time()",
+            "type": "datetime"
+          },
+          {
+            "name": "available",
+            "type": "datetime"
+          },
+          {
+            "name": "result",
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "type": "string"
+          }
+        ],
+        "rows": [
+          [
+            "2026-12-01T10:01:00Z",
+            "2026-12-01T10:03:00Z",
+            "2026-12-01T10:08:00Z",
+            "success",
+            "AZ-12"
+          ]
+        ]
+      }
+    ]
+  },
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": "executed,windowEnd,status,alerts,ticket\n2026-12-01T10:05:00Z,2026-12-01T10:05:00Z,ok,0,\n2026-12-01T10:10:00Z,2026-12-01T10:10:00Z,ok,0,",
+  "run_mapping": {
+    "at": "executed",
+    "end": "windowEnd"
+  }
+}

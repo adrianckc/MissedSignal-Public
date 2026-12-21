@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "scope": [
+    {
+      "technique": "T1110.001",
+      "priority": "P1",
+      "profiles": [
+        "qradar",
+        "sentinel",
+        "splunk"
+      ]
+    },
+    {
+      "technique": "T1098.003",
+      "priority": "P2",
+      "profiles": [
+        "generic"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "LAB-01-01",
+      "technique": "T1110.001",
+      "profile": "qradar",
+      "tests": [
+        {
+          "label": "incident",
+          "case": {
+            "case_id": "LAB-01-01-POS",
+            "rule_id": "LAB-01-01",
+            "source": "Synthetic training export",
+            "lookback": 5,
+            "trial": 10,
+            "threshold": 3,
+            "rows": {
+              "events": [
+                {
+                  "id": "E1",
+                  "change_window": "none",
+                  "signal": "login failures",
+                  "available": "2026-12-01T10:08:00Z",
+                  "devicetime": 1796119260000,
+                  "endtime": 1796119265000
+                },
+                {
+                  "id": "E2",
+                  "change_window": "none",
+                  "signal": "login failures",
+                  "available": "2026-12-01T10:08:00Z",
+                  "devicetime": 1796119320000,
+                  "endtime": 1796119325000
+                },
+                {
+                  "id": "E3",
+                  "change_window": "none",
+                  "signal": "login failures",
+                  "available": "2026-12-01T10:08:00Z",
+                  "devicetime": 1796119380000,
+                  "endtime": 1796119385000
+                }
+              ]
+            },
+            "match": {
+              "signal": "login failures"
+            },
+            "complete": true,
+            "runs": [
+              {
+                "at": "2026-12-01T10:05:00Z",
+                "end": "2026-12-01T10:05:00Z",
+                "status": "ok",
+                "alerts": 0
+              },
+              {
+                "at": "2026-12-01T10:10:00Z",
+                "end": "2026-12-01T10:10:00Z",
+                "status": "ok",
+                "alerts": 0
+              }
+            ],
+            "profile": "qradar"
+          }
+        },
+        {
+          "label": "benign",
+          "case": {
+            "case_id": "LAB-01-01-NEG",
+            "rule_id": "LAB-01-01",
+            "source": "Synthetic training export",
+            "lookback": 5,
+            "trial": 10,
+            "threshold": 3,
+            "rows": {
+              "events": [
+                {
+                  "id": "E1",
+                  "change_window": "routine maintenance",
+                  "signal": "login failures",
+                  "available": "2026-12-01T10:01:08Z",
+                  "devicetime": 1796119260000,
+                  "endtime": 1796119265000
+                }
+              ]
+            },
+            "match": {
+              "signal": "login failures"
+            },
+            "complete": true,
+            "runs": [
+              {
+                "at": "2026-12-01T10:05:00Z",
+                "end": "2026-12-01T10:05:00Z",
+                "status": "ok",
+                "alerts": 0
+              },
+              {
+                "at": "2026-12-01T10:10:00Z",
+                "end": "2026-12-01T10:10:00Z",
+                "status": "ok",
+                "alerts": 0
+              }
+            ],
+            "profile": "qradar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "LAB-01-02",
+      "technique": "T1110.001",
+      "profile": "sentinel",
+      "tests": [
+        {
+          "label": "incident",
+          "case": {
+            "case_id": "LAB-01-02-POS",
+            "rule_id": "LAB-01-02",
+            "source": "Synthetic training export",
+            "lookback": 5,
+            "trial": 10,
+            "threshold": 3,
+            "rows": {
+              "tables": [
+                {
+                  "name": "PrimaryResult",
+                  "columns": [
+                    {
+                      "name": "id"
+                    },
+                    {
+                      "name": "change_window"
+                    },
+                    {
+                      "name": "signal"
+                    },
+                    {
+                      "name": "available"
+                    },
+                    {
+                      "name": "TimeGenerated"
+                    },
+                    {
+                      "name": "ingestion_time()"
+                    }
+                  ],
+                  "rows": [
+                    [
+                      "E1",
+                      "none",
+                      "login failures",
+                      "2026-12-01T10:01:08Z",
+                      "2026-12-01T10:01:00Z",
+                      "2026-12-01T10:01:05Z"
+                    ],
+                    [
+                      "E2",
+                      "none",
+                      "login failures",
+                      "2026-12-01T10:02:08Z",
+                      "2026-12-01T10:02:00Z",
+                      "2026-12-01T10:02:05Z"
+                    ],
+                    [
+                      "E3",
+                      "none",
+                      "login failures",
+                      "2026-12-01T10:03:08Z",
+                      "2026-12-01T10:03:00Z",
+                      "2026-12-01T10:03:05Z"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "match": {
+              "signal": "login failures"
+            },
+            "complete": true,
+            "runs": [
+              {
+                "at": "2026-12-01T10:05:00Z",
+                "end": "2026-12-01T10:05:00Z",
+                "status": "ok",
+                "alerts": 1
+              },
+              {
+                "at": "2026-12-01T10:10:00Z",
+                "end": "2026-12-01T10:10:00Z",
+                "status": "ok",
+                "alerts": 0
+              }
+            ],
+            "profile": "sentinel"
+          }
+        },
+        {
+          "label": "benign",
+          "case": {
+            "case_id": "LAB-01-02-NEG",
+            "rule_id": "LAB-01-02",
+            "source": "Synthetic training export",
+            "lookback": 5,
+            "trial": 10,
+            "threshold": 3,
+            "rows": {
+              "tables": [
+                {
+                  "name": "PrimaryResult",
+                  "columns": [
+                    {
+                      "name": "id"
+                    },
+                    {
+                      "name": "change_window"
+                    },
+                    {
+                      "name": "signal"
+                    },
+                    {
+                      "name": "available"
+                    },
+                    {
+                      "name": "TimeGenerated"
+                    },
+                    {
+                      "name": "ingestion_time()"
+                    }
+                  ],
+                  "rows": [
+                    [
+                      "E1",
+                      "routine maintenance",
+                      "login failures",
+                      "2026-12-01T10:01:08Z",
+                      "2026-12-01T10:01:00Z",
+                      "2026-12-01T10:01:05Z"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "match": {
+              "signal": "login failures"
+            },
+            "complete": true,
+            "runs": [
+              {
+                "at": "2026-12-01T10:05:00Z",
+                "end": "2026-12-01T10:05:00Z",
+                "status": "ok",
+                "alerts": 0
+              },
+              {
+                "at": "2026-12-01T10:10:00Z",
+                "end": "2026-12-01T10:10:00Z",
+                "status": "ok",
+                "alerts": 0
+              }
+            ],
+            "profile": "sentinel"
+          }
+        }
+      ]
+    },
+    {
+      "technique": "T1110.001",
+      "id": "Unverified rule",
+      "profile": "splunk",
+      "tests": []
+    }
+  ]
+}

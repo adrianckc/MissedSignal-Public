@@ -1,0 +1,72 @@
+# Deny by default. Only these runtime files belong in the build context.
+**
+!LICENSE
+!NOTICE
+!THIRD_PARTY_NOTICES.md
+!adapters.py
+!app.py
+!assurance.py
+!attack_data/LICENSE.txt
+!attack_data/enterprise.json
+!benchmark.py
+!benchmarks/gates.json
+!benchmarks/rules.json
+!benchmarks/stories.json
+!corpus.py
+!coverage_demo.py
+!coverage_report.css
+!coverage_report.py
+!diagnostics.py
+!doctor.py
+!engine.py
+!examples/01 Late arrival.json
+!examples/02 QRadar visibility.json
+!examples/03 Missing field.json
+!examples/04 Run failure.json
+!examples/05 Suppression.json
+!examples/06 No ticket.json
+!examples/07 Control.json
+!examples/08 Sentinel replay.json
+!examples/09 Elastic replay.json
+!examples/10 Custom gateway replay.json
+!examples/11 QRadar export.json
+!examples/12 Sentinel export.json
+!examples/13 Splunk export.json
+!examples/14 OpenSearch partial.json
+!examples/15 Shared dependency.json
+!examples/16 Counterevidence.json
+!examples/17 Duplicate risk.json
+!lifecycle.py
+!readiness.py
+!report.css
+!reporting.py
+!requirements-pdf.txt
+!requirements.txt
+!rule_checks.py
+!rule_report.css
+!rule_report.py
+!rulebook.py
+!rules/authentication/r001.yml
+!rules/authentication/r002.yml
+!rules/authentication/r003.yml
+!rules/authentication/revisions.json
+!rules/authentication/suite.json
+!rules_api.py
+!samples/portfolio/MissedSignal-v10-interview-en.pdf
+!samples/portfolio/MissedSignal-v10-interview-zh-HK.pdf
+!showcase.py
+!sigma_rules.py
+!stage_exchange.py
+!static/app.css
+!static/app.js
+!static/benchmark.json
+!static/demo.css
+!static/demo.js
+!static/index.html
+!trend_demo.py
+!trend_evidence.py
+!trend_labels.py
+!trend_report.css
+!trend_report.py
+!trends.py
+!trends_api.py

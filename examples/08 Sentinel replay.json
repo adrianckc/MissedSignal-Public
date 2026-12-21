@@ -1,0 +1,41 @@
+{
+  "case_id": "LAB-008",
+  "source": "Sentinel · delayed execution",
+  "profile": "sentinel",
+  "mapping": {},
+  "rows": [
+    {
+      "id": "EN-08",
+      "TimeGenerated": "2026-12-01T10:01:00Z",
+      "ingestion_time": "2026-12-01T10:07:00Z",
+      "available": "2026-12-01T10:08:00Z",
+      "result": "success"
+    }
+  ],
+  "complete": true,
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": [
+    {
+      "end": "2026-12-01T10:05:00Z",
+      "at": "2026-12-01T10:10:00Z",
+      "status": "ok",
+      "alerts": 1
+    },
+    {
+      "end": "2026-12-01T10:10:00Z",
+      "at": "2026-12-01T10:15:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "end": "2026-12-01T10:15:00Z",
+      "at": "2026-12-01T10:20:00Z",
+      "status": "ok",
+      "alerts": 0
+    }
+  ]
+}

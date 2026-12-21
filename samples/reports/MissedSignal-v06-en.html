@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>MissedSignal / Masked</title><style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;color:#142d41;line-height:1.55;font-size:14px}
+body{background:#e8eef2;margin:0}
+nav,main{max-width:900px;margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px;background:#142d41;color:white;position:sticky;top:0;z-index:1}
+nav a{color:#b4f1e6;text-decoration:none}nav label{cursor:pointer;margin-left:auto}
+article{background:white;padding:44px;margin:18px auto;scroll-margin-top:90px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #087c79;padding-bottom:12px;gap:8px}
+header strong{font-size:18px;letter-spacing:-.4px}
+small,header span{color:#336272;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+h1{margin:20px 0 5px;font-size:30px;line-height:1.25;letter-spacing:-.6px}
+h2{font-size:18px;margin:20px 0 7px}h3{font-size:15px;margin:0}
+.lead{font-size:16px;margin:10px 0}p{margin:6px 0}p,td,th,div,code,h2{overflow-wrap:anywhere}
+.meta{color:#476276;font-size:12px;margin:6px 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.tiles div{background:#edf5f6;padding:12px;border-top:3px solid #318e8b}
+.tiles b{display:block;font-size:25px;line-height:1.3}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dbe6eb}
+th{background:#213e54;color:#fff;font-size:11px}
+tr:nth-child(even) td{background:#f5f8fa}
+.box{border-left:4px solid #09857d;background:#edf8f5;padding:12px 15px;margin:12px 0}
+.caution{background:#fff6e6;border-color:#bd6e18}
+.card{padding:10px 13px;margin:8px 0;border:1px solid #cedde4;border-radius:6px}
+.card span{color:#087471;font-weight:600}.card p{font-size:13px}
+:root:has(#compact:checked) .context{display:none}
+code{font-size:11px;font-family:Consolas,monospace}
+@media screen and (max-width:630px){article{padding:17px}.tiles{grid-template-columns:1fr 1fr}td,th{padding:4px;font-size:11px}h1{font-size:24px}nav{gap:8px;font-size:13px}}
+@page{size:A4;margin:15mm 14mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:#fff}nav{display:none}article{padding:0;margin:0;break-before:page}
+ article:first-child{break-before:auto}
+ h1,h2,h3,header{break-after:avoid}
+ .tiles,tr,.card,.box{break-inside:avoid}
+ :root:has(#compact:checked) .context{display:block}
+ .card{padding:8px 11px}
+ #technical{line-height:1.34;font-size:13px}
+ #technical h2{margin:13px 0 4px}
+ #technical p{margin:3px 0}
+ #technical .card{padding:7px 10px;margin:6px 0}
+ #technical .meta{break-after:avoid}
+ td,th{padding:6px}
+ #evidence h2{margin:14px 0 5px}
+ #evidence h3{margin:5px 0 2px}
+ #evidence td,#evidence th{padding:4px 6px;line-height:1.35}
+}
+</style></head><body><nav><a href="#overview">Executive summary</a><a href="#technical">Technical investigation</a><a href="#evidence">Evidence appendix</a><label><input id="compact" type="checkbox"> Compact</label></nav><main><article id="overview"><header><strong>MissedSignal · Synthetic example</strong><span>Masked / HKT / v0.6.0</span></header><h1>Executive summary</h1><p class="meta">Masked case · Generated 2026-12-19 22:50 HKT</p><div class="tiles"><div><small>Rules</small><b>3</b></div><div><small>Runs</small><b>7</b></div><div><small>Findings</small><b>4</b></div><div><small>Shared patterns</small><b>1</b></div></div><p class="lead">Recorded conditions: 1. Reproduced delays: 2. Indicators: 1. Evidence gaps: 0. Disputed: 0.</p><table><thead><tr><th>Rule</th><th>Profile</th><th>Top finding</th><th>Trial</th></tr></thead><tbody><tr><td>R01</td><td>qradar</td><td>Rule execution failed</td><td>Review</td></tr><tr><td>R02</td><td>sentinel</td><td>Late visibility</td><td>Recovered In Replay</td></tr><tr><td>R03</td><td>splunk</td><td>Replay match without recorded alert</td><td>Review</td></tr></tbody></table><h2>Review priorities</h2><ol><li>Review scheduler errors for this execution.</li><li>Compare receipt and visibility times. Replay a longer window.</li><li>Compare actual rule logic, exclusions and alert history.</li></ol><div class="box">First shared pattern: Late visibility · R02, R01. Check the shared component over (2026-12-01 18:00:00, 2026-12-01 18:05:00].</div><div class="box caution">Offline replay only. Shared patterns do not prove an outage. Confirm delivery and business impact separately.</div></article><article id="technical"><header><strong>MissedSignal · Synthetic example</strong><span>Masked / HKT / v0.6.0</span></header><h1>Technical investigation</h1><p class="meta">Masked case · Generated 2026-12-19 22:50 HKT</p><h2>R01 / qradar</h2><p class="meta">Window 5 min · Minimum 1 · Coverage attested · Visibility explicit only</p><div class="card"><h3>#1 Rule execution failed · <span>Recorded</span></h3><p>Run 3 · 2026-12-01 18:15:00 · Alerts 0</p><p class="context">Visible / late / unknown / missing fields: 0 / 0 / 0 / 0</p><p>Review scheduler errors for this execution.</p></div><div class="card"><h3>#2 Late visibility · <span>Reproduced</span></h3><p>Run 1 · 2026-12-01 18:05:00 · Alerts 0</p><p class="context">Visible / late / unknown / missing fields: 0 / 1 / 0 / 0</p><code class="context">R01-E001</code><p>Compare receipt and visibility times. Replay a longer window.</p></div><p>Trial 10 min · Review · Recovered / lost / repeated: 1 / 0 / 0</p><p class="context">Some executions were not confirmed successful.</p><h2>R02 / sentinel</h2><p class="meta">Window 5 min · Minimum 1 · Coverage attested · Visibility explicit only</p><div class="card"><h3>#1 Late visibility · <span>Reproduced</span></h3><p>Run 1 · 2026-12-01 18:05:00 · Alerts 0</p><p class="context">Visible / late / unknown / missing fields: 0 / 1 / 0 / 0</p><code class="context">R02-E001</code><p>Compare receipt and visibility times. Replay a longer window.</p></div><p>Trial 10 min · Recovered In Replay · Recovered / lost / repeated: 1 / 0 / 0</p><h2>R03 / splunk</h2><p class="meta">Window 5 min · Minimum 1 · Coverage attested · Visibility explicit only</p><div class="card"><h3>#1 Replay match without recorded alert · <span>Indicator</span></h3><p>Run 1 · 2026-12-01 18:05:00 · Alerts 0</p><p class="context">Visible / late / unknown / missing fields: 1 / 0 / 0 / 0</p><code class="context">R03-E001</code><p>Limits: Simulated logic may differ from the production rule.</p><p>Compare actual rule logic, exclusions and alert history.</p></div><p>Trial 10 min · Review · Recovered / lost / repeated: 0 / 0 / 1</p><p class="context">More repeated event hits. Check deduplication. Recorded outcomes require separate reconciliation.</p></article><article id="evidence"><header><strong>MissedSignal · Synthetic example</strong><span>Masked / HKT / v0.6.0</span></header><h1>Evidence appendix</h1><p class="meta">Masked case · Generated 2026-12-19 22:50 HKT</p><p>Times use the report zone. Windows exclude the start and include the end.</p><h2>Shared patterns</h2><table><thead><tr><th>Finding</th><th>Rules and run numbers</th><th>Start</th><th>End</th></tr></thead><tbody><tr><td>Late visibility</td><td>R02 #1, R01 #1</td><td>2026-12-01 18:00:00</td><td>2026-12-01 18:05:00</td></tr></tbody></table><h2>R01 / qradar</h2><table><thead><tr><th>Execution</th><th>Window end</th><th>Prediction</th><th>Observed alerts</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>Late Arrival</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>Below Threshold</td><td>0</td></tr><tr><td>2026-12-01 18:15:00</td><td>2026-12-01 18:15:00</td><td>Run Failed</td><td>0</td></tr></tbody></table><h3>Event references</h3><table><thead><tr><th>Ref</th><th>Event</th><th>Receipt</th><th>Searchable</th></tr></thead><tbody><tr><td>R01-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:08:00</td></tr></tbody></table><h2>R02 / sentinel</h2><table><thead><tr><th>Execution</th><th>Window end</th><th>Prediction</th><th>Observed alerts</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>Late Arrival</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>Below Threshold</td><td>0</td></tr></tbody></table><h3>Event references</h3><table><thead><tr><th>Ref</th><th>Event</th><th>Receipt</th><th>Searchable</th></tr></thead><tbody><tr><td>R02-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:08:00</td></tr></tbody></table><h2>R03 / splunk</h2><table><thead><tr><th>Execution</th><th>Window end</th><th>Prediction</th><th>Observed alerts</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>Match</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>Below Threshold</td><td>0</td></tr></tbody></table><h3>Event references</h3><table><thead><tr><th>Ref</th><th>Event</th><th>Receipt</th><th>Searchable</th></tr></thead><tbody><tr><td>R03-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:04:00</td></tr></tbody></table></article></main></body></html>

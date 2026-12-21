@@ -1,0 +1,29 @@
+{
+  "case_id": "LAB-011",
+  "profile": "qradar",
+  "source": "QRadar export",
+  "complete": true,
+  "rows": {
+    "events": [
+      {
+        "devicetime": 1796119260000,
+        "starttime": 1796119320000,
+        "endtime": 1796119380000,
+        "eventcount": 1,
+        "available": "2026-12-01T10:08:00Z",
+        "result": "success",
+        "id": "AR-11"
+      }
+    ]
+  },
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": "executed,windowEnd,status,alerts,ticket\n2026-12-01T10:05:00Z,2026-12-01T10:05:00Z,ok,0,\n2026-12-01T10:10:00Z,2026-12-01T10:10:00Z,ok,0,",
+  "run_mapping": {
+    "at": "executed",
+    "end": "windowEnd"
+  }
+}

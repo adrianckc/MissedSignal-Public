@@ -1,0 +1,58 @@
+[
+  [
+    "Unrecognized access",
+    "incident",
+    "portal",
+    "no",
+    0
+  ],
+  [
+    "Compromised service identity",
+    "incident",
+    "storage",
+    "no",
+    1
+  ],
+  [
+    "Unauthorized privileged use",
+    "incident",
+    "admin",
+    "no",
+    0
+  ],
+  [
+    "Delayed identity alerts",
+    "incident",
+    "vpn",
+    "no",
+    2
+  ],
+  [
+    "New password mistyped",
+    "benign",
+    "portal",
+    "no",
+    0
+  ],
+  [
+    "Stale client credentials",
+    "benign",
+    "storage",
+    "no",
+    1
+  ],
+  [
+    "Approved test window",
+    "benign",
+    "admin",
+    "yes",
+    0
+  ],
+  [
+    "Scheduled health check",
+    "benign",
+    "vpn",
+    "yes",
+    2
+  ]
+]

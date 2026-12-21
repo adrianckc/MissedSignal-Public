@@ -1,0 +1,31 @@
+{
+  "case_id": "LAB-007",
+  "source": "Splunk export",
+  "profile": "splunk",
+  "match": {
+    "outcome": "success"
+  },
+  "mapping": {
+    "outcome": "result"
+  },
+  "rows": [
+    {
+      "id": "S1",
+      "_time": 1796119260,
+      "_indextime": 1796119320,
+      "available": 1796119380,
+      "result": "success"
+    }
+  ],
+  "complete": true,
+  "runs": [
+    {
+      "at": "2026-12-01T10:05:00Z",
+      "end": "2026-12-01T10:05:00Z",
+      "status": "ok",
+      "alerts": 1,
+      "ticket": true
+    }
+  ],
+  "trial": 10
+}

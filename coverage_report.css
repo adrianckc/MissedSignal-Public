@@ -1,0 +1,44 @@
+.audit .key,.audit .formula{font-size:12px;margin:10px 0;color:#375363}
+.audit .profile td:first-child,.audit .profile th:first-child{width:20%;text-align:left}
+.audit .profile td,.audit .profile th,.audit .grid td,.audit .grid th{text-align:center;padding:6px 3px}
+.audit .grid th:first-child,.audit .grid td:first-child{width:35%;text-align:left;padding-left:7px}
+.audit .grid td:not(:first-child){font-weight:bold;border:2px solid white}
+.audit .grid td.passed{color:#035550;background:#cfede6}
+.audit .grid td.failed{color:#8d2a28;background:#ffdfd9}
+.audit .grid td.inconclusive{color:#855000;background:#ffedc4}
+.audit .grid td.untested{color:#1d457e;background:#deebfc}
+.audit .grid td.unmapped{color:#475762;background:#e3eaef}
+.audit .grid td.out{color:#97a3aa;background:white}
+.audit .review th:first-child,.audit .review td:first-child{width:10%}
+.audit .review tr:target td,.audit .advice tr:target td{background:#fff0be}
+.audit .review td:last-child,.audit .review th:last-child{width:22%}
+.audit .review tr,.audit .advice tr{scroll-margin-top:90px}
+.audit td a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.audit .advice th:first-child,.audit .advice td:first-child{width:10%}
+.audit .advice th:nth-child(2),.audit .advice td:nth-child(2){width:16%}
+.audit .matrixwrap{overflow-x:auto}
+.audit .license{margin-top:24px;color:#455567;border-top:1px solid #d4dee2;padding-top:12px;font-size:12px;break-inside:avoid}
+.audit .license pre{white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.45 Arial,sans-serif}
+.audit .license summary{cursor:pointer;font-weight:600}
+@media screen and (max-width:680px){
+ .audit .matrixwrap table{min-width:610px}
+ .audit .profile td,.audit .profile th,.audit .review td,.audit .review th{font-size:10px}
+ .audit .grid :is(td,th):first-child{position:sticky;left:0;width:150px}
+ .audit .grid tr:nth-child(odd) td:first-child{background:white}
+}
+@media print{
+ .audit table{font-size:11.5px;line-height:1.25}
+ .audit th,.audit td{padding:5px 6px}
+ .audit .grid td,.audit .grid th,.audit .profile td,.audit .profile th{padding:5px 3px}
+ .audit .review td{padding:1.25px 5px;line-height:1.1}
+ #queue .meta{margin-bottom:8px}
+ #queue .key{margin:6px 0}
+ .audit .advice td{padding:7px 6px}
+ .audit .matrixwrap{overflow:visible}
+ .audit .license{margin-top:14px;padding-top:7px}
+ .audit .license pre{white-space:normal;font:10px/1.35 Arial,sans-serif}
+ .audit .license::details-content{content-visibility:visible}
+ .audit td a{text-decoration:none}
+ .audit h2{margin-top:13px}
+ .audit .box{font-size:13px;margin:10px 0;padding:9px 12px}
+}

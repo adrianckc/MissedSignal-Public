@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>MissedSignal / 已遮蔽</title><style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;color:#142d41;line-height:1.55;font-size:14px}
+body{background:#e8eef2;margin:0}
+nav,main{max-width:900px;margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px;background:#142d41;color:white;position:sticky;top:0;z-index:1}
+nav a{color:#b4f1e6;text-decoration:none}nav label{cursor:pointer;margin-left:auto}
+article{background:white;padding:44px;margin:18px auto;scroll-margin-top:90px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #087c79;padding-bottom:12px;gap:8px}
+header strong{font-size:18px;letter-spacing:-.4px}
+small,header span{color:#336272;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+h1{margin:20px 0 5px;font-size:30px;line-height:1.25;letter-spacing:-.6px}
+h2{font-size:18px;margin:20px 0 7px}h3{font-size:15px;margin:0}
+.lead{font-size:16px;margin:10px 0}p{margin:6px 0}p,td,th,div,code,h2{overflow-wrap:anywhere}
+.meta{color:#476276;font-size:12px;margin:6px 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.tiles div{background:#edf5f6;padding:12px;border-top:3px solid #318e8b}
+.tiles b{display:block;font-size:25px;line-height:1.3}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dbe6eb}
+th{background:#213e54;color:#fff;font-size:11px}
+tr:nth-child(even) td{background:#f5f8fa}
+.box{border-left:4px solid #09857d;background:#edf8f5;padding:12px 15px;margin:12px 0}
+.caution{background:#fff6e6;border-color:#bd6e18}
+.card{padding:10px 13px;margin:8px 0;border:1px solid #cedde4;border-radius:6px}
+.card span{color:#087471;font-weight:600}.card p{font-size:13px}
+:root:has(#compact:checked) .context{display:none}
+code{font-size:11px;font-family:Consolas,monospace}
+@media screen and (max-width:630px){article{padding:17px}.tiles{grid-template-columns:1fr 1fr}td,th{padding:4px;font-size:11px}h1{font-size:24px}nav{gap:8px;font-size:13px}}
+@page{size:A4;margin:15mm 14mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:#fff}nav{display:none}article{padding:0;margin:0;break-before:page}
+ article:first-child{break-before:auto}
+ h1,h2,h3,header{break-after:avoid}
+ .tiles,tr,.card,.box{break-inside:avoid}
+ :root:has(#compact:checked) .context{display:block}
+ .card{padding:8px 11px}
+ #technical{line-height:1.34;font-size:13px}
+ #technical h2{margin:13px 0 4px}
+ #technical p{margin:3px 0}
+ #technical .card{padding:7px 10px;margin:6px 0}
+ #technical .meta{break-after:avoid}
+ td,th{padding:6px}
+ #evidence h2{margin:14px 0 5px}
+ #evidence h3{margin:5px 0 2px}
+ #evidence td,#evidence th{padding:4px 6px;line-height:1.35}
+}
+</style></head><body><nav><a href="#overview">管理層摘要</a><a href="#technical">技術調查</a><a href="#evidence">證據附錄</a><label><input id="compact" type="checkbox"> 精簡顯示</label></nav><main><article id="overview"><header><strong>MissedSignal · 模擬案例</strong><span>已遮蔽 / HKT / v0.6.0</span></header><h1>管理層摘要</h1><p class="meta">已遮蔽案件 · 產生時間 2026-12-19 22:50 HKT</p><div class="tiles"><div><small>規則</small><b>3</b></div><div><small>執行次數</small><b>7</b></div><div><small>調查發現</small><b>4</b></div><div><small>共同線索</small><b>1</b></div></div><p class="lead">紀錄顯示 1 項異常，重播重現 2 項延遲。另有 1 項線索、0 項證據缺口，0 項解釋存在反證。</p><table><thead><tr><th>規則</th><th>平台</th><th>首要發現</th><th>修復試算</th></tr></thead><tbody><tr><td>R01</td><td>qradar</td><td>規則執行失敗</td><td>需要覆核</td></tr><tr><td>R02</td><td>sentinel</td><td>事件延遲可見</td><td>重播恢復命中</td></tr><tr><td>R03</td><td>splunk</td><td>重播命中但無告警紀錄</td><td>需要覆核</td></tr></tbody></table><h2>建議覆核事項</h2><ol><li>檢查該次排程執行的錯誤紀錄。</li><li>比較接收及可搜尋時間，再以較長回溯時段重播。</li><li>核對實際規則、排除條件及告警歷史。</li></ol><div class="box">首個共同線索為「事件延遲可見」，涉及 R02, R01。請核對共用元件於 (2026-12-01 18:00:00, 2026-12-01 18:05:00] 的狀態。</div><div class="box caution">只反映離線重播結果。共同線索未能證實服務中斷，告警傳送及業務影響仍須另行核實。</div></article><article id="technical"><header><strong>MissedSignal · 模擬案例</strong><span>已遮蔽 / HKT / v0.6.0</span></header><h1>技術調查</h1><p class="meta">已遮蔽案件 · 產生時間 2026-12-19 22:50 HKT</p><h2>R01 / qradar</h2><p class="meta">回溯 5 分鐘 · 門檻 1 · 覆蓋 已聲明完整 · 可搜尋時間 只用明確紀錄</p><div class="card"><h3>#1 規則執行失敗 · <span>已有紀錄</span></h3><p>執行 3 · 2026-12-01 18:15:00 · 告警 0</p><p class="context">可見 / 延遲 / 不明 / 欄位缺失：0 / 0 / 0 / 0</p><p>檢查該次排程執行的錯誤紀錄。</p></div><div class="card"><h3>#2 事件延遲可見 · <span>重播重現</span></h3><p>執行 1 · 2026-12-01 18:05:00 · 告警 0</p><p class="context">可見 / 延遲 / 不明 / 欄位缺失：0 / 1 / 0 / 0</p><code class="context">R01-E001</code><p>比較接收及可搜尋時間，再以較長回溯時段重播。</p></div><p>試算 10 分鐘 · 需要覆核 · 恢復 / 漏失 / 重複：1 / 0 / 0</p><p class="context">部分執行未能確認成功。</p><h2>R02 / sentinel</h2><p class="meta">回溯 5 分鐘 · 門檻 1 · 覆蓋 已聲明完整 · 可搜尋時間 只用明確紀錄</p><div class="card"><h3>#1 事件延遲可見 · <span>重播重現</span></h3><p>執行 1 · 2026-12-01 18:05:00 · 告警 0</p><p class="context">可見 / 延遲 / 不明 / 欄位缺失：0 / 1 / 0 / 0</p><code class="context">R02-E001</code><p>比較接收及可搜尋時間，再以較長回溯時段重播。</p></div><p>試算 10 分鐘 · 重播恢復命中 · 恢復 / 漏失 / 重複：1 / 0 / 0</p><h2>R03 / splunk</h2><p class="meta">回溯 5 分鐘 · 門檻 1 · 覆蓋 已聲明完整 · 可搜尋時間 只用明確紀錄</p><div class="card"><h3>#1 重播命中但無告警紀錄 · <span>線索</span></h3><p>執行 1 · 2026-12-01 18:05:00 · 告警 0</p><p class="context">可見 / 延遲 / 不明 / 欄位缺失：1 / 0 / 0 / 0</p><code class="context">R03-E001</code><p>限制：模擬邏輯可能與實際運作的規則有別。</p><p>核對實際規則、排除條件及告警歷史。</p></div><p>試算 10 分鐘 · 需要覆核 · 恢復 / 漏失 / 重複：0 / 0 / 1</p><p class="context">重複命中次數增加，請核對去重設定。須另行核對實際紀錄與重播結果。</p></article><article id="evidence"><header><strong>MissedSignal · 模擬案例</strong><span>已遮蔽 / HKT / v0.6.0</span></header><h1>證據附錄</h1><p class="meta">已遮蔽案件 · 產生時間 2026-12-19 22:50 HKT</p><p>所有時間以報告時區顯示。查詢時段不包括起點，包括終點。</p><h2>共同線索</h2><table><thead><tr><th>發現</th><th>規則及執行編號</th><th>開始時間</th><th>結束時間</th></tr></thead><tbody><tr><td>事件延遲可見</td><td>R02 #1, R01 #1</td><td>2026-12-01 18:00:00</td><td>2026-12-01 18:05:00</td></tr></tbody></table><h2>R01 / qradar</h2><table><thead><tr><th>執行時間</th><th>時段終點</th><th>重播預測</th><th>實際告警數</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>延遲到達</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>未達門檻</td><td>0</td></tr><tr><td>2026-12-01 18:15:00</td><td>2026-12-01 18:15:00</td><td>執行失敗</td><td>0</td></tr></tbody></table><h3>事件索引</h3><table><thead><tr><th>編號</th><th>事件時間</th><th>接收時間</th><th>可搜尋時間</th></tr></thead><tbody><tr><td>R01-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:08:00</td></tr></tbody></table><h2>R02 / sentinel</h2><table><thead><tr><th>執行時間</th><th>時段終點</th><th>重播預測</th><th>實際告警數</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>延遲到達</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>未達門檻</td><td>0</td></tr></tbody></table><h3>事件索引</h3><table><thead><tr><th>編號</th><th>事件時間</th><th>接收時間</th><th>可搜尋時間</th></tr></thead><tbody><tr><td>R02-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:08:00</td></tr></tbody></table><h2>R03 / splunk</h2><table><thead><tr><th>執行時間</th><th>時段終點</th><th>重播預測</th><th>實際告警數</th></tr></thead><tbody><tr><td>2026-12-01 18:05:00</td><td>2026-12-01 18:05:00</td><td>命中</td><td>0</td></tr><tr><td>2026-12-01 18:10:00</td><td>2026-12-01 18:10:00</td><td>未達門檻</td><td>0</td></tr></tbody></table><h3>事件索引</h3><table><thead><tr><th>編號</th><th>事件時間</th><th>接收時間</th><th>可搜尋時間</th></tr></thead><tbody><tr><td>R03-E001</td><td>2026-12-01 18:01:00</td><td>2026-12-01 18:03:00</td><td>2026-12-01 18:04:00</td></tr></tbody></table></article></main></body></html>

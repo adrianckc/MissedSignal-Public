@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>MissedSignal / SOC engineering monthly review · 2026-11</title><style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;color:#142d41;line-height:1.55;font-size:14px}
+body{background:#e8eef2;margin:0}
+nav,main{max-width:900px;margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px;background:#142d41;color:white;position:sticky;top:0;z-index:1}
+nav a{color:#b4f1e6;text-decoration:none}nav label{cursor:pointer;margin-left:auto}
+article{background:white;padding:44px;margin:18px auto;scroll-margin-top:90px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #087c79;padding-bottom:12px;gap:8px}
+header strong{font-size:18px;letter-spacing:-.4px}
+small,header span{color:#336272;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+h1{margin:20px 0 5px;font-size:30px;line-height:1.25;letter-spacing:-.6px}
+h2{font-size:18px;margin:20px 0 7px}h3{font-size:15px;margin:0}
+.lead{font-size:16px;margin:10px 0}p{margin:6px 0}p,td,th,div,code,h2{overflow-wrap:anywhere}
+.meta{color:#476276;font-size:12px;margin:6px 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.tiles div{background:#edf5f6;padding:12px;border-top:3px solid #318e8b}
+.tiles b{display:block;font-size:25px;line-height:1.3}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dbe6eb}
+th{background:#213e54;color:#fff;font-size:11px}
+tr:nth-child(even) td{background:#f5f8fa}
+.box{border-left:4px solid #09857d;background:#edf8f5;padding:12px 15px;margin:12px 0}
+.caution{background:#fff6e6;border-color:#bd6e18}
+.card{padding:10px 13px;margin:8px 0;border:1px solid #cedde4;border-radius:6px}
+.card span{color:#087471;font-weight:600}.card p{font-size:13px}
+:root:has(#compact:checked) .context{display:none}
+code{font-size:11px;font-family:Consolas,monospace}
+@media screen and (max-width:630px){article{padding:17px}.tiles{grid-template-columns:1fr 1fr}td,th{padding:4px;font-size:11px}h1{font-size:24px}nav{gap:8px;font-size:13px}}
+@page{size:A4;margin:15mm 14mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:#fff}nav{display:none}article{padding:0;margin:0;break-before:page}
+ article:first-child{break-before:auto}
+ h1,h2,h3,header{break-after:avoid}
+ .tiles,tr,.card,.box{break-inside:avoid}
+ :root:has(#compact:checked) .context{display:block}
+ .card{padding:8px 11px}
+ #technical{line-height:1.34;font-size:13px}
+ #technical h2{margin:13px 0 4px}
+ #technical p{margin:3px 0}
+ #technical .card{padding:7px 10px;margin:6px 0}
+ #technical .meta{break-after:avoid}
+ td,th{padding:6px}
+ #evidence h2{margin:14px 0 5px}
+ #evidence h3{margin:5px 0 2px}
+ #evidence td,#evidence th{padding:4px 6px;line-height:1.35}
+}
+.health{display:block;width:100%;height:auto;margin:8px 0 14px;break-inside:avoid}
+.health text{font:12px "Segoe UI","Microsoft JhengHei",sans-serif;text-anchor:middle}
+.health text[font-weight]{font-weight:700}
+.context{font-size:13px;color:#456174;margin-top:10px}
+table{font-variant-numeric:tabular-nums;margin-top:10px}
+.review th:first-child{width:19%}.review th:nth-child(2){width:10%}.review th:nth-child(3){width:31%}
+.recurring th:nth-child(2){width:32%}.recurring th:nth-child(3),.recurring th:nth-child(4){width:12%}
+.delays th:first-child{width:17%}.delays th:nth-child(2),.delays th:last-child{width:9%}
+.delays th:nth-child(4),.delays th:nth-child(6){width:19%}
+.delays td:first-child,.review td:nth-child(2),.periods td:first-child{font-weight:600}
+@media screen and (max-width:640px){
+ article{overflow-x:auto}table{min-width:570px}.health{min-width:430px}nav{font-size:13px}
+}
+@media print {
+ article{font-size:13px;line-height:1.45}
+ h1{font-size:27px;margin-top:15px}h2{font-size:17px;margin:15px 0 5px}
+ .meta{margin-bottom:11px}.tiles{margin:12px 0}.tiles div{padding:10px}
+ .tiles b{font-size:23px}.lead{font-size:15px}.context{font-size:12px}
+ th,td{padding:6px;line-height:1.4}
+ .box{padding:10px 12px}
+ table{break-before:avoid}
+}
+</style></head><body><nav><a href="#monthly">SOC engineering monthly review</a><a href="#work">Rule improvement priorities</a><a href="#latency">Data latency by SIEM</a></nav><main><article id="monthly"><header><strong>MissedSignal</strong><span>Synthetic exercise / 2026-11 HKT / v0.9.0</span></header><h1>SOC engineering monthly review</h1><div class="meta">All profiles · Masked · Last execution per rule case</div><div class="tiles"><div><b>91.7%</b>Detection health</div><div><b>6 / 69</b>Misses / known positives</div><div><b>102 s</b>Search P95</div><div><b>3</b>Recurring signals</div></div><p class="lead">120 cases · 3 unresolved or unlabeled · 10 rules to review</p><h2>Detection health over six months</h2><svg class="health" viewBox="0 0 660 136" role="img" aria-label="Detection health over six months"><path d="M54 25.0H640" stroke="#ccdbe2"/><text x="26" y="29.0">100%</text><path d="M54 103.0H640" stroke="#ccdbe2"/><text x="26" y="107.0">80%</text><path d="M54 64.0H640" stroke="#b6751b" stroke-dasharray="5 5"/><text x="26" y="68.0" fill="#995805">90%</text><text x="96" y="127">2026-06</text><circle cx="96" cy="31.63" r="4" fill="#077d79"/><text x="96" y="21.63" font-weight="bold">98.3%</text><text x="196" y="127">2026-07</text><path d="M96 31.63 L196 34.75" stroke="#077d79" stroke-width="3"/><circle cx="196" cy="34.75" r="4" fill="#077d79"/><text x="196" y="24.75" font-weight="bold">97.5%</text><text x="296" y="127">2026-08</text><path d="M196 34.75 L296 34.75" stroke="#077d79" stroke-width="3"/><circle cx="296" cy="34.75" r="4" fill="#077d79"/><text x="296" y="24.75" font-weight="bold">97.5%</text><text x="396" y="127">2026-09</text><path d="M296 34.75 L396 34.75" stroke="#077d79" stroke-width="3"/><circle cx="396" cy="34.75" r="4" fill="#077d79"/><text x="396" y="24.75" font-weight="bold">97.5%</text><text x="496" y="127">2026-10</text><path d="M396 34.75 L496 37.87" stroke="#077d79" stroke-width="3"/><circle cx="496" cy="37.87" r="4" fill="#077d79"/><text x="496" y="27.869999999999997" font-weight="bold">96.7%</text><text x="596" y="127">2026-11</text><path d="M496 37.87 L596 57.37" stroke="#077d79" stroke-width="3"/><circle cx="596" cy="57.37" r="4" fill="#077d79"/><text x="596" y="47.37" font-weight="bold">91.7%</text></svg><table class="periods"><thead><tr><th>Month</th><th>Cases</th><th>Health</th><th>Misses</th><th>Miss rate</th><th>Noise</th><th>Unknown</th><th>No label</th></tr></thead><tbody><tr><td>2026-06</td><td>120</td><td>98.3%</td><td>1</td><td>1.4%</td><td>1</td><td>0</td><td>0</td></tr><tr><td>2026-07</td><td>120</td><td>97.5%</td><td>1</td><td>1.4%</td><td>1</td><td>1</td><td>0</td></tr><tr><td>2026-08</td><td>120</td><td>97.5%</td><td>2</td><td>2.8%</td><td>0</td><td>1</td><td>0</td></tr><tr><td>2026-09</td><td>120</td><td>97.5%</td><td>2</td><td>2.8%</td><td>1</td><td>0</td><td>0</td></tr><tr><td>2026-10</td><td>120</td><td>96.7%</td><td>4</td><td>5.6%</td><td>0</td><td>0</td><td>0</td></tr><tr><td>2026-11</td><td>120</td><td>91.7%</td><td>6</td><td>8.7%</td><td>1</td><td>3</td><td>0</td></tr></tbody></table><p class="context">Health credits verified successes across all labeled cases. Miss rate uses only expected alerts with known outcomes. A dash means no usable denominator. Changes in sample mix can move both rates.</p><h2>What to check first　P1 3 · P2 3 · P3 4</h2><div class="box"><b>R08 · QRadar · Late visibility</b><p>Compare receipt and visibility times. Replay a longer window.</p></div><p class="context">3 missed cases regained matches in trial replay. Verify actual delivery separately. Results describe the supplied sample only.</p><p class="context">With search visibility delayed by 30 s, 1 of 63 eligible detections would lose every replay match.</p></article><article id="work"><header><strong>MissedSignal</strong><span>Synthetic exercise / 2026-11 HKT / v0.9.0</span></header><h1>Rule improvement priorities</h1><div class="meta">All profiles · Masked · Last execution per rule case</div><p>10 rules need review. 2 have no current flags. Tiers order the work, without estimating business severity.</p><table class="review"><thead><tr><th>Rule</th><th>Tier</th><th>Reasons</th><th>Next check</th></tr></thead><tbody><tr><td>R08 · QRadar</td><td>P1</td><td>Missed alert · Recurring · Below health floor · Over delay budget</td><td>Compare receipt and visibility times. Replay a longer window.</td></tr><tr><td>R09 · Sentinel</td><td>P1</td><td>Missed alert · Recurring · Below health floor</td><td>Review scheduler errors for this execution.</td></tr><tr><td>R10 · Splunk</td><td>P1</td><td>Missed alert · Recurring</td><td>Compare actual rule logic, exclusions and alert history.</td></tr><tr><td>R12 · Wazuh</td><td>P2</td><td>Unexpected alert</td><td>Check the quiet label, alert linkage and intended exclusions.</td></tr><tr><td>R03 · Custom</td><td>P2</td><td>Delay test lost a match</td><td>Replay the affected cases. Check scheduling and overlap before tuning.</td></tr><tr><td>R04 · Elastic</td><td>P2</td><td>Rising delay</td><td>Compare receipt and search delays. Verify the indexing backlog.</td></tr><tr><td>R02 · Chronicle</td><td>P3</td><td>Evidence gaps</td><td>Obtain searchable timestamps and check clock ordering.</td></tr><tr><td>R07 · OpenSearch</td><td>P3</td><td>Evidence gaps</td><td>Check export warnings, missing pages and retention.</td></tr><tr><td>R11 · Sumo Logic</td><td>P3</td><td>Evidence gaps</td><td>Verify the suppression window and its owner.</td></tr><tr><td>R01 · ArcSight</td><td>P3</td><td>Recorded alert without ticket</td><td>Check ticket policy and integration receipts.</td></tr></tbody></table><h2>Recurring signals　2026-09 – 2026-11</h2><table class="recurring"><thead><tr><th>Rule</th><th>Evidence lead</th><th>Cases</th><th>Days</th><th>Last seen</th></tr></thead><tbody><tr><td>R08 · QRadar</td><td>Late visibility</td><td>6</td><td>6</td><td>2026-11-08</td></tr><tr><td>R09 · Sentinel</td><td>Rule execution failed</td><td>3</td><td>3</td><td>2026-11-05</td></tr><tr><td>R10 · Splunk</td><td>Replay match without recorded alert</td><td>3</td><td>3</td><td>2026-11-08</td></tr></tbody></table><div class="box caution">Recurrence requires the same profile, rule and signal on at least 3 distinct days over three months, including this month. These are leads to investigate. Confirm the cause with the original evidence.</div></article><article id="latency"><header><strong>MissedSignal</strong><span>Synthetic exercise / 2026-11 HKT / v0.9.0</span></header><h1>Data latency by SIEM</h1><div class="meta">All profiles · Masked · Last execution per rule case</div><p class="lead">120 in-window rows · 3 searchable after 120 s · 0 reversed clocks excluded</p><table class="delays"><thead><tr><th>Profile</th><th>Rows</th><th>Receipt n</th><th>P50 / P95 (s)</th><th>Search n</th><th>P50 / P95 (s)</th><th>Over</th></tr></thead><tbody><tr><td>QRadar</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>33 / 420</td><td>3</td></tr><tr><td>Sentinel</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Splunk</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Elastic</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>99 / 104</td><td>0</td></tr><tr><td>OpenSearch</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Wazuh</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Chronicle</td><td>10</td><td>10</td><td>9 / 9</td><td>9</td><td>30 / 40</td><td>0</td></tr><tr><td>ArcSight</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Graylog</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Sumo Logic</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Generic</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr><tr><td>Custom</td><td>10</td><td>10</td><td>9 / 9</td><td>10</td><td>30 / 40</td><td>0</td></tr></tbody></table><p class="context">Both delays start at event time. Each row counts once per rule case. Percentiles use nearest rank and explicit timestamps only. A missing clock supplies no sample.</p><h2>Early warnings</h2><table><thead><tr><th>Rule</th><th>Search P95 (s)</th><th>Health</th><th>Warning</th></tr></thead><tbody><tr><td>R08 · QRadar</td><td>420 → 420</td><td>80% → 70%</td><td>Over delay budget</td></tr><tr><td>R03 · Custom</td><td>38 → 40</td><td>100% → 100%</td><td>Delay test lost a match</td></tr><tr><td>R04 · Elastic</td><td>58 → 104</td><td>100% → 100%</td><td>Rising delay</td></tr></tbody></table><div class="box">Per rule, use at least 5 known outcomes or delay samples as applicable. Flag health below 90% or down ≥15 points. Flag search P95 above 120 s or rising ≥30 s to at least 1.5× last month. Skip comparisons across configuration changes or insufficient months.</div><p class="context">With search visibility delayed by 30 s, 1 of 63 eligible detections would lose every replay match. The test holds execution windows fixed and requires explicit timestamps, complete evidence and alert agreement. It does not change recorded outcomes.</p></article></main></body></html>

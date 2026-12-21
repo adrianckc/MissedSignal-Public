@@ -1,0 +1,18 @@
+.diagnostics{overflow-wrap:anywhere}
+.diagnostics button{padding:7px 10px;font-size:14px;max-width:100%;overflow-wrap:anywhere}
+.diagnostics [aria-pressed=true]{background:#173642;border-color:var(--accent)}
+.diagnostics p{margin:7px 0}
+.ruleList,.patterns{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.patterns{max-height:250px;overflow:auto}.patterns section{flex:1 1 340px}
+.patterns button{margin:8px 6px 0 0}
+.causes{display:grid;grid-template-columns:minmax(215px,36%) 1fr;gap:12px}
+.ranks{overflow:auto;max-height:234px}.ranks button{width:100%;text-align:left;margin-bottom:5px}
+.causes section div,.validation div{margin:6px 0}
+.graph{padding:8px;max-height:380px}
+.graph svg{display:block;width:100%;min-width:700px}
+.graph path{stroke:#43586b;stroke-width:2;fill:none}.graph path.lit{stroke:var(--accent)}
+.graph rect{fill:#1c293a;stroke:#43586b}
+.graph text{font:12px Consolas,monospace;fill:#e0eef9}
+.graph [role=button]{cursor:pointer}
+.graph [aria-pressed=true] rect,.graph [role=button]:hover rect{stroke:var(--accent);fill:#173642}
+@media(max-width:680px){.causes{grid-template-columns:1fr}.ranks{max-height:165px}}

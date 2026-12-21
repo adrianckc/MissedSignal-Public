@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>MissedSignal / 偵測規則變更覆核</title><style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;color:#142d41;line-height:1.55;font-size:14px}
+body{background:#e8eef2;margin:0}
+nav,main{max-width:900px;margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px;background:#142d41;color:white;position:sticky;top:0;z-index:1}
+nav a{color:#b4f1e6;text-decoration:none}nav label{cursor:pointer;margin-left:auto}
+article{background:white;padding:44px;margin:18px auto;scroll-margin-top:90px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #087c79;padding-bottom:12px;gap:8px}
+header strong{font-size:18px;letter-spacing:-.4px}
+small,header span{color:#336272;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+h1{margin:20px 0 5px;font-size:30px;line-height:1.25;letter-spacing:-.6px}
+h2{font-size:18px;margin:20px 0 7px}h3{font-size:15px;margin:0}
+.lead{font-size:16px;margin:10px 0}p{margin:6px 0}p,td,th,div,code,h2{overflow-wrap:anywhere}
+.meta{color:#476276;font-size:12px;margin:6px 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.tiles div{background:#edf5f6;padding:12px;border-top:3px solid #318e8b}
+.tiles b{display:block;font-size:25px;line-height:1.3}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dbe6eb}
+th{background:#213e54;color:#fff;font-size:11px}
+tr:nth-child(even) td{background:#f5f8fa}
+.box{border-left:4px solid #09857d;background:#edf8f5;padding:12px 15px;margin:12px 0}
+.caution{background:#fff6e6;border-color:#bd6e18}
+.card{padding:10px 13px;margin:8px 0;border:1px solid #cedde4;border-radius:6px}
+.card span{color:#087471;font-weight:600}.card p{font-size:13px}
+:root:has(#compact:checked) .context{display:none}
+code{font-size:11px;font-family:Consolas,monospace}
+@media screen and (max-width:630px){article{padding:17px}.tiles{grid-template-columns:1fr 1fr}td,th{padding:4px;font-size:11px}h1{font-size:24px}nav{gap:8px;font-size:13px}}
+@page{size:A4;margin:15mm 14mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:#fff}nav{display:none}article{padding:0;margin:0;break-before:page}
+ article:first-child{break-before:auto}
+ h1,h2,h3,header{break-after:avoid}
+ .tiles,tr,.card,.box{break-inside:avoid}
+ :root:has(#compact:checked) .context{display:block}
+ .card{padding:8px 11px}
+ #technical{line-height:1.34;font-size:13px}
+ #technical h2{margin:13px 0 4px}
+ #technical p{margin:3px 0}
+ #technical .card{padding:7px 10px;margin:6px 0}
+ #technical .meta{break-after:avoid}
+ td,th{padding:6px}
+ #evidence h2{margin:14px 0 5px}
+ #evidence h3{margin:5px 0 2px}
+ #evidence td,#evidence th{padding:4px 6px;line-height:1.35}
+}
+.rulebrief li{margin:6px 0}
+.rulebrief .context,.rulebrief .meta{margin-top:10px;color:#415e70;font-size:13px}
+.rulebrief th,.rulebrief td{vertical-align:middle}
+.rulebrief .wide{overflow-x:auto}
+.rulebrief .platforms :is(td,th):first-child{width:19%}
+.rulebrief .platforms :is(td,th):not(:first-child){text-align:center}
+.rulebrief .platforms :is(td,th){padding:6px 3px}
+.rulebrief .platforms tr:last-child td{font-weight:700;background:#e0f3f0}
+.rulebrief .criteria :is(td,th):first-child{width:54%}
+.rulebrief .decisions :is(td,th):last-child{width:27%}
+@media screen and (max-width:690px){
+ .rulebrief .platforms{min-width:590px}
+ .rulebrief .decisions :is(td,th){padding:4px 2px}
+}
+@media print{
+ .rulebrief .wide{overflow:visible}
+ .rulebrief .platforms :is(td,th){padding:5px 3px}
+ .rulebrief .meta,.rulebrief .context{font-size:12px}
+ .rulebrief .criteria :is(td,th){padding:5px 6px}
+ .rulebrief .tiles b{font-size:23px}
+ .rulebrief .tiles small{letter-spacing:.5px}
+}
+</style></head><body><nav><a href="#overview">偵測規則變更覆核</a><a href="#controls">跨平台對照測試</a><a href="#quality">規則質素及版本紀錄</a></nav><main><article class="rulebrief" id="overview"><header><strong>MissedSignal · 模擬演練</strong><span>已遮蔽 / v0.8.0</span></header><h1>偵測規則變更覆核</h1><p class="meta">R2 → R3 · 已批准 · 現行獲批版本 R3 · 2026-12-19 23:36 HKT</p><div class="tiles"><div><small>質素分數 / 100</small><b>100</b></div><div><small>驗證結果</small><b>通過</b></div><div><small>改善</small><b>24</b></div><div><small>退步</small><b>0</b></div></div><div class="box">R2 → R3 · 每版重播 84 次。7 個對照案例各自轉為 12 種格式。同一案例的不同格式不算獨立案例。</div><h2>重播結果</h2><table><thead><tr><th>版本</th><th>異常命中</th><th>漏報</th><th>誤報</th><th>正常無命中</th><th>未能判定</th></tr></thead><tbody><tr><td>R2</td><td>36</td><td>0</td><td>24</td><td>24</td><td>0</td></tr><tr><td>R3</td><td>36</td><td>0</td><td>0</td><td>48</td><td>0</td></tr></tbody></table><h2>變更項目</h2><table><thead><tr><th>回溯時段（分鐘）</th><th>計數門檻</th><th>邏輯變更</th><th>規則資料變更</th></tr></thead><tbody><tr><td>10 → 10</td><td>3 → 3</td><td>2</td><td>1</td></tr></tbody></table><p class="context">畫面比較 R2 → R3。退步檢查以當時最近獲批的版本（R1）為準，切換比較版本不會改變驗證結果。</p><h2>覆核重點</h2><ol><li>按原有標籤及欄位來源，覆核判斷有變的案例。</li><li>另行核實實際排程、欄位對應及告警傳送情況。</li></ol><p class="meta">結果只反映離線重播。即使通過檢查或獲批，亦不能證明已部署、實際防護有效或告警送達。覆核人身份由使用者自行填寫。</p></article><article class="rulebrief" id="controls"><header><strong>MissedSignal · 模擬演練</strong><span>已遮蔽 / v0.8.0</span></header><h1>跨平台對照測試</h1><p class="meta">R2 → R3 · 已批准 · 現行獲批版本 R3 · 2026-12-19 23:36 HKT</p><p>7 個對照案例各自轉為 12 種格式。同一案例的不同格式不算獨立案例。</p><table><thead><tr><th>回溯時段（分鐘）</th><th>計數門檻</th><th>邏輯變更</th><th>規則資料變更</th></tr></thead><tbody><tr><td>10 → 10</td><td>3 → 3</td><td>2</td><td>1</td></tr></tbody></table><h2>按匯出格式劃分的結果</h2><div class="wide"><table class="platforms"><thead><tr><th>格式</th><th>次數</th><th>TP</th><th>FN</th><th>FP</th><th>TN</th><th>?</th><th>改善</th><th>退步</th></tr></thead><tbody><tr><td>QRadar</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Sentinel</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Splunk</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Elastic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>OpenSearch</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Wazuh</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Chronicle</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>ArcSight</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Graylog</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Sumo Logic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Generic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Custom</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>合計</td><td>84</td><td>36 → 36</td><td>0 → 0</td><td>24 → 0</td><td>24 → 48</td><td>0 → 0</td><td>24</td><td>0</td></tr></tbody></table></div><p class="context">TP 為異常命中，FN 為漏報，FP 為誤報，TN 為正常無命中，? 為未能判定。箭嘴左、右分別為變更前及變更後的次數。</p><div class="box">改善代表判斷回復正確。退步代表失去原本正確的判斷或增加重複命中，後者優先計算。即使分類相同，命中時間亦可能有變。</div><p class="meta">結果只反映離線重播。即使通過檢查或獲批，亦不能證明已部署、實際防護有效或告警送達。覆核人身份由使用者自行填寫。</p></article><article class="rulebrief" id="quality"><header><strong>MissedSignal · 模擬演練</strong><span>已遮蔽 / v0.8.0</span></header><h1>規則質素及版本紀錄</h1><p class="meta">R2 → R3 · 已批准 · 現行獲批版本 R3 · 2026-12-19 23:36 HKT</p><div class="box">R3 · 100/100 · 通過。每項 10 分，總分須達 90 分，並通過所有必要檢查。退步檢查基準為 R1。</div><table class="criteria"><thead><tr><th>評分項目</th><th>類別</th><th>分數</th></tr></thead><tbody><tr><td>已記錄偵測目的</td><td>規則資料</td><td>10 / 10</td></tr><tr><td>已記錄可能誤報原因</td><td>規則資料</td><td>10 / 10</td></tr><tr><td>有效 ATT&amp;CK 技術編號</td><td>規則資料</td><td>10 / 10</td></tr><tr><td>已指定嚴重程度</td><td>規則資料</td><td>10 / 10</td></tr><tr><td>狀態為測試或穩定</td><td>必要</td><td>10 / 10</td></tr><tr><td>每種格式均有異常及正常對照</td><td>必要</td><td>10 / 10</td></tr><tr><td>重播證據足夠</td><td>必要</td><td>10 / 10</td></tr><tr><td>所有異常案例均命中</td><td>必要</td><td>10 / 10</td></tr><tr><td>所有正常案例均無命中</td><td>必要</td><td>10 / 10</td></tr><tr><td>相對獲批版本沒有退步</td><td>必要</td><td>10 / 10</td></tr></tbody></table><p class="context">首版沒有先前獲批版本可作退步比較。規則資料檢查只核對有否填寫及指定值是否有效。</p><h2>版本紀錄</h2><table class="decisions"><thead><tr><th>版本</th><th>現時狀態</th><th>分數</th><th>還原自</th><th>最後操作</th></tr></thead><tbody><tr><td>R1</td><td>已被取代</td><td>100</td><td>-</td><td>2026-12-02 10:45</td></tr><tr><td>R2</td><td>已否決</td><td>80</td><td>-</td><td>2026-12-03 10:45</td></tr><tr><td>R3</td><td>已批准</td><td>100</td><td>-</td><td>2026-12-04 10:45</td></tr></tbody></table><p class="meta">報告省略 YAML、欄位值、識別資料、覆核人姓名、備註及原始事件。分享前請覆核時間、平台、設定及統計結果。</p></article></main></body></html>

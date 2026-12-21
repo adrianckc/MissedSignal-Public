@@ -1,0 +1,12 @@
+.bench{max-width:1240px;margin:auto;padding:32px 4%}
+.bench h1,.bench h2{margin:0}.bench section h2{margin:3px 0 12px}
+.bench .bar{gap:14px;margin:12px 0}.bench .bar strong{margin-left:auto;font-size:16px}
+.experiment summary{color:var(--accent)}.experiment input[type=number]{width:92px}
+.bench .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.bench section{padding:18px 22px}.outcomes{display:flex;justify-content:space-between;gap:4px;margin-top:12px}
+.bench .score{display:grid;grid-template-columns:1.6fr 1fr 1fr;align-items:center;font-size:14px;padding:5px 0;gap:6px}
+.score code:last-child{color:var(--accent)}.score code,.score small:not(:first-child){text-align:right}
+.bench .delta{display:grid;grid-template-columns:76px minmax(0,1fr) 30px;align-items:center;width:100%;gap:8px;margin:6px 0}
+.delta progress{width:100%;height:12px;accent-color:#62dacc}.delta[aria-pressed=true]{border-color:var(--accent)}
+.bench td{vertical-align:middle}.bench td code{display:block;font-size:12px}.bench .bar input,.bench .bar select{max-width:100%}
+@media(max-width:760px){.bench .pair{grid-template-columns:1fr}.bench section{padding:14px}.outcomes b{font-size:22px}.bench .bar strong{margin-left:0}.bench td{min-width:116px}}

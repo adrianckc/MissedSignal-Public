@@ -1,0 +1,18 @@
+.investigations{margin:16px 0;overflow-wrap:anywhere}
+.investigations .bar{gap:9px}.investigations button[aria-expanded=true]{border-color:var(--accent);color:var(--accent)}
+.investigations section{margin-top:10px}.investigations section :is(input,select,label,button){max-width:100%}
+.investigations .snapshots{max-height:300px;overflow:auto}
+.investigations p{margin:8px 0 14px}
+.investigations .comparison h2{margin-top:0}.difference{border-top:1px solid var(--line);padding:9px 0}
+.investigations .scroll+.scroll{margin-top:10px}.comparison table{table-layout:fixed;min-width:500px}
+.comparison th{overflow-wrap:anywhere}.comparison td p{font-size:13px}
+.difference strong{font-size:14px;color:var(--accent)}
+.investigations .bar input[type=checkbox]{width:auto;accent-color:var(--accent)}
+.investigations .bar input[name=name]{width:190px}
+.investigations .bar input[name=notes]{flex:1 1 220px}
+.investigations input[type=search]{width:100%}
+.investigations .evidencePair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.evidencePair>div{padding:10px;background:#0c111a;border-radius:6px}
+.evidencePair code{font-size:12px}
+.investigations [role=status]{color:var(--muted);font-size:14px}
+@media(max-width:680px){.investigations .evidencePair{grid-template-columns:minmax(0,1fr)}}

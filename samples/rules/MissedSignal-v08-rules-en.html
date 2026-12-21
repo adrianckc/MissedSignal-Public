@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>MissedSignal / Rule change review</title><style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;color:#142d41;line-height:1.55;font-size:14px}
+body{background:#e8eef2;margin:0}
+nav,main{max-width:900px;margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px;background:#142d41;color:white;position:sticky;top:0;z-index:1}
+nav a{color:#b4f1e6;text-decoration:none}nav label{cursor:pointer;margin-left:auto}
+article{background:white;padding:44px;margin:18px auto;scroll-margin-top:90px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #087c79;padding-bottom:12px;gap:8px}
+header strong{font-size:18px;letter-spacing:-.4px}
+small,header span{color:#336272;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+h1{margin:20px 0 5px;font-size:30px;line-height:1.25;letter-spacing:-.6px}
+h2{font-size:18px;margin:20px 0 7px}h3{font-size:15px;margin:0}
+.lead{font-size:16px;margin:10px 0}p{margin:6px 0}p,td,th,div,code,h2{overflow-wrap:anywhere}
+.meta{color:#476276;font-size:12px;margin:6px 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.tiles div{background:#edf5f6;padding:12px;border-top:3px solid #318e8b}
+.tiles b{display:block;font-size:25px;line-height:1.3}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dbe6eb}
+th{background:#213e54;color:#fff;font-size:11px}
+tr:nth-child(even) td{background:#f5f8fa}
+.box{border-left:4px solid #09857d;background:#edf8f5;padding:12px 15px;margin:12px 0}
+.caution{background:#fff6e6;border-color:#bd6e18}
+.card{padding:10px 13px;margin:8px 0;border:1px solid #cedde4;border-radius:6px}
+.card span{color:#087471;font-weight:600}.card p{font-size:13px}
+:root:has(#compact:checked) .context{display:none}
+code{font-size:11px;font-family:Consolas,monospace}
+@media screen and (max-width:630px){article{padding:17px}.tiles{grid-template-columns:1fr 1fr}td,th{padding:4px;font-size:11px}h1{font-size:24px}nav{gap:8px;font-size:13px}}
+@page{size:A4;margin:15mm 14mm 18mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:#fff}nav{display:none}article{padding:0;margin:0;break-before:page}
+ article:first-child{break-before:auto}
+ h1,h2,h3,header{break-after:avoid}
+ .tiles,tr,.card,.box{break-inside:avoid}
+ :root:has(#compact:checked) .context{display:block}
+ .card{padding:8px 11px}
+ #technical{line-height:1.34;font-size:13px}
+ #technical h2{margin:13px 0 4px}
+ #technical p{margin:3px 0}
+ #technical .card{padding:7px 10px;margin:6px 0}
+ #technical .meta{break-after:avoid}
+ td,th{padding:6px}
+ #evidence h2{margin:14px 0 5px}
+ #evidence h3{margin:5px 0 2px}
+ #evidence td,#evidence th{padding:4px 6px;line-height:1.35}
+}
+.rulebrief li{margin:6px 0}
+.rulebrief .context,.rulebrief .meta{margin-top:10px;color:#415e70;font-size:13px}
+.rulebrief th,.rulebrief td{vertical-align:middle}
+.rulebrief .wide{overflow-x:auto}
+.rulebrief .platforms :is(td,th):first-child{width:19%}
+.rulebrief .platforms :is(td,th):not(:first-child){text-align:center}
+.rulebrief .platforms :is(td,th){padding:6px 3px}
+.rulebrief .platforms tr:last-child td{font-weight:700;background:#e0f3f0}
+.rulebrief .criteria :is(td,th):first-child{width:54%}
+.rulebrief .decisions :is(td,th):last-child{width:27%}
+@media screen and (max-width:690px){
+ .rulebrief .platforms{min-width:590px}
+ .rulebrief .decisions :is(td,th){padding:4px 2px}
+}
+@media print{
+ .rulebrief .wide{overflow:visible}
+ .rulebrief .platforms :is(td,th){padding:5px 3px}
+ .rulebrief .meta,.rulebrief .context{font-size:12px}
+ .rulebrief .criteria :is(td,th){padding:5px 6px}
+ .rulebrief .tiles b{font-size:23px}
+ .rulebrief .tiles small{letter-spacing:.5px}
+}
+</style></head><body><nav><a href="#overview">Rule change review</a><a href="#controls">Cross-SIEM controls</a><a href="#quality">Rule quality and history</a></nav><main><article class="rulebrief" id="overview"><header><strong>MissedSignal · Synthetic exercise</strong><span>Masked / v0.8.0</span></header><h1>Rule change review</h1><p class="meta">R2 → R3 · Approved · Active approval R3 · 2026-12-19 23:36 HKT</p><div class="tiles"><div><small>Quality / 100</small><b>100</b></div><div><small>Checks</small><b>Passed</b></div><div><small>Improved</small><b>24</b></div><div><small>Regressed</small><b>0</b></div></div><div class="box">R2 → R3 · 84 replays per revision. 7 controls encoded across 12 profiles. Repeated encodings of one control are not independent cases.</div><h2>Replay outcomes</h2><table><thead><tr><th>Revision</th><th>Detected</th><th>Missed</th><th>False alarms</th><th>True negatives</th><th>Unknown</th></tr></thead><tbody><tr><td>R2</td><td>36</td><td>0</td><td>24</td><td>24</td><td>0</td></tr><tr><td>R3</td><td>36</td><td>0</td><td>0</td><td>48</td><td>0</td></tr></tbody></table><h2>What changed</h2><table><thead><tr><th>Window (min)</th><th>Count threshold</th><th>Logic edits</th><th>Metadata edits</th></tr></thead><tbody><tr><td>10 → 10</td><td>3 → 3</td><td>2</td><td>1</td></tr></tbody></table><p class="context">The selected comparison is R2 → R3. The regression gate uses the last prior approval (R1). Changing the comparison does not change the gate.</p><h2>Review priorities</h2><ol><li>Recheck changed decisions against the original labels and field provenance.</li><li>Verify the actual scheduler, field mapping and alert delivery separately.</li></ol><p class="meta">Offline replay only. A passing check or approval does not establish live protection, alert delivery or deployment. Actor labels are self-declared.</p></article><article class="rulebrief" id="controls"><header><strong>MissedSignal · Synthetic exercise</strong><span>Masked / v0.8.0</span></header><h1>Cross-SIEM controls</h1><p class="meta">R2 → R3 · Approved · Active approval R3 · 2026-12-19 23:36 HKT</p><p>7 controls encoded across 12 profiles. Repeated encodings of one control are not independent cases.</p><table><thead><tr><th>Window (min)</th><th>Count threshold</th><th>Logic edits</th><th>Metadata edits</th></tr></thead><tbody><tr><td>10 → 10</td><td>3 → 3</td><td>2</td><td>1</td></tr></tbody></table><h2>Results by export profile</h2><div class="wide"><table class="platforms"><thead><tr><th>Profile</th><th>Tests</th><th>TP</th><th>FN</th><th>FP</th><th>TN</th><th>?</th><th>Better</th><th>Worse</th></tr></thead><tbody><tr><td>QRadar</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Sentinel</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Splunk</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Elastic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>OpenSearch</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Wazuh</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Chronicle</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>ArcSight</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Graylog</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Sumo Logic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Generic</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Custom</td><td>7</td><td>3 → 3</td><td>0 → 0</td><td>2 → 0</td><td>2 → 4</td><td>0 → 0</td><td>2</td><td>0</td></tr><tr><td>Total</td><td>84</td><td>36 → 36</td><td>0 → 0</td><td>24 → 0</td><td>24 → 48</td><td>0 → 0</td><td>24</td><td>0</td></tr></tbody></table></div><p class="context">TP = incident detected. FN = missed incident. FP = benign match. TN = benign case rejected. ? = inconclusive. Arrows show earlier and later counts.</p><div class="box">An improvement corrects a decision. A regression loses a correct decision or increases repeated event hits. An increase takes precedence. The same label can still hide a timing change.</div><p class="meta">Offline replay only. A passing check or approval does not establish live protection, alert delivery or deployment. Actor labels are self-declared.</p></article><article class="rulebrief" id="quality"><header><strong>MissedSignal · Synthetic exercise</strong><span>Masked / v0.8.0</span></header><h1>Rule quality and history</h1><p class="meta">R2 → R3 · Approved · Active approval R3 · 2026-12-19 23:36 HKT</p><div class="box">R3 · 100/100 · Passed. Ten points per check. Minimum 90/100 and all required checks must pass. Regression reference: R1.</div><table class="criteria"><thead><tr><th>Criterion</th><th>Policy</th><th>Points</th></tr></thead><tbody><tr><td>Purpose documented</td><td>Documentation</td><td>10 / 10</td></tr><tr><td>Benign explanations documented</td><td>Documentation</td><td>10 / 10</td></tr><tr><td>Active ATT&amp;CK technique</td><td>Documentation</td><td>10 / 10</td></tr><tr><td>Severity assigned</td><td>Documentation</td><td>10 / 10</td></tr><tr><td>Test or stable status</td><td>Required</td><td>10 / 10</td></tr><tr><td>Both labels on every profile</td><td>Required</td><td>10 / 10</td></tr><tr><td>Conclusive replay evidence</td><td>Required</td><td>10 / 10</td></tr><tr><td>All incidents detected</td><td>Required</td><td>10 / 10</td></tr><tr><td>All benign cases rejected</td><td>Required</td><td>10 / 10</td></tr><tr><td>No regressions against approved rule</td><td>Required</td><td>10 / 10</td></tr></tbody></table><p class="context">The initial revision has no previous approval to regress against. Documentation checks evaluate presence and recognized values only.</p><h2>Package history</h2><table class="decisions"><thead><tr><th>Revision</th><th>Current state</th><th>Score</th><th>Restored</th><th>Last action</th></tr></thead><tbody><tr><td>R1</td><td>Superseded</td><td>100</td><td>-</td><td>2026-12-02 10:45</td></tr><tr><td>R2</td><td>Rejected</td><td>80</td><td>-</td><td>2026-12-03 10:45</td></tr><tr><td>R3</td><td>Approved</td><td>100</td><td>-</td><td>2026-12-04 10:45</td></tr></tbody></table><p class="meta">YAML, values, identifiers, reviewer names, notes and input events are withheld. Review the visible times, profiles, settings and aggregate outcomes before sharing.</p></article></main></body></html>

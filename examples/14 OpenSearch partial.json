@@ -1,0 +1,42 @@
+{
+  "case_id": "LAB-014",
+  "profile": "opensearch",
+  "source": "OpenSearch export",
+  "complete": true,
+  "rows": {
+    "timed_out": false,
+    "_shards": {
+      "failed": 0
+    },
+    "hits": {
+      "total": {
+        "value": 2,
+        "relation": "eq"
+      },
+      "hits": [
+        {
+          "_index": "demo",
+          "_id": "14",
+          "_source": {
+            "@timestamp": "2026-12-01T10:01:00Z",
+            "event": {
+              "ingested": "2026-12-01T10:03:00Z"
+            },
+            "available": "2026-12-01T10:08:00Z",
+            "result": "success"
+          }
+        }
+      ]
+    }
+  },
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": "executed,windowEnd,status,alerts,ticket\n2026-12-01T10:05:00Z,2026-12-01T10:05:00Z,ok,0,\n2026-12-01T10:10:00Z,2026-12-01T10:10:00Z,ok,0,",
+  "run_mapping": {
+    "at": "executed",
+    "end": "windowEnd"
+  }
+}

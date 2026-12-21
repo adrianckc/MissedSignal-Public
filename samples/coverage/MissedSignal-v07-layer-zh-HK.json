@@ -1,0 +1,179 @@
+{
+  "name": "MissedSignal · 所有格式 · 模擬演練",
+  "domain": "enterprise-attack",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "description": "離線測試證據。分數為通過檢查的百分比，顏色代表覆核狀態。只評估範圍內的指定技術編號。",
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1110.001",
+      "color": "#ff958a",
+      "comment": "qradar / 失敗 · sentinel / 通過 · splunk / 通過 · elastic / 通過 · opensearch / 失敗 · wazuh / 通過 · chronicle / 證據不足 · arcsight / 通過 · graylog / 通過 · sumo / 未測試 · generic / 未對應 · custom / 通過",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "41/60"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "17"
+        }
+      ],
+      "score": 68.3
+    },
+    {
+      "techniqueID": "T1078.004",
+      "color": "#ff958a",
+      "comment": "qradar / 通過 · sentinel / 失敗 · splunk / 通過 · elastic / 證據不足 · opensearch / 通過 · wazuh / 通過 · chronicle / 未測試 · arcsight / 未對應 · graylog / 證據不足 · sumo / 通過 · generic / 通過 · custom / 未對應",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "39/60"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "20"
+        }
+      ],
+      "score": 65.0
+    },
+    {
+      "techniqueID": "T1098.003",
+      "color": "#ff958a",
+      "comment": "qradar / 未測試 · sentinel / 通過 · splunk / 失敗 · elastic / 未對應 · opensearch / 通過 · wazuh / 證據不足 · chronicle / 通過 · arcsight / 通過 · sumo / 失敗 · generic / 通過 · custom / 未對應",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "34/55"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "19"
+        }
+      ],
+      "score": 61.8
+    },
+    {
+      "techniqueID": "T1621",
+      "color": "#ff958a",
+      "comment": "qradar / 通過 · sentinel / 通過 · splunk / 通過 · elastic / 證據不足 · opensearch / 未測試 · wazuh / 失敗 · chronicle / 未對應 · arcsight / 通過 · graylog / 證據不足 · sumo / 通過 · generic / 通過 · custom / 通過",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "43/60"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "16"
+        }
+      ],
+      "score": 71.7
+    },
+    {
+      "techniqueID": "T1136.003",
+      "color": "#ff958a",
+      "comment": "qradar / 通過 · sentinel / 未測試 · splunk / 通過 · elastic / 通過 · opensearch / 失敗 · wazuh / 通過 · arcsight / 通過 · graylog / 證據不足 · sumo / 通過 · generic / 未對應 · custom / 未測試",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "35/55"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "19"
+        }
+      ],
+      "score": 63.6
+    },
+    {
+      "techniqueID": "T1114.003",
+      "color": "#ff958a",
+      "comment": "qradar / 未對應 · sentinel / 證據不足 · splunk / 通過 · elastic / 未測試 · opensearch / 通過 · chronicle / 通過 · arcsight / 通過 · graylog / 失敗 · sumo / 失敗 · generic / 未對應 · custom / 通過",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "33/55"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "20"
+        }
+      ],
+      "score": 60.0
+    },
+    {
+      "techniqueID": "T1530",
+      "color": "#ff958a",
+      "comment": "qradar / 證據不足 · sentinel / 通過 · splunk / 未對應 · elastic / 通過 · opensearch / 通過 · wazuh / 未測試 · chronicle / 失敗 · arcsight / 通過 · graylog / 未對應 · sumo / 證據不足 · generic / 通過 · custom / 通過",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "37/60"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "22"
+        }
+      ],
+      "score": 61.7
+    },
+    {
+      "techniqueID": "T1486",
+      "color": "#ff958a",
+      "comment": "qradar / 通過 · splunk / 通過 · elastic / 通過 · opensearch / 失敗 · wazuh / 通過 · chronicle / 未測試 · arcsight / 通過 · graylog / 未對應 · sumo / 通過 · generic / 證據不足 · custom / 失敗",
+      "metadata": [
+        {
+          "name": "通過項目",
+          "value": "38/55"
+        },
+        {
+          "name": "未能判定項目",
+          "value": "15"
+        }
+      ],
+      "score": 69.1
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "通過",
+      "color": "#74d4bd"
+    },
+    {
+      "label": "失敗",
+      "color": "#ff958a"
+    },
+    {
+      "label": "證據不足",
+      "color": "#ffd17c"
+    },
+    {
+      "label": "未測試",
+      "color": "#afc9ff"
+    },
+    {
+      "label": "未對應",
+      "color": "#c0cad5"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Enterprise ATT&CK®",
+      "value": "20.1"
+    },
+    {
+      "name": "MITRE license",
+      "value": "License\n-------\nThe MITRE Corporation (MITRE) hereby grants you a non-exclusive, royalty-free license to use ATT&CK® for research,\ndevelopment, and commercial purposes. Any copy you make for such purposes is authorized provided that you reproduce\nMITRE's copyright designation and this license in any such copy.\n\n\"© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.\"\n\nDisclaimers\n-----------\nMITRE does not claim ATT&CK enumerates all possibilities for the types of actions and behaviors documented as part\nof its adversary model and framework of techniques. Using the information contained within ATT&CK to address or cover\nfull categories of techniques will not guarantee full defensive coverage as there may be undisclosed techniques or\nvariations on existing techniques not documented by ATT&CK.\n\nALL DOCUMENTS AND THE INFORMATION CONTAINED THEREIN ARE PROVIDED ON AN \"AS IS\" BASIS AND THE CONTRIBUTOR, THE\nORGANIZATION HE/SHE REPRESENTS OR IS SPONSORED BY (IF ANY), THE MITRE CORPORATION, ITS BOARD OF TRUSTEES, OFFICERS,\nAGENTS, AND EMPLOYEES, DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT\nTHE USE OF THE INFORMATION THEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR\nFITNESS FOR A PARTICULAR PURPOSE.\n"
+    }
+  ]
+}

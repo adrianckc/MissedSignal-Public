@@ -1,0 +1,40 @@
+@page{size:A4;margin:14mm 16mm 16mm}
+*{box-sizing:border-box}
+body{margin:0;background:#e8eef1;color:#18354a;font:15px/1.46 "Segoe UI",Arial,"Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+article{max-width:210mm;background:white;padding:14mm 16mm;margin:16px auto}
+header{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:2px solid #113347;color:#465f70}
+header strong{font-size:22px;color:#113347;letter-spacing:-.6px}
+header span{font-size:13px}
+.label{font-weight:700;letter-spacing:1.5px;color:#00716e;font-size:13px;margin:26px 0 7px}
+h1{font-size:34px;letter-spacing:-.8px;color:#0d293e;line-height:1.15;margin:0 0 10px;text-wrap:balance}
+p{margin:3px 0 0;text-wrap:pretty}
+.deck{font-size:17px;color:#3b5a69;margin:0 0 22px}
+h2{font-size:21px;letter-spacing:-.3px;margin:22px 0 8px;color:#103247}
+.clocks{display:grid;grid-template-columns:repeat(3,1fr);background:#123347;padding:16px 0;color:#fff;margin:16px 0;border-radius:6px}
+.clocks div{padding:0 20px;font-size:14px;border-right:1px solid #537184}
+.clocks div:last-child{border:0}
+.clocks strong{font:700 26px/1.3 Consolas,monospace;display:block;color:#87ece4}
+.clocks div:nth-child(2) strong{color:#ffd28a}
+blockquote{margin:20px 0 24px;padding-left:17px;border-left:4px solid #078579;font-size:18px;line-height:1.55;text-wrap:pretty}
+section{border-top:1px solid #cfdbdf;padding:12px 0;break-inside:avoid}
+section b{font-size:16px;color:#075d61}
+aside{margin-top:17px;padding:15px 18px;background:#e4f5f2;color:#114e53;border-radius:5px;font-size:15px;break-inside:avoid}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:left;font-size:14px}
+td,th{padding:6px 10px;border-bottom:1px solid #d7e1e6}
+th{background:#143549;color:white;font-weight:600}
+.hit{background:#e4f5f2;color:#075853;font-weight:700}
+html:lang(zh-HK) body{line-height:1.62}
+@media print{
+ body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ article{margin:0;padding:0;break-after:page}
+ article:nth-child(2) section{padding:9px 0}
+ article:nth-child(2) h2{margin-top:12px}
+ article:nth-child(2) table{line-height:1.38}
+ article:nth-child(2) aside{margin-top:14px}
+ article:last-child{break-after:auto}
+}
+@media screen and (max-width:660px){
+ article{padding:24px 15px;overflow:auto}h1{font-size:27px}
+ header,.clocks{display:block}.clocks div{border:0;margin-bottom:7px}
+ header span{display:block}td,th{padding:6px 4px;font-size:12px}
+}

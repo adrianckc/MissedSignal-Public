@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "scope": "TRAINING",
+  "records": [
+    {
+      "rule": "LAB-QRADAR-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-qradar-9-00",
+        "rule_id": "LAB-QRADAR-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "events": [
+            {
+              "id": "EVENT-9-0",
+              "available": "2026-09-02T10:08:00+00:00",
+              "activity": "flag",
+              "devicetime": 1788343260000,
+              "endtime": 1788343269000
+            }
+          ]
+        },
+        "runs": [
+          {
+            "at": "2026-09-02T10:05:00+00:00",
+            "end": "2026-09-02T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 0,
+            "ticket": null
+          },
+          {
+            "at": "2026-09-02T10:10:00+00:00",
+            "end": "2026-09-02T10:10:00+00:00",
+            "alerts": 0,
+            "status": "ok"
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "qradar"
+      }
+    },
+    {
+      "rule": "LAB-QRADAR-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-qradar-10-00",
+        "rule_id": "LAB-QRADAR-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "events": [
+            {
+              "id": "EVENT-10-0",
+              "available": "2026-10-02T10:08:00+00:00",
+              "activity": "flag",
+              "devicetime": 1790935260000,
+              "endtime": 1790935269000
+            }
+          ]
+        },
+        "runs": [
+          {
+            "at": "2026-10-02T10:05:00+00:00",
+            "end": "2026-10-02T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 0,
+            "ticket": null
+          },
+          {
+            "at": "2026-10-02T10:10:00+00:00",
+            "end": "2026-10-02T10:10:00+00:00",
+            "alerts": 0,
+            "status": "ok"
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "qradar"
+      }
+    },
+    {
+      "rule": "LAB-QRADAR-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-qradar-11-00",
+        "rule_id": "LAB-QRADAR-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "events": [
+            {
+              "id": "EVENT-11-0",
+              "available": "2026-11-02T10:08:00+00:00",
+              "activity": "flag",
+              "devicetime": 1793613660000,
+              "endtime": 1793613669000
+            }
+          ]
+        },
+        "runs": [
+          {
+            "at": "2026-11-02T10:05:00+00:00",
+            "end": "2026-11-02T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 0,
+            "ticket": null
+          },
+          {
+            "at": "2026-11-02T10:10:00+00:00",
+            "end": "2026-11-02T10:10:00+00:00",
+            "alerts": 0,
+            "status": "ok"
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "qradar"
+      }
+    },
+    {
+      "rule": "LAB-SENTINEL-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-sentinel-11-00",
+        "rule_id": "LAB-SENTINEL-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "tables": [
+            {
+              "name": "PrimaryResult",
+              "columns": [
+                {
+                  "name": "id"
+                },
+                {
+                  "name": "available"
+                },
+                {
+                  "name": "activity"
+                },
+                {
+                  "name": "TimeGenerated"
+                },
+                {
+                  "name": "ingestion_time()"
+                }
+              ],
+              "rows": [
+                [
+                  "EVENT-11-0",
+                  "2026-11-02T10:01:38+00:00",
+                  "flag",
+                  "2026-11-02T10:01:00+00:00",
+                  "2026-11-02T10:01:09+00:00"
+                ]
+              ]
+            }
+          ]
+        },
+        "runs": [
+          {
+            "at": "2026-11-02T10:05:00+00:00",
+            "end": "2026-11-02T10:05:00+00:00",
+            "status": "failed",
+            "alerts": 0,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "sentinel"
+      }
+    },
+    {
+      "rule": "LAB-SPLUNK-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-splunk-11-02",
+        "rule_id": "LAB-SPLUNK-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "preview": false,
+          "fields": [
+            "id",
+            "available",
+            "activity",
+            "_time",
+            "_indextime"
+          ],
+          "rows": [
+            [
+              "EVENT-11-2",
+              "2026-11-08T10:01:34+00:00",
+              "flag",
+              "1794132060",
+              "1794132069"
+            ]
+          ]
+        },
+        "runs": [
+          {
+            "at": "2026-11-08T10:05:00+00:00",
+            "end": "2026-11-08T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 0,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "splunk"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-10-00",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-10-0",
+                  "available": "2026-10-02T10:01:58+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-10-02T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-10-02T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-10-02T10:05:00+00:00",
+            "end": "2026-10-02T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-10-01",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-10-1",
+                  "available": "2026-10-05T10:01:57+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-10-05T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-10-05T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-10-05T10:05:00+00:00",
+            "end": "2026-10-05T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-10-02",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-10-2",
+                  "available": "2026-10-08T10:01:56+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-10-08T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-10-08T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-10-08T10:05:00+00:00",
+            "end": "2026-10-08T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-10-03",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-10-3",
+                  "available": "2026-10-11T10:01:55+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-10-11T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-10-11T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-10-11T10:05:00+00:00",
+            "end": "2026-10-11T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-10-04",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-10-4",
+                  "available": "2026-10-14T10:01:54+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-10-14T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-10-14T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-10-14T10:05:00+00:00",
+            "end": "2026-10-14T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-11-00",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-11-0",
+                  "available": "2026-11-02T10:02:44+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-11-02T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-11-02T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-11-02T10:05:00+00:00",
+            "end": "2026-11-02T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-11-01",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-11-1",
+                  "available": "2026-11-05T10:02:43+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-11-05T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-11-05T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-11-05T10:05:00+00:00",
+            "end": "2026-11-05T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-11-02",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-11-2",
+                  "available": "2026-11-08T10:02:42+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-11-08T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-11-08T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-11-08T10:05:00+00:00",
+            "end": "2026-11-08T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-11-03",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-11-3",
+                  "available": "2026-11-11T10:02:41+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-11-11T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-11-11T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-11-11T10:05:00+00:00",
+            "end": "2026-11-11T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    },
+    {
+      "rule": "LAB-ELASTIC-01",
+      "expected": "alert",
+      "alerts_complete": true,
+      "case": {
+        "case_id": "LAB-elastic-11-04",
+        "rule_id": "LAB-ELASTIC-01",
+        "scope": "TRAINING",
+        "source": "Synthetic identity feed",
+        "rows": {
+          "hits": {
+            "total": {
+              "value": 1,
+              "relation": "eq"
+            },
+            "hits": [
+              {
+                "_source": {
+                  "id": "EVENT-11-4",
+                  "available": "2026-11-14T10:02:40+00:00",
+                  "activity": "flag",
+                  "@timestamp": "2026-11-14T10:01:00+00:00",
+                  "event": {
+                    "ingested": "2026-11-14T10:01:09+00:00"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "runs": [
+          {
+            "at": "2026-11-14T10:05:00+00:00",
+            "end": "2026-11-14T10:05:00+00:00",
+            "status": "ok",
+            "alerts": 1,
+            "ticket": null
+          }
+        ],
+        "lookback": 5,
+        "threshold": 1,
+        "match": {
+          "activity": "flag"
+        },
+        "complete": true,
+        "trial": 10,
+        "profile": "elastic"
+      }
+    }
+  ],
+  "policy": {
+    "min_samples": 5,
+    "health_floor": 90,
+    "drop_points": 15,
+    "latency_seconds": 120,
+    "drift_seconds": 30,
+    "test_seconds": 30,
+    "repeat_days": 3
+  }
+}

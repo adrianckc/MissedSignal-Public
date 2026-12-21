@@ -1,0 +1,164 @@
+.trends{padding:25px 3.5% 54px;overflow-wrap:anywhere;--panel:#111b29;--warm:#ffc275;--error:#ff928e;font-variant-numeric:tabular-nums}
+.trends fieldset{padding:0;margin:0;min-width:0;border:0}
+.trends :focus-visible,.trPicker:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.trends h1,.trends h2,.trends h3,.trends dl,.trends dd,.trends p{margin:0}
+.trends h1{font-size:31px;line-height:1.22;margin-top:5px}
+.trends h2{font-size:18px;letter-spacing:-.3px}
+.trends h3{font-size:15px}
+.trends small{letter-spacing:1.15px;color:var(--accent)}
+.trends :is(p,code,label,summary){font-size:13px}
+.trends p{margin:8px 0;line-height:1.55}
+.trends :is(button,select,input,label){font-size:14px;min-width:0;max-width:100%}
+.trends :is(button,input,select){transition:background-color .15s,border-color .15s,color .15s}
+.trends :is(button,select,input){padding:7px 12px}
+.trends button.primary:hover:not(:disabled){background:#94f1ed;color:#0b1921}
+.trends input,.trends select{color-scheme:dark}
+.trends input::placeholder{color:#92a5be}
+.trends :is(button[aria-expanded=true]:not(.primary),.trRepeat:hover){border-color:var(--accent)}
+.trends :is(.P1,.missed){color:var(--error)}.trends :is(.P2,.noise){color:var(--warm)}
+.trends .P3{color:#a9c1ee}.trends .clear,.trends .detected{color:var(--accent)}
+.trActions,.trLineUp,.trCaption,.trends dl div{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.trLineUp,.trCaption,.trends dl div{justify-content:space-between}
+.trControls{margin:20px 0 14px}
+.trCalendar{display:flex;align-items:stretch;max-width:100%}
+.trCalendar button{font:21px/1.1 "Segoe UI",sans-serif;border-radius:6px 0 0 6px}
+.trCalendar input{border-radius:0;border-inline:none;width:158px;text-align:center}
+.trCalendar button:last-child{border-radius:0 6px 6px 0}
+.trends button.trLink{padding:4px;background:transparent;color:var(--accent);border-color:transparent}
+.trends .trLink:hover{text-decoration:underline}
+.trOverview{background:var(--panel);display:grid;grid-template-columns:minmax(0,2.25fr) minmax(278px,1fr);
+ border-radius:12px;border:1px solid var(--line)}
+.trGraph{min-width:0;padding:0 24px 16px}
+.trMetrics{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.trMetrics button{text-align:left;color:var(--muted);font-size:13px;font-weight:500;border:none;background:none;
+ border-radius:0;line-height:1.4;padding:18px 0 12px;border-bottom:2px solid transparent}
+.trMetrics b{color:#eaf1fb;font-size:30px;line-height:1.25;margin-top:5px;letter-spacing:-.8px;font-weight:600}
+.trMetrics button[aria-pressed=true]{color:var(--accent);border-bottom-color:currentColor}
+.trMetrics button[aria-pressed=true] b{color:var(--accent)}
+.trMetrics button:hover{color:white}
+.trPlot{position:relative;height:139px;margin:39px 0 38px 48px;color:var(--accent)}
+.trPlot svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible}
+.trLine,.trReference{position:absolute;left:0;right:0;border-top:1px solid #293b4c}
+.trReference{border-top:1px dashed #b68b55}
+.trLine span{position:absolute;white-space:nowrap;right:calc(100% + 8px);transform:translateY(-55%);font:12px Consolas,monospace;color:var(--muted)}
+.trends .trPoint{position:absolute;top:0;bottom:0;width:16.6667%;background:none;border:none;border-radius:0;padding:0;color:var(--muted)}
+.trPoint.focused{background:#5ddbe109;color:#e5ffff}
+.trPoint .dot,.trPoint .gap{position:absolute;left:50%;transform:translate(-50%,-50%);width:10px;height:10px}
+.trPoint .dot{border-radius:50%;background:var(--panel);border:2px solid var(--accent)}
+.trPoint.focused .dot{box-shadow:0 0 0 5px #5ddbe125;background:var(--accent)}
+.trPoint span span{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);font:600 13px/1.5 "Segoe UI",sans-serif;
+ white-space:nowrap;text-shadow:0 0 4px #0c111a,0 0 4px #0c111a;color:#e3edf5}
+.trPoint .gap span{bottom:-5px;color:var(--muted)}
+.trPoint.focused span{color:var(--accent)}
+.trMonth{position:absolute;left:0;right:0;top:calc(100% + 7px);font-size:13px}
+.trCaption,.trMix p{font-size:13px;color:var(--muted)}
+.trKey{display:flex;align-items:center;gap:7px}
+.trKey:before{content:"";width:24px;border-bottom:1px dashed #e0aa66}
+.trMix{padding:18px 23px;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.trBar{width:100%;height:7px;border-radius:2px;margin:17px 0;background:var(--line)}
+.trMix dl{flex:1;display:grid;gap:5px}
+.trMix dl div{font-size:14px;line-height:1.65}
+.trMix dt{display:flex;align-items:center;gap:10px;color:#c0ccdc}
+.trMix dt span{display:inline-block;width:8px;height:8px;border-radius:2px}
+.trends dd{font-weight:600}
+.trMix p{border-top:1px solid var(--line);padding-top:10px;margin:13px 0 0;font-size:13px}
+.trends details{margin:9px 0}
+.trMethod p{max-width:920px}
+.trTabs{display:flex;flex-wrap:wrap;gap:6px 24px;border-bottom:1px solid var(--line);margin:7px 0 17px}
+.trTabs button{border:none;background:transparent;border-bottom:2px solid transparent;border-radius:0;
+ padding:9px 0;color:var(--muted);font-weight:600;font-size:15px}
+.trTabs button:hover,.trTabs button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.trSplit{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(330px,1fr);gap:24px;align-items:start}
+.trSplit>div,.trEditGrid>*{min-width:0}
+.trSplit .trActions input{flex:1;min-width:170px}
+.trList,.trScroll{overflow:auto;max-height:740px;scrollbar-color:#465770 var(--panel)}
+.trDelay form{padding:16px 0;margin:15px 0;border-block:1px solid var(--line);gap:16px}
+.trDelay form label{background:none;border:none;padding:0}
+.trDelay input[type=range]{accent-color:var(--accent);flex:1;min-width:200px;margin:0;padding:0}
+.trDelay input[type=number]{width:100px;margin-left:8px}
+.trDelay p{max-width:880px}
+.trList{margin-top:9px}
+.trends .trRow{display:grid;grid-template-columns:38px minmax(0,1fr) minmax(0,1.1fr) 50px 58px;width:100%;align-items:center;gap:10px;
+ background:none;border:none;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:12px;font-size:14px}
+.trends .trHead{color:var(--muted);font-size:12px;padding-block:8px;background:#141e2d;position:sticky;top:0;z-index:1}
+.trRow span:nth-last-child(-n+2){text-align:right}
+.trRow code{display:block;font:12px/1.5 "Segoe UI",sans-serif;margin-top:2px}
+.trRow[aria-pressed=true]{box-shadow:inset 3px 0 0 var(--accent);background:#16303d}
+.trRow:hover{background:#182737}
+.trRow:focus-visible{outline-offset:-2px;position:relative;scroll-margin-top:42px}
+.trBlank{padding:32px 8px;text-align:center}
+.trDetail{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:17px 20px;scroll-margin:12px}
+.trDetail code,.trDetail small{color:var(--muted)}
+.trDetail h2{font-size:21px;margin:2px 0 11px}
+.trAdvice{padding:2px 0 1px 13px;border-left:3px solid var(--accent);margin:8px 0 13px}
+.trAdvice strong{font-size:15px;letter-spacing:0}
+.trAdvice p{margin:3px 0}
+.trCompare{padding:7px 0 5px;border-top:1px solid var(--line);font-size:13px}
+.trCompare div{margin:5px 0}.trCompare dt{color:var(--muted)}
+.trDetail .trLineUp select{font-size:13px;max-width:60%;padding:6px 8px}
+.trDetail>input{width:100%;font-size:13px;margin-top:11px}
+.trRepeat{display:block;color:var(--accent);background:none;margin:9px 0 15px;text-align:left}
+.trEvidence{max-height:455px;overflow:auto}
+.trEvidence details{border-bottom:1px solid var(--line);padding:4px 0;margin:0}
+.trEvidence summary{color:#c8d6e9}
+.trEvidence details[open]{padding-bottom:12px}
+.trends td,.trends th{font-size:13px;vertical-align:middle;padding:10px 8px}
+.trDetail td,.trDetail th{padding:5px 3px;font-size:12px}
+.trPanel{border-block:1px solid var(--line);margin:16px 0;padding:15px 0}
+.trEditGrid{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:16px}
+.trInputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px;margin:12px 0}
+.trends .trInputs label,.trends .trCheck{display:block;padding:0;background:none;border:none;font-size:13px;color:var(--muted);min-width:0}
+.trInputs :is(input,select){display:block;width:100%;margin-top:5px;color:#edf3fb}
+.trInputs input:read-only{color:var(--muted)}
+.trCheck input{accent-color:var(--accent);vertical-align:middle}
+.trends .trPicker{position:relative;padding:7px 12px}
+.trPicker input[type=file]{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.trends p[role=alert]{border-left:3px solid var(--error);padding-left:10px}
+@media(max-width:1070px){
+ .trSplit{gap:14px;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr)}
+ .trends .trRow{gap:6px;grid-template-columns:31px minmax(0,1fr) minmax(0,1fr) 43px 52px;padding:10px 7px;font-size:13px}
+}
+@media(max-width:920px){
+ .trSplit,.trEditGrid{grid-template-columns:minmax(0,1fr)}
+ .trGraph{padding-inline:16px}.trMix{padding-inline:14px}
+ .trOverview{grid-template-columns:minmax(0,1.7fr) minmax(230px,1fr)}
+ .trMetrics button{font-size:12px}.trMetrics b{font-size:25px}
+ .trTabs{gap:5px 15px}.trCaption{font-size:12px}.trPlot{margin-left:38px}
+ .trPoint span span{font-size:12px}.trLine span{font-size:11px}
+ .trScroll table{min-width:720px}.trList{max-height:370px}
+}
+@media(max-width:745px){
+ .trOverview{display:block}
+ .trMix{border-left:0;border-top:1px solid var(--line);padding-block:13px}
+ .trMix dl{grid-template-columns:1fr 1fr;column-gap:22px}
+ .trMix dl div{font-size:13px;gap:3px}.trMix dt{gap:6px}
+ .trMix p{font-size:12px}.trBar{margin:11px 0}
+ .trLineUp{gap:9px}.trTabs button{font-size:13px}
+ .trends h1{font-size:26px}.trends{padding-top:16px}
+ .trControls{margin:14px 0 10px}.trControls code{font-size:12px}
+ .trends :is(button,input,select,.trPicker){font-size:13px;padding:7px 9px}
+ .trends .trTabs button{padding:7px 0}
+ .trends .trMetrics button{font-size:12px;padding:13px 0 10px}
+ .trPlot{height:112px}
+}
+@media(max-width:550px){
+ .trends .trRow{grid-template-columns:27px minmax(0,1fr) 42px 48px;gap:4px 6px;font-size:12px}
+ .trRow span:nth-child(3){grid-column:2/-1;grid-row:2;color:#a2b3c9}.trRow span:nth-child(3) code,.trHead span:nth-child(3){display:none}
+ .trRow span:nth-child(2) code{font-size:11px}.trDetail{padding:13px}
+ .trGraph{padding-inline:11px}.trPlot{margin:32px 0 33px 30px}
+ .trLine span{font-size:10px;right:calc(100% + 4px)}.trPoint span span{font-size:10px}.trMonth{font-size:11px}
+ .trMetrics b{font-size:22px}.trends .trMetrics button{font-size:11px;display:flex;flex-direction:column;justify-content:space-between}
+ .trCaption{font-size:11px;gap:4px}
+ .trMix dl{column-gap:14px}.trMix dt{gap:4px}.trMix dl div{font-size:12px}
+ .trCalendar input{width:139px}.trCalendar button{font-size:18px}
+ .trends .trTabs{display:grid;grid-template-columns:1fr 1fr;gap:3px 12px}
+ .trTabs button{text-align:left}
+ .trDetail table{table-layout:fixed}.trDetail td,.trDetail th{font-size:11px}
+ .trDetail .trLineUp select{max-width:55%}.trInputs{grid-template-columns:1fr 1fr}
+ .trends small{font-size:10px;letter-spacing:.7px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .trPanel,.trDetail{animation:trOpen .18s ease-out}
+ @keyframes trOpen{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(prefers-reduced-motion:reduce){.trends :is(button,input,select){transition:none}}

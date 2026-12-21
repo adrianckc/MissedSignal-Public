@@ -1,0 +1,179 @@
+{
+  "name": "MissedSignal · All profiles · Synthetic exercise",
+  "domain": "enterprise-attack",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "description": "Offline test evidence. Score is the percentage of passed checks. Colors flag review status. Only exact technique IDs in scope are scored.",
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "techniques": [
+    {
+      "techniqueID": "T1110.001",
+      "color": "#ff958a",
+      "comment": "qradar / Failed · sentinel / Passed · splunk / Passed · elastic / Passed · opensearch / Failed · wazuh / Passed · chronicle / Unclear · arcsight / Passed · graylog / Passed · sumo / Untested · generic / Unmapped · custom / Passed",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "41/60"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "17"
+        }
+      ],
+      "score": 68.3
+    },
+    {
+      "techniqueID": "T1078.004",
+      "color": "#ff958a",
+      "comment": "qradar / Passed · sentinel / Failed · splunk / Passed · elastic / Unclear · opensearch / Passed · wazuh / Passed · chronicle / Untested · arcsight / Unmapped · graylog / Unclear · sumo / Passed · generic / Passed · custom / Unmapped",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "39/60"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "20"
+        }
+      ],
+      "score": 65.0
+    },
+    {
+      "techniqueID": "T1098.003",
+      "color": "#ff958a",
+      "comment": "qradar / Untested · sentinel / Passed · splunk / Failed · elastic / Unmapped · opensearch / Passed · wazuh / Unclear · chronicle / Passed · arcsight / Passed · sumo / Failed · generic / Passed · custom / Unmapped",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "34/55"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "19"
+        }
+      ],
+      "score": 61.8
+    },
+    {
+      "techniqueID": "T1621",
+      "color": "#ff958a",
+      "comment": "qradar / Passed · sentinel / Passed · splunk / Passed · elastic / Unclear · opensearch / Untested · wazuh / Failed · chronicle / Unmapped · arcsight / Passed · graylog / Unclear · sumo / Passed · generic / Passed · custom / Passed",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "43/60"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "16"
+        }
+      ],
+      "score": 71.7
+    },
+    {
+      "techniqueID": "T1136.003",
+      "color": "#ff958a",
+      "comment": "qradar / Passed · sentinel / Untested · splunk / Passed · elastic / Passed · opensearch / Failed · wazuh / Passed · arcsight / Passed · graylog / Unclear · sumo / Passed · generic / Unmapped · custom / Untested",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "35/55"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "19"
+        }
+      ],
+      "score": 63.6
+    },
+    {
+      "techniqueID": "T1114.003",
+      "color": "#ff958a",
+      "comment": "qradar / Unmapped · sentinel / Unclear · splunk / Passed · elastic / Untested · opensearch / Passed · chronicle / Passed · arcsight / Passed · graylog / Failed · sumo / Failed · generic / Unmapped · custom / Passed",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "33/55"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "20"
+        }
+      ],
+      "score": 60.0
+    },
+    {
+      "techniqueID": "T1530",
+      "color": "#ff958a",
+      "comment": "qradar / Unclear · sentinel / Passed · splunk / Unmapped · elastic / Passed · opensearch / Passed · wazuh / Untested · chronicle / Failed · arcsight / Passed · graylog / Unmapped · sumo / Unclear · generic / Passed · custom / Passed",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "37/60"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "22"
+        }
+      ],
+      "score": 61.7
+    },
+    {
+      "techniqueID": "T1486",
+      "color": "#ff958a",
+      "comment": "qradar / Passed · splunk / Passed · elastic / Passed · opensearch / Failed · wazuh / Passed · chronicle / Untested · arcsight / Passed · graylog / Unmapped · sumo / Passed · generic / Unclear · custom / Failed",
+      "metadata": [
+        {
+          "name": "Passed checks",
+          "value": "38/55"
+        },
+        {
+          "name": "Unknown checks",
+          "value": "15"
+        }
+      ],
+      "score": 69.1
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "Passed",
+      "color": "#74d4bd"
+    },
+    {
+      "label": "Failed",
+      "color": "#ff958a"
+    },
+    {
+      "label": "Unclear",
+      "color": "#ffd17c"
+    },
+    {
+      "label": "Untested",
+      "color": "#afc9ff"
+    },
+    {
+      "label": "Unmapped",
+      "color": "#c0cad5"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "Enterprise ATT&CK®",
+      "value": "20.1"
+    },
+    {
+      "name": "MITRE license",
+      "value": "License\n-------\nThe MITRE Corporation (MITRE) hereby grants you a non-exclusive, royalty-free license to use ATT&CK® for research,\ndevelopment, and commercial purposes. Any copy you make for such purposes is authorized provided that you reproduce\nMITRE's copyright designation and this license in any such copy.\n\n\"© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.\"\n\nDisclaimers\n-----------\nMITRE does not claim ATT&CK enumerates all possibilities for the types of actions and behaviors documented as part\nof its adversary model and framework of techniques. Using the information contained within ATT&CK to address or cover\nfull categories of techniques will not guarantee full defensive coverage as there may be undisclosed techniques or\nvariations on existing techniques not documented by ATT&CK.\n\nALL DOCUMENTS AND THE INFORMATION CONTAINED THEREIN ARE PROVIDED ON AN \"AS IS\" BASIS AND THE CONTRIBUTOR, THE\nORGANIZATION HE/SHE REPRESENTS OR IS SPONSORED BY (IF ANY), THE MITRE CORPORATION, ITS BOARD OF TRUSTEES, OFFICERS,\nAGENTS, AND EMPLOYEES, DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT\nTHE USE OF THE INFORMATION THEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR\nFITNESS FOR A PARTICULAR PURPOSE.\n"
+    }
+  ]
+}

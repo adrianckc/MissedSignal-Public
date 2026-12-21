@@ -1,0 +1,46 @@
+{
+  "case_id": "LAB-017",
+  "source": "Entra sign-ins",
+  "profile": "generic",
+  "complete": true,
+  "match": {
+    "outcome": "success"
+  },
+  "threshold": 1,
+  "lookback": 5,
+  "trial": 20,
+  "rows": [
+    {
+      "id": "EV-01",
+      "time": "2026-12-01T10:01:00Z",
+      "available": "2026-12-01T10:08:00Z",
+      "outcome": "success"
+    },
+    {
+      "id": "EV-02",
+      "time": "2026-12-01T10:03:00Z",
+      "available": "2026-12-01T10:04:00Z",
+      "outcome": "failure"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-01T10:05:00Z",
+      "end": "2026-12-01T10:05:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "at": "2026-12-01T10:10:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "at": "2026-12-01T10:15:00Z",
+      "end": "2026-12-01T10:15:00Z",
+      "status": "ok",
+      "alerts": 0
+    }
+  ]
+}

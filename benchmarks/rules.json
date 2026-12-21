@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "name": "Sign-in failures v1",
+    "match": {
+      "outcome": "failure"
+    },
+    "threshold": 3,
+    "lookback": 5
+  },
+  "candidate": {
+    "name": "Sign-in failures v2",
+    "match": {
+      "outcome": "failure",
+      "authorized_test": "no"
+    },
+    "threshold": 3,
+    "lookback": 10
+  }
+}

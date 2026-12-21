@@ -1,0 +1,103 @@
+.soc{padding:28px 3.5% 60px;max-width:1440px;margin:auto;color:#e3ecf7;--surface:#111b29;--dim:#8ea4bd}
+.soc h1{margin:3px 0 0;font-size:30px;letter-spacing:-.8px}
+.soc small{font-size:11px;letter-spacing:1.1px}
+.soc h2{margin:0;font-size:19px;line-height:1.3}
+.soc p{font-size:13px;line-height:1.55}
+.soc button,.soc select,.soc input,.soc label{font-size:14px}
+.soc button,.soc input,.soc select{transition:border-color .14s,background-color .14s}
+.soc :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.soc button[aria-expanded=true]:not(.primary){border-color:var(--accent)}
+.socTop,.socLine,.socLegend,.socMarks,.socFilters{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.socTop,.socLine{justify-content:space-between}
+.socTop small,.soc .verified,.soc .pass{color:#61e0cc}
+.socTop small span{white-space:nowrap}
+.soc .bar{gap:10px}
+.socEditor{margin:16px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.socEditor h2{margin-right:auto}
+.socEditor .bar input[type=checkbox]{width:auto;accent-color:var(--accent)}
+.socFields{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.socFields label{background:transparent;padding:0;border:0;color:var(--muted);min-width:0}
+.socFields label :is(input,select){display:block;color:#e3ecf7;max-width:210px;width:100%;margin-top:5px}
+.soc .failed,.soc .fail{color:#ff998f}.soc .inconclusive{color:#f6c375}.soc .untested{color:#9ebcf8}
+.soc .unmapped,.soc .unknown{color:#a5b4c9}
+.socScore{display:grid;grid-template-columns: minmax(173px,19%) minmax(165px,19%) minmax(0,1fr);margin:21px 0 8px;padding:18px 0 13px;border-block:1px solid var(--line)}
+.socScore>div+div{border-left:1px solid var(--line);padding-left:clamp(14px,2vw,30px)}
+.socValue{letter-spacing:-1px;font-size:32px;font-weight:600;line-height:1.35;color:#f4fbff}
+.socValue span{color:var(--dim);font-size:15px;letter-spacing:0}
+.socScore p{margin:0}.socDistribution{align-self:center}
+.socDistribution .socLine span,.socLegend,.socMarks{font-size:13px;color:#b7c7db}
+.socBar{display:flex;gap:2px;height:11px;border-radius:3px;overflow:hidden;margin:13px 0}
+.socBar i,.socLegend i{display:inline-block;background:currentColor}
+.socLegend{justify-content:space-between;gap:7px}.socLegend i{width:8px;height:8px;border-radius:2px;margin-right:5px}
+.socLegend b{display:inline;font-size:13px;color:#e9f2fb}
+.socMethod{margin:0 0 14px;font-size:13px}.socMethod p{max-width:840px}
+.socFilters{margin:12px 0 18px}.socFilters :is(input,select,button){font-size:13px;padding:7px 10px}
+.socFilters input{min-width:190px;flex:0 1 250px;max-width:100%}
+.socFilters code{margin-left:auto;font-size:13px}
+.socDesk{display:grid;grid-template-columns:minmax(0,1fr) minmax(287px,25%);gap:22px;scroll-margin:15px}
+.socDesk>div{min-width:0;scroll-margin:12px}
+.socMatrix{overflow:auto;max-height:555px}
+.socMatrix table{table-layout:fixed;border-collapse:separate;border-spacing:0 3px}
+.socMatrix .techniqueTitle{width:210px}
+.socMatrix :is(th,td){text-align:center;font-size:12px;border:none;padding:0 2px;vertical-align:middle}
+.socMatrix thead th{position:sticky;top:0;z-index:2;background:#0c111a}
+.socMatrix th:first-child{position:sticky;left:0;text-align:left;background:#0c111a;padding:4px 12px 4px 0;z-index:1}
+.socMatrix thead th:first-child{z-index:3}
+.socMatrix tbody th{font-size:13px;color:#e3edf8;font-weight:500;line-height:1.25}
+.socMatrix tbody code{display:block;font-size:11px;color:var(--dim);margin-top:3px}
+.socMatrix td{color:#658099}
+.socMatrix button{display:block;font:600 17px/1 "Segoe UI",sans-serif;width:100%;height:41px;padding:0;background:color-mix(in srgb,currentColor 14%,#0d1520);border:1px solid transparent;border-radius:4px}
+.socMatrix th button{font-size:11px;height:32px;background:transparent}
+.socMatrix button:disabled{opacity:.17}
+.socMatrix button:enabled:hover,.socMatrix button[aria-pressed=true],.socMatrix button:focus-visible{border-color:currentColor;background:color-mix(in srgb,currentColor 28%,#0d1520)}
+.socMatrix button[aria-pressed=true]{box-shadow:inset 0 0 0 1px currentColor}
+.socMarks{margin-top:14px;gap:8px}
+.socMarks button{padding:4px 8px;font-size:12px;background:none;border:1px solid transparent}
+.socMarks button:is([aria-pressed=true],:hover){border-color:currentColor}
+.socMarks span{font-size:12px;color:var(--dim)}
+.socInspector{padding:17px 18px;background:var(--surface);border-top:2px solid #4e9fa7;overflow-wrap:anywhere;max-height:660px;overflow-y:auto}
+.socInspector .socLine{font-size:13px}.socInspector h2{margin:12px 0 2px}
+.socInspector code{font-size:12px}.socInspector dl{margin:16px 0;border-block:1px solid var(--line);padding:10px 0}
+.socInspector dl div{display:flex;justify-content:space-between;font-size:13px;line-height:1.9}
+.socInspector dd{text-transform:capitalize;margin:0}
+.socInspector p{margin:5px 0 9px}
+.socRule{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.socRule strong{font-size:14px;letter-spacing:0}.socRule button{display:flex;flex-wrap:wrap;justify-content:space-between;width:100%;padding:8px 9px;margin-top:8px;text-align:left;font-size:13px}
+.socRule button span:first-child{text-transform:capitalize}
+.socRule button span+span{color:var(--accent)}.socRule button code{width:100%;font-size:10px;margin-top:4px}
+.socQueue{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}
+.socQueue>button:not(.more){padding:11px 9px;display:grid;align-items:center;grid-template-columns:36px 105px 100px 108px 1fr;gap:8px;width:100%;text-align:left;font-size:13px;border:0;border-bottom:1px solid var(--line);background:none;border-radius:0}
+.socQueue button:not(.more):is(:hover,[aria-pressed=true]){background:var(--surface)}
+.socQueue button code{font-size:12px}.socQueue .more{margin-top:16px}
+.soc details pre{white-space:pre-wrap}.socEmpty{padding:48px 0;text-align:center}
+@media(max-width:1119px){
+ .socDesk{grid-template-columns:minmax(0,1fr)}.socInspector{max-height:none}
+ .socRule button{max-width:360px}.socScore{grid-template-columns:171px 155px minmax(0,1fr)}
+}
+@media(max-width:805px){
+ .soc{padding-top:14px}
+ .socScore{grid-template-columns:1fr 1fr;gap:9px 5px;padding:10px 0;margin:12px 0 5px}
+ .socMethod{margin:0 0 6px;font-size:12px}
+ .socBar{margin:8px 0}
+ .socTop{gap:5px}
+ .socTop .bar button{font-size:13px;padding:6px 10px}
+ .socMatrix .techniqueTitle{width:152px}
+ .socMatrix tbody th{font-size:12px}
+ .socFilters :is(select,button,input){padding:6px 7px}
+ .socScore .socDistribution{grid-column:1/-1;border:0;padding:0}
+ .socQueue>button:not(.more){grid-template-columns:28px 86px 1fr auto;gap:5px;font-size:12px;padding:10px 0}
+ .socQueue button span:last-child{grid-column:1/-1}
+ .socMatrix th:first-child{width:155px}.soc h1{font-size:26px}
+ .socTop{align-items:flex-start}.socLegend{justify-content:flex-start;gap:6px 14px}
+ .socFilters{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.socFilters input{min-width:0;width:100%}
+ .socFilters select{min-width:0}.socFilters code{margin-left:0}
+ .socValue{font-size:26px}.socScore p{font-size:12px}
+}
+@media(max-width:490px){
+ main:has(.soc)>header{gap:8px;padding:10px 3%}
+ main:has(.soc)>header :is(button,select){padding:6px 9px;font-size:13px}
+ .soc .socTop small{font-size:10px;letter-spacing:.6px}
+ .socLegend span,.socDistribution .socLine span{font-size:12px}
+ .socFilters input{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.soc *{transition:none}}

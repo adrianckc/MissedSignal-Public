@@ -1,0 +1,22 @@
+.health{display:block;width:100%;height:auto;margin:8px 0 14px;break-inside:avoid}
+.health text{font:12px "Segoe UI","Microsoft JhengHei",sans-serif;text-anchor:middle}
+.health text[font-weight]{font-weight:700}
+.context{font-size:13px;color:#456174;margin-top:10px}
+table{font-variant-numeric:tabular-nums;margin-top:10px}
+.review th:first-child{width:19%}.review th:nth-child(2){width:10%}.review th:nth-child(3){width:31%}
+.recurring th:nth-child(2){width:32%}.recurring th:nth-child(3),.recurring th:nth-child(4){width:12%}
+.delays th:first-child{width:17%}.delays th:nth-child(2),.delays th:last-child{width:9%}
+.delays th:nth-child(4),.delays th:nth-child(6){width:19%}
+.delays td:first-child,.review td:nth-child(2),.periods td:first-child{font-weight:600}
+@media screen and (max-width:640px){
+ article{overflow-x:auto}table{min-width:570px}.health{min-width:430px}nav{font-size:13px}
+}
+@media print {
+ article{font-size:13px;line-height:1.45}
+ h1{font-size:27px;margin-top:15px}h2{font-size:17px;margin:15px 0 5px}
+ .meta{margin-bottom:11px}.tiles{margin:12px 0}.tiles div{padding:10px}
+ .tiles b{font-size:23px}.lead{font-size:15px}.context{font-size:12px}
+ th,td{padding:6px;line-height:1.4}
+ .box{padding:10px 12px}
+ table{break-before:avoid}
+}

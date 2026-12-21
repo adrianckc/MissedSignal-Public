@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "suite": {
+    "mode": "portable",
+    "logsource": {
+      "category": "authentication"
+    },
+    "profiles": [
+      "qradar",
+      "sentinel",
+      "splunk",
+      "elastic",
+      "opensearch",
+      "wazuh",
+      "chronicle",
+      "arcsight",
+      "graylog",
+      "sumo",
+      "generic",
+      "custom"
+    ],
+    "tests": [
+      {
+        "label": "incident",
+        "case": {
+          "case_id": "S1-3-060",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:14:00+00:00",
+              "ingested": "2026-12-01T10:14:03+00:00",
+              "available": "2026-12-01T10:14:05+00:00",
+              "app": "portal",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:19+00:00",
+              "ingested": "2026-12-01T10:14:22+00:00",
+              "available": "2026-12-01T10:14:24+00:00",
+              "app": "portal",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:28+00:00",
+              "ingested": "2026-12-01T10:14:31+00:00",
+              "available": "2026-12-01T10:14:33+00:00",
+              "app": "portal",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "portal",
+              "outcome": "success",
+              "authorized_test": "no"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "incident",
+        "case": {
+          "case_id": "S2-5-300",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:10:00+00:00",
+              "ingested": "2026-12-01T10:10:03+00:00",
+              "available": "2026-12-01T10:10:05+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:19+00:00",
+              "ingested": "2026-12-01T10:14:22+00:00",
+              "available": "2026-12-01T10:14:24+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:28+00:00",
+              "ingested": "2026-12-01T10:14:31+00:00",
+              "available": "2026-12-01T10:14:33+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E3",
+              "time": "2026-12-01T10:14:37+00:00",
+              "ingested": "2026-12-01T10:14:40+00:00",
+              "available": "2026-12-01T10:14:42+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E4",
+              "time": "2026-12-01T10:14:46+00:00",
+              "ingested": "2026-12-01T10:14:49+00:00",
+              "available": "2026-12-01T10:15:05+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "storage",
+              "outcome": "success",
+              "authorized_test": "no"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "incident",
+        "case": {
+          "case_id": "S3-4-420",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:08:00+00:00",
+              "ingested": "2026-12-01T10:08:03+00:00",
+              "available": "2026-12-01T10:08:05+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:19+00:00",
+              "ingested": "2026-12-01T10:14:22+00:00",
+              "available": "2026-12-01T10:14:24+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:28+00:00",
+              "ingested": "2026-12-01T10:14:31+00:00",
+              "available": "2026-12-01T10:14:33+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E3",
+              "time": "2026-12-01T10:14:37+00:00",
+              "ingested": "2026-12-01T10:14:40+00:00",
+              "available": "2026-12-01T10:14:42+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "admin",
+              "outcome": "success",
+              "authorized_test": "no"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "benign",
+        "case": {
+          "case_id": "S5-2-060",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:14:00+00:00",
+              "ingested": "2026-12-01T10:14:03+00:00",
+              "available": "2026-12-01T10:14:05+00:00",
+              "app": "portal",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:13+00:00",
+              "ingested": "2026-12-01T10:14:16+00:00",
+              "available": "2026-12-01T10:14:18+00:00",
+              "app": "portal",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "portal",
+              "outcome": "success",
+              "authorized_test": "no"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "benign",
+        "case": {
+          "case_id": "S6-3-060",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:14:00+00:00",
+              "ingested": "2026-12-01T10:14:03+00:00",
+              "available": "2026-12-01T10:14:05+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:06+00:00",
+              "ingested": "2026-12-01T10:14:09+00:00",
+              "available": "2026-12-01T10:14:11+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:12+00:00",
+              "ingested": "2026-12-01T10:14:15+00:00",
+              "available": "2026-12-01T10:15:03+00:00",
+              "app": "storage",
+              "outcome": "failure",
+              "authorized_test": "no"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "storage",
+              "outcome": "success",
+              "authorized_test": "no"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "benign",
+        "case": {
+          "case_id": "S7-3-300",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:10:00+00:00",
+              "ingested": "2026-12-01T10:10:03+00:00",
+              "available": "2026-12-01T10:10:05+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:19+00:00",
+              "ingested": "2026-12-01T10:14:22+00:00",
+              "available": "2026-12-01T10:14:24+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:28+00:00",
+              "ingested": "2026-12-01T10:14:31+00:00",
+              "available": "2026-12-01T10:14:33+00:00",
+              "app": "admin",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "admin",
+              "outcome": "success",
+              "authorized_test": "yes"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      },
+      {
+        "label": "benign",
+        "case": {
+          "case_id": "S8-5-420",
+          "source": "Synthetic authentication",
+          "rows": [
+            {
+              "id": "E0",
+              "time": "2026-12-01T10:08:00+00:00",
+              "ingested": "2026-12-01T10:08:03+00:00",
+              "available": "2026-12-01T10:08:05+00:00",
+              "app": "vpn",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E1",
+              "time": "2026-12-01T10:14:19+00:00",
+              "ingested": "2026-12-01T10:14:22+00:00",
+              "available": "2026-12-01T10:14:24+00:00",
+              "app": "vpn",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E2",
+              "time": "2026-12-01T10:14:28+00:00",
+              "ingested": "2026-12-01T10:14:31+00:00",
+              "available": "2026-12-01T10:14:33+00:00",
+              "app": "vpn",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E3",
+              "time": "2026-12-01T10:14:37+00:00",
+              "ingested": "2026-12-01T10:14:40+00:00",
+              "available": "2026-12-01T10:15:04+00:00",
+              "app": "vpn",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "E4",
+              "time": "2026-12-01T10:14:46+00:00",
+              "ingested": "2026-12-01T10:14:49+00:00",
+              "available": "2026-12-01T10:15:05+00:00",
+              "app": "vpn",
+              "outcome": "failure",
+              "authorized_test": "yes"
+            },
+            {
+              "id": "S",
+              "time": "2026-12-01T10:14:52+00:00",
+              "ingested": "2026-12-01T10:14:54+00:00",
+              "available": "2026-12-01T10:15:00+00:00",
+              "app": "vpn",
+              "outcome": "success",
+              "authorized_test": "yes"
+            }
+          ],
+          "complete": true,
+          "runs": [
+            {
+              "at": "2026-12-01T10:15:00+00:00",
+              "end": "2026-12-01T10:15:00+00:00",
+              "status": "ok"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "revisions": [
+    {
+      "source": "title: Repeated sign-in failures\nid: b5e9508e-d43b-4900-b504-d687da977b89\nstatus: test\ndescription: Review repeated failed sign-ins within one scoped identity.\nauthor: Training lab\ndate: 2026-12-02\nlogsource:\n    category: authentication\ndetection:\n    failed:\n        outcome: failure\n    condition: failed\nfalsepositives:\n    - Password changes and scheduled client retries\nlevel: medium\ntags:\n    - attack.t1110.001\n",
+      "lookback": 5,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "6d2d815462519703c9509d30b4a0a2bcf22c3729ecc8df4d1c4e48d1d3782f05",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Set a five-minute baseline for one scoped identity.",
+          "action": "draft",
+          "at": "2026-12-02T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Verify scheduled runs and both labels.",
+          "action": "submit",
+          "at": "2026-12-02T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "Both controls passed across all export profiles.",
+          "action": "approve",
+          "at": "2026-12-02T02:45:00Z"
+        }
+      ]
+    },
+    {
+      "source": "title: Repeated sign-in failures\nid: b5e9508e-d43b-4900-b504-d687da977b89\nstatus: test\ndescription: Review repeated failed sign-ins within one scoped identity.\nauthor: Training lab\ndate: 2026-12-02\nmodified: 2026-12-03\nlogsource:\n    category: authentication\ndetection:\n    failed:\n        outcome: failure\n    condition: failed\nfalsepositives:\n    - Password changes and scheduled client retries\nlevel: medium\ntags:\n    - attack.t1110.001\n",
+      "lookback": 10,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "2d355cab352ede62aefcc49ccc270f283c7187050b27cd1009a55bced58b0e0e",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Test a longer window for late records.",
+          "action": "draft",
+          "at": "2026-12-03T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Inspect newly eligible events at the old boundary.",
+          "action": "submit",
+          "at": "2026-12-03T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "The longer window includes approved exercises. Revisit benign controls.",
+          "action": "reject",
+          "at": "2026-12-03T02:45:00Z"
+        }
+      ]
+    },
+    {
+      "source": "title: Repeated sign-in failures\nid: b5e9508e-d43b-4900-b504-d687da977b89\nstatus: test\ndescription: Review repeated failed sign-ins within one scoped identity.\nauthor: Training lab\ndate: 2026-12-02\nmodified: 2026-12-04\nlogsource:\n    category: authentication\ndetection:\n    failed:\n        outcome: failure\n    approved:\n        authorized_test: 'yes'\n    condition: failed and not approved\nfalsepositives:\n    - Password changes and scheduled client retries\nlevel: medium\ntags:\n    - attack.t1110.001\n",
+      "lookback": 10,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "ce2bfa7470942549c14bf5b0331b9a4c8a1e4ad15b977e2d4feeb6355f80b54e",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Keep the longer window and exclude explicitly approved exercises.",
+          "action": "draft",
+          "at": "2026-12-04T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Verify the approval field and rerun all controls.",
+          "action": "submit",
+          "at": "2026-12-04T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "Both labels passed. Verify field provenance separately before operational use.",
+          "action": "approve",
+          "at": "2026-12-04T02:45:00Z"
+        }
+      ]
+    }
+  ]
+}

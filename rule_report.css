@@ -1,0 +1,22 @@
+.rulebrief li{margin:6px 0}
+.rulebrief .context,.rulebrief .meta{margin-top:10px;color:#415e70;font-size:13px}
+.rulebrief th,.rulebrief td{vertical-align:middle}
+.rulebrief .wide{overflow-x:auto}
+.rulebrief .platforms :is(td,th):first-child{width:19%}
+.rulebrief .platforms :is(td,th):not(:first-child){text-align:center}
+.rulebrief .platforms :is(td,th){padding:6px 3px}
+.rulebrief .platforms tr:last-child td{font-weight:700;background:#e0f3f0}
+.rulebrief .criteria :is(td,th):first-child{width:54%}
+.rulebrief .decisions :is(td,th):last-child{width:27%}
+@media screen and (max-width:690px){
+ .rulebrief .platforms{min-width:590px}
+ .rulebrief .decisions :is(td,th){padding:4px 2px}
+}
+@media print{
+ .rulebrief .wide{overflow:visible}
+ .rulebrief .platforms :is(td,th){padding:5px 3px}
+ .rulebrief .meta,.rulebrief .context{font-size:12px}
+ .rulebrief .criteria :is(td,th){padding:5px 6px}
+ .rulebrief .tiles b{font-size:23px}
+ .rulebrief .tiles small{letter-spacing:.5px}
+}

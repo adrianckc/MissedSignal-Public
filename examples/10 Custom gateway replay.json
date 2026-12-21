@@ -1,0 +1,47 @@
+{
+  "case_id": "LAB-010",
+  "source": "Custom gateway · UTC+8",
+  "profile": "custom",
+  "mapping": {
+    "time": "audit.start",
+    "ingested": "audit.written",
+    "available": "audit.visible"
+  },
+  "rows": [
+    {
+      "id": "GW-10",
+      "audit": {
+        "start": "2026-12-01T18:01:00+08:00",
+        "written": "2026-12-01T10:07:00Z",
+        "visible": "2026-12-01T10:08:00Z"
+      },
+      "result": "success"
+    }
+  ],
+  "complete": true,
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": [
+    {
+      "end": "2026-12-01T10:05:00Z",
+      "at": "2026-12-01T10:05:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "end": "2026-12-01T10:10:00Z",
+      "at": "2026-12-01T10:10:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "end": "2026-12-01T10:15:00Z",
+      "at": "2026-12-01T10:15:00Z",
+      "status": "ok",
+      "alerts": 0
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "revisions": [
+    {
+      "lookback": 5,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "6d2d815462519703c9509d30b4a0a2bcf22c3729ecc8df4d1c4e48d1d3782f05",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Set a five-minute baseline for one scoped identity.",
+          "action": "draft",
+          "at": "2026-12-02T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Verify scheduled runs and both labels.",
+          "action": "submit",
+          "at": "2026-12-02T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "Both controls passed across all export profiles.",
+          "action": "approve",
+          "at": "2026-12-02T02:45:00Z"
+        }
+      ]
+    },
+    {
+      "lookback": 10,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "2d355cab352ede62aefcc49ccc270f283c7187050b27cd1009a55bced58b0e0e",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Test a longer window for late records.",
+          "action": "draft",
+          "at": "2026-12-03T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Inspect newly eligible events at the old boundary.",
+          "action": "submit",
+          "at": "2026-12-03T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "The longer window includes approved exercises. Revisit benign controls.",
+          "action": "reject",
+          "at": "2026-12-03T02:45:00Z"
+        }
+      ]
+    },
+    {
+      "lookback": 10,
+      "threshold": 3,
+      "restored_from": null,
+      "sha256": "ce2bfa7470942549c14bf5b0331b9a4c8a1e4ad15b977e2d4feeb6355f80b54e",
+      "steps": [
+        {
+          "actor": "Lab engineer",
+          "note": "Keep the longer window and exclude explicitly approved exercises.",
+          "action": "draft",
+          "at": "2026-12-04T02:15:00Z"
+        },
+        {
+          "actor": "Lab engineer",
+          "note": "Verify the approval field and rerun all controls.",
+          "action": "submit",
+          "at": "2026-12-04T02:30:00Z"
+        },
+        {
+          "actor": "Lab reviewer",
+          "note": "Both labels passed. Verify field provenance separately before operational use.",
+          "action": "approve",
+          "at": "2026-12-04T02:45:00Z"
+        }
+      ]
+    }
+  ]
+}

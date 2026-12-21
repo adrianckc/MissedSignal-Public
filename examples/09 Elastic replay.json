@@ -1,0 +1,45 @@
+{
+  "case_id": "LAB-009",
+  "source": "Elastic · nested ECS fields",
+  "profile": "elastic",
+  "mapping": {
+    "result": "event.outcome"
+  },
+  "rows": [
+    {
+      "id": "ES-09",
+      "@timestamp": "2026-12-01T10:01:00Z",
+      "event": {
+        "ingested": "2026-12-01T10:07:00Z",
+        "outcome": "success"
+      },
+      "available": "2026-12-01T10:08:00Z"
+    }
+  ],
+  "complete": true,
+  "match": {
+    "result": "success"
+  },
+  "lookback": 5,
+  "trial": 10,
+  "runs": [
+    {
+      "end": "2026-12-01T10:05:00Z",
+      "at": "2026-12-01T10:05:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "end": "2026-12-01T10:10:00Z",
+      "at": "2026-12-01T10:10:00Z",
+      "status": "ok",
+      "alerts": 0
+    },
+    {
+      "end": "2026-12-01T10:15:00Z",
+      "at": "2026-12-01T10:15:00Z",
+      "status": "ok",
+      "alerts": 0
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "mode": "exports",
+  "logsource": {
+    "category": "authentication"
+  },
+  "profiles": [
+    "qradar",
+    "sentinel",
+    "splunk",
+    "custom"
+  ],
+  "tests": [
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "qradar-incident",
+        "source": "Synthetic sign-in exercise",
+        "profile": "qradar",
+        "mapping": {
+          "outcome": "auth_result",
+          "authorized_test": "exercise",
+          "available": "visible"
+        },
+        "rows": {
+          "events": [
+            {
+              "id": "A1",
+              "deviceTime": 1796119260000,
+              "visible": 1796119261000,
+              "auth_result": "FAILURE",
+              "exercise": "no"
+            },
+            {
+              "id": "A2",
+              "deviceTime": 1796119320000,
+              "visible": 1796119321000,
+              "auth_result": "FAILURE",
+              "exercise": "no"
+            },
+            {
+              "id": "A3",
+              "deviceTime": 1796119380000,
+              "visible": 1796119381000,
+              "auth_result": "FAILURE",
+              "exercise": "no"
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "qradar-benign",
+        "source": "Synthetic sign-in exercise",
+        "profile": "qradar",
+        "mapping": {
+          "outcome": "auth_result",
+          "authorized_test": "exercise",
+          "available": "visible"
+        },
+        "rows": {
+          "events": [
+            {
+              "id": "B1",
+              "deviceTime": 1796119260000,
+              "visible": 1796119261000,
+              "auth_result": "FAILURE",
+              "exercise": "yes"
+            },
+            {
+              "id": "B2",
+              "deviceTime": 1796119320000,
+              "visible": 1796119321000,
+              "auth_result": "FAILURE",
+              "exercise": "yes"
+            },
+            {
+              "id": "B3",
+              "deviceTime": 1796119380000,
+              "visible": 1796119381000,
+              "auth_result": "FAILURE",
+              "exercise": "yes"
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "sentinel-incident",
+        "source": "Synthetic sign-in exercise",
+        "profile": "sentinel",
+        "mapping": {
+          "outcome": "AuthResult",
+          "authorized_test": "IsTest",
+          "available": "SearchableAt"
+        },
+        "rows": {
+          "tables": [
+            {
+              "name": "PrimaryResult",
+              "columns": [
+                {
+                  "name": "id"
+                },
+                {
+                  "name": "TimeGenerated"
+                },
+                {
+                  "name": "SearchableAt"
+                },
+                {
+                  "name": "AuthResult"
+                },
+                {
+                  "name": "IsTest"
+                }
+              ],
+              "rows": [
+                [
+                  "A1",
+                  "2026-12-01T10:01:00Z",
+                  "2026-12-01T10:01:01Z",
+                  "Failure",
+                  "no"
+                ],
+                [
+                  "A2",
+                  "2026-12-01T10:02:00Z",
+                  "2026-12-01T10:02:01Z",
+                  "Failure",
+                  "no"
+                ],
+                [
+                  "A3",
+                  "2026-12-01T10:03:00Z",
+                  "2026-12-01T10:03:01Z",
+                  "Failure",
+                  "no"
+                ]
+              ]
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "sentinel-benign",
+        "source": "Synthetic sign-in exercise",
+        "profile": "sentinel",
+        "mapping": {
+          "outcome": "AuthResult",
+          "authorized_test": "IsTest",
+          "available": "SearchableAt"
+        },
+        "rows": {
+          "tables": [
+            {
+              "name": "PrimaryResult",
+              "columns": [
+                {
+                  "name": "id"
+                },
+                {
+                  "name": "TimeGenerated"
+                },
+                {
+                  "name": "SearchableAt"
+                },
+                {
+                  "name": "AuthResult"
+                },
+                {
+                  "name": "IsTest"
+                }
+              ],
+              "rows": [
+                [
+                  "B1",
+                  "2026-12-01T10:01:00Z",
+                  "2026-12-01T10:01:01Z",
+                  "Failure",
+                  "yes"
+                ],
+                [
+                  "B2",
+                  "2026-12-01T10:02:00Z",
+                  "2026-12-01T10:02:01Z",
+                  "Failure",
+                  "yes"
+                ],
+                [
+                  "B3",
+                  "2026-12-01T10:03:00Z",
+                  "2026-12-01T10:03:01Z",
+                  "Failure",
+                  "yes"
+                ]
+              ]
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "splunk-incident",
+        "source": "Synthetic sign-in exercise",
+        "profile": "splunk",
+        "mapping": {
+          "outcome": "result",
+          "authorized_test": "lab_mode",
+          "available": "ready"
+        },
+        "rows": {
+          "preview": false,
+          "results": [
+            {
+              "id": "A1",
+              "_time": "1796119260",
+              "ready": "1796119261",
+              "result": "failure",
+              "lab_mode": "no"
+            },
+            {
+              "id": "A2",
+              "_time": "1796119320",
+              "ready": "1796119321",
+              "result": "failure",
+              "lab_mode": "no"
+            },
+            {
+              "id": "A3",
+              "_time": "1796119380",
+              "ready": "1796119381",
+              "result": "failure",
+              "lab_mode": "no"
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "splunk-benign",
+        "source": "Synthetic sign-in exercise",
+        "profile": "splunk",
+        "mapping": {
+          "outcome": "result",
+          "authorized_test": "lab_mode",
+          "available": "ready"
+        },
+        "rows": {
+          "preview": false,
+          "results": [
+            {
+              "id": "B1",
+              "_time": "1796119260",
+              "ready": "1796119261",
+              "result": "failure",
+              "lab_mode": "yes"
+            },
+            {
+              "id": "B2",
+              "_time": "1796119320",
+              "ready": "1796119321",
+              "result": "failure",
+              "lab_mode": "yes"
+            },
+            {
+              "id": "B3",
+              "_time": "1796119380",
+              "ready": "1796119381",
+              "result": "failure",
+              "lab_mode": "yes"
+            }
+          ]
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "custom-incident",
+        "source": "Synthetic sign-in exercise",
+        "profile": "custom",
+        "records_path": "response.entries",
+        "mapping": {
+          "outcome": "auth.state",
+          "authorized_test": "auth.approved",
+          "time": "clock.event",
+          "available": "clock.seen"
+        },
+        "rows": {
+          "response": {
+            "entries": [
+              {
+                "id": "A1",
+                "clock": {
+                  "event": "2026-12-01T10:01:00Z",
+                  "seen": "2026-12-01T10:01:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "no"
+                }
+              },
+              {
+                "id": "A2",
+                "clock": {
+                  "event": "2026-12-01T10:02:00Z",
+                  "seen": "2026-12-01T10:02:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "no"
+                }
+              },
+              {
+                "id": "A3",
+                "clock": {
+                  "event": "2026-12-01T10:03:00Z",
+                  "seen": "2026-12-01T10:03:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "no"
+                }
+              }
+            ]
+          }
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "custom-benign",
+        "source": "Synthetic sign-in exercise",
+        "profile": "custom",
+        "records_path": "response.entries",
+        "mapping": {
+          "outcome": "auth.state",
+          "authorized_test": "auth.approved",
+          "time": "clock.event",
+          "available": "clock.seen"
+        },
+        "rows": {
+          "response": {
+            "entries": [
+              {
+                "id": "B1",
+                "clock": {
+                  "event": "2026-12-01T10:01:00Z",
+                  "seen": "2026-12-01T10:01:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "yes"
+                }
+              },
+              {
+                "id": "B2",
+                "clock": {
+                  "event": "2026-12-01T10:02:00Z",
+                  "seen": "2026-12-01T10:02:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "yes"
+                }
+              },
+              {
+                "id": "B3",
+                "clock": {
+                  "event": "2026-12-01T10:03:00Z",
+                  "seen": "2026-12-01T10:03:01Z"
+                },
+                "auth": {
+                  "state": "failure",
+                  "approved": "yes"
+                }
+              }
+            ]
+          }
+        },
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:05:00Z",
+            "end": "2026-12-01T10:05:00Z",
+            "status": "ok"
+          }
+        ]
+      }
+    }
+  ]
+}

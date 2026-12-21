@@ -1,0 +1,429 @@
+{
+  "mode": "portable",
+  "logsource": {
+    "category": "authentication"
+  },
+  "profiles": [
+    "qradar",
+    "sentinel",
+    "splunk",
+    "elastic",
+    "opensearch",
+    "wazuh",
+    "chronicle",
+    "arcsight",
+    "graylog",
+    "sumo",
+    "generic",
+    "custom"
+  ],
+  "tests": [
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "S1-3-060",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:14:00+00:00",
+            "ingested": "2026-12-01T10:14:03+00:00",
+            "available": "2026-12-01T10:14:05+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:19+00:00",
+            "ingested": "2026-12-01T10:14:22+00:00",
+            "available": "2026-12-01T10:14:24+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:28+00:00",
+            "ingested": "2026-12-01T10:14:31+00:00",
+            "available": "2026-12-01T10:14:33+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "S2-5-300",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:10:00+00:00",
+            "ingested": "2026-12-01T10:10:03+00:00",
+            "available": "2026-12-01T10:10:05+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:19+00:00",
+            "ingested": "2026-12-01T10:14:22+00:00",
+            "available": "2026-12-01T10:14:24+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:28+00:00",
+            "ingested": "2026-12-01T10:14:31+00:00",
+            "available": "2026-12-01T10:14:33+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E3",
+            "time": "2026-12-01T10:14:37+00:00",
+            "ingested": "2026-12-01T10:14:40+00:00",
+            "available": "2026-12-01T10:14:42+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E4",
+            "time": "2026-12-01T10:14:46+00:00",
+            "ingested": "2026-12-01T10:14:49+00:00",
+            "available": "2026-12-01T10:15:05+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "storage",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "S3-4-420",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:08:00+00:00",
+            "ingested": "2026-12-01T10:08:03+00:00",
+            "available": "2026-12-01T10:08:05+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:19+00:00",
+            "ingested": "2026-12-01T10:14:22+00:00",
+            "available": "2026-12-01T10:14:24+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:28+00:00",
+            "ingested": "2026-12-01T10:14:31+00:00",
+            "available": "2026-12-01T10:14:33+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E3",
+            "time": "2026-12-01T10:14:37+00:00",
+            "ingested": "2026-12-01T10:14:40+00:00",
+            "available": "2026-12-01T10:14:42+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "admin",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "S5-2-060",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:14:00+00:00",
+            "ingested": "2026-12-01T10:14:03+00:00",
+            "available": "2026-12-01T10:14:05+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:13+00:00",
+            "ingested": "2026-12-01T10:14:16+00:00",
+            "available": "2026-12-01T10:14:18+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "S6-3-060",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:14:00+00:00",
+            "ingested": "2026-12-01T10:14:03+00:00",
+            "available": "2026-12-01T10:14:05+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:06+00:00",
+            "ingested": "2026-12-01T10:14:09+00:00",
+            "available": "2026-12-01T10:14:11+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:12+00:00",
+            "ingested": "2026-12-01T10:14:15+00:00",
+            "available": "2026-12-01T10:15:03+00:00",
+            "app": "storage",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "storage",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "S7-3-300",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:10:00+00:00",
+            "ingested": "2026-12-01T10:10:03+00:00",
+            "available": "2026-12-01T10:10:05+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:19+00:00",
+            "ingested": "2026-12-01T10:14:22+00:00",
+            "available": "2026-12-01T10:14:24+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:28+00:00",
+            "ingested": "2026-12-01T10:14:31+00:00",
+            "available": "2026-12-01T10:14:33+00:00",
+            "app": "admin",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "admin",
+            "outcome": "success",
+            "authorized_test": "yes"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "S8-5-420",
+        "source": "Synthetic authentication",
+        "rows": [
+          {
+            "id": "E0",
+            "time": "2026-12-01T10:08:00+00:00",
+            "ingested": "2026-12-01T10:08:03+00:00",
+            "available": "2026-12-01T10:08:05+00:00",
+            "app": "vpn",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E1",
+            "time": "2026-12-01T10:14:19+00:00",
+            "ingested": "2026-12-01T10:14:22+00:00",
+            "available": "2026-12-01T10:14:24+00:00",
+            "app": "vpn",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E2",
+            "time": "2026-12-01T10:14:28+00:00",
+            "ingested": "2026-12-01T10:14:31+00:00",
+            "available": "2026-12-01T10:14:33+00:00",
+            "app": "vpn",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E3",
+            "time": "2026-12-01T10:14:37+00:00",
+            "ingested": "2026-12-01T10:14:40+00:00",
+            "available": "2026-12-01T10:15:04+00:00",
+            "app": "vpn",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "E4",
+            "time": "2026-12-01T10:14:46+00:00",
+            "ingested": "2026-12-01T10:14:49+00:00",
+            "available": "2026-12-01T10:15:05+00:00",
+            "app": "vpn",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "S",
+            "time": "2026-12-01T10:14:52+00:00",
+            "ingested": "2026-12-01T10:14:54+00:00",
+            "available": "2026-12-01T10:15:00+00:00",
+            "app": "vpn",
+            "outcome": "success",
+            "authorized_test": "yes"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-12-01T10:15:00+00:00",
+            "end": "2026-12-01T10:15:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    }
+  ]
+}
