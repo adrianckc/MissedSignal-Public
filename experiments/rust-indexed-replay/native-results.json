@@ -1,0 +1,52 @@
+{
+  "source_commit": "66c1c3e1adf6fa12ba3c4c114dfd33eacad7ed80",
+  "files_hash_verified": 65,
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "python_original_tests": 60,
+  "python_indexed_tests": 60,
+  "python_indexed_selector_cases": 254,
+  "python_full_report_parity": {
+    "examples": 17,
+    "rule_evaluations": 3072,
+    "full_reports_equal": 3089,
+    "seconds": 0.412
+  },
+  "rust_status": "PASS_PARITY",
+  "rust_selector_cases": 254,
+  "rust_regression_tests": 60,
+  "rust_full_report_parity": {
+    "examples": 17,
+    "rule_evaluations": 3072,
+    "full_reports_equal": 3089,
+    "seconds": 30.175
+  },
+  "workloads": [
+    {
+      "case": "small",
+      "event_run_pairs": 30,
+      "median_ms": {
+        "original_python": 0.021,
+        "indexed_python": 0.044,
+        "rust_cli": 9.633
+      }
+    },
+    {
+      "case": "sparse-envelope",
+      "event_run_pairs": 250000,
+      "median_ms": {
+        "original_python": 15.454,
+        "indexed_python": 2.371,
+        "rust_cli": 13.921
+      }
+    },
+    {
+      "case": "dense-envelope",
+      "event_run_pairs": 250000,
+      "median_ms": {
+        "original_python": 19.06,
+        "indexed_python": 9.259,
+        "rust_cli": 24.854
+      }
+    }
+  ]
+}
