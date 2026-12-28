@@ -1,0 +1,266 @@
+{
+  "source": "adrianckc/MissedSignal-Public",
+  "commit": "66c1c3e1adf6fa12ba3c4c114dfd33eacad7ed80",
+  "files": [
+    {
+      "path": "engine.py",
+      "sha": "06df7a7591d970865c49c755c9c393e57b6520be"
+    },
+    {
+      "path": "adapters.py",
+      "sha": "cae10628095571b9e3d54e83a84baade1264b60c"
+    },
+    {
+      "path": "diagnostics.py",
+      "sha": "73d7a31a9fe136b216bd1f84d6ab0dc2a06447e8"
+    },
+    {
+      "path": "sigma_rules.py",
+      "sha": "a56d3878e8b1e80122b97062e69e21020cb9d610"
+    },
+    {
+      "path": "benchmark.py",
+      "sha": "8dc09e3773fbb0c1f47101a4238e13d97a915317"
+    },
+    {
+      "path": "corpus.py",
+      "sha": "064df0b286a185cc780a02838bc61b4c2c6e11f3"
+    },
+    {
+      "path": "rulebook.py",
+      "sha": "452f8a907a35588f41f158dec7c1402dddf130f7"
+    },
+    {
+      "path": "test_engine.py",
+      "sha": "84ae8c891dc1787b45467458593f77a337427d04"
+    },
+    {
+      "path": "test_adapters.py",
+      "sha": "b67adf9b9a84edd19c3edf22af808b91d5b49922"
+    },
+    {
+      "path": "test_sigma_rules.py",
+      "sha": "07b276c0e4364042e108cf3f528297b21f6d30ec"
+    },
+    {
+      "path": "test_diagnostics.py",
+      "sha": "effca0c0432517a37fdeee4c858c2827fa977a95"
+    },
+    {
+      "path": "test_benchmark.py",
+      "sha": "61a44a8499366f129c6a579be870829bed901e3d"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "1a71cb64397535482ff19542d1093c0d4a6442d0"
+    },
+    {
+      "path": "NOTICE",
+      "sha": "681810991f1f98dc50b8bd53a8849248311b96fb"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha": "4651a5eb98e4955d212e14b06aa35c9511de740f"
+    },
+    {
+      "path": "examples/01 Late arrival.json",
+      "sha": "4a1e99ab4c6d9ea680eb863691500847d8340d8d"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "36dee1cb43bc124b231acb2eae22cf2d7bb97a2a"
+    },
+    {
+      "path": "app.py",
+      "sha": "256ea3db435b2dd536a5fb99dd4d8fe23ea9d206"
+    },
+    {
+      "path": "assurance.py",
+      "sha": "369925fffd59ca0c22e355a4896cf74194a55789"
+    },
+    {
+      "path": "lifecycle.py",
+      "sha": "b2b4ee15eed66ee1c458e901d7c26bce5aca0915"
+    },
+    {
+      "path": "monthly.py",
+      "sha": "649a9da86c428d0981cdb11382c2f6078d4688b8"
+    },
+    {
+      "path": "portfolio.py",
+      "sha": "6e49c61905163bc1db89049b79e0c19969b30170"
+    },
+    {
+      "path": "readiness.py",
+      "sha": "9c3a3f6a29443f69c1e2924b0cefad49cd5fecee"
+    },
+    {
+      "path": "reporting.py",
+      "sha": "6fc618e86223670bea94c9631be283baa608ba2b"
+    },
+    {
+      "path": "rule_checks.py",
+      "sha": "581f43e87e72389d6e152316b7db92e73d7e020c"
+    },
+    {
+      "path": "rules_api.py",
+      "sha": "29911a805dddecfb158def7ceeb3a5b47259e3a1"
+    },
+    {
+      "path": "rule_report.py",
+      "sha": "f42e14f88a6a23035724fbd15546a9e4f9bba3a7"
+    },
+    {
+      "path": "showcase.py",
+      "sha": "cdbab08ccf2001e1be0cd6bb632408705899d138"
+    },
+    {
+      "path": "stage_exchange.py",
+      "sha": "33222547bbeb49612399309fc971d38d6c4b5cb1"
+    },
+    {
+      "path": "trend_evidence.py",
+      "sha": "cf4f02af2c77501d9295e1ea9f56a3d32c694bbc"
+    },
+    {
+      "path": "interview.py",
+      "sha": "d81558d4afd73a5f1c6f3e10fbc5615e744f5139"
+    },
+    {
+      "path": "coverage_report.py",
+      "sha": "67ead03549500ee973a9094d93de5a299e024c15"
+    },
+    {
+      "path": "benchmarks/rules.json",
+      "sha": "ce3f033f95d882f597f694d35399ce34e751b4dd"
+    },
+    {
+      "path": "benchmarks/gates.json",
+      "sha": "ce363d60dcbcea3903d64a10e49bb6d52bacfa9f"
+    },
+    {
+      "path": "benchmarks/stories.json",
+      "sha": "9c9533252c6c7c8de68baa0cf808a50b5beed7ce"
+    },
+    {
+      "path": "benchmarks/RESULTS.md",
+      "sha": "f0a91141657aa105b61886ae5ea66df2ec3e7cb8"
+    },
+    {
+      "path": "coverage_demo.py",
+      "sha": "9efb6052675756a92ddc84674551366a644bd3ac"
+    },
+    {
+      "path": "trend_demo.py",
+      "sha": "51c6e6bddc184a00abc805fbb06ae09173ddf043"
+    },
+    {
+      "path": "trend_labels.py",
+      "sha": "ec8ba578451e760257e34f4ecaf82ebbc4f327bc"
+    },
+    {
+      "path": "trend_report.py",
+      "sha": "9317905cc267f5547f7bef4f6b9ff2b492062dcb"
+    },
+    {
+      "path": "trends.py",
+      "sha": "af57ab0f456525dc29fcbbec1b4439e2fb7c902b"
+    },
+    {
+      "path": "trends_api.py",
+      "sha": "3c17f560f92e5b5577ecfb1040f8a390aa1b5469"
+    },
+    {
+      "path": "examples/02 QRadar visibility.json",
+      "sha": "353ced487eff7f5af52155055af146a2548dcd73"
+    },
+    {
+      "path": "examples/03 Missing field.json",
+      "sha": "3debdfb9b156e6f4f25442bb871fd41e7bdc95dd"
+    },
+    {
+      "path": "examples/04 Run failure.json",
+      "sha": "cfffdb854a03ecae91bab38acab116f705a08f6b"
+    },
+    {
+      "path": "examples/05 Suppression.json",
+      "sha": "a9b9995b51dac21858983ae417fc8587d5799814"
+    },
+    {
+      "path": "examples/06 No ticket.json",
+      "sha": "b3b1f595ec2a932caa8b6490204a52610c019a0d"
+    },
+    {
+      "path": "examples/07 Control.json",
+      "sha": "2252dde71068dc17b387de2bf996934204433687"
+    },
+    {
+      "path": "examples/08 Sentinel replay.json",
+      "sha": "7ceed0275affc81012ad53db8472d6f1c6c65030"
+    },
+    {
+      "path": "examples/09 Elastic replay.json",
+      "sha": "9171466ea08c45b377ac857252f7253cd8220c4d"
+    },
+    {
+      "path": "examples/10 Custom gateway replay.json",
+      "sha": "a9f4ce67bb909399a1290d184102820c53ccaa05"
+    },
+    {
+      "path": "examples/11 QRadar export.json",
+      "sha": "7edcfa4a2837463e5d7ce3b212b55e1e13396cda"
+    },
+    {
+      "path": "examples/12 Sentinel export.json",
+      "sha": "47754c17e048e5380d291777a0b4accb3fcde6eb"
+    },
+    {
+      "path": "examples/13 Splunk export.json",
+      "sha": "5ca810be5af058ecdda9453980ba7329078807e4"
+    },
+    {
+      "path": "examples/14 OpenSearch partial.json",
+      "sha": "4d007604ae94aa89dbc2e289c0bf1e4e280ae9ed"
+    },
+    {
+      "path": "examples/15 Shared dependency.json",
+      "sha": "a6e426b181f3cd37db022d95dfcae11bc89b172f"
+    },
+    {
+      "path": "examples/16 Counterevidence.json",
+      "sha": "adffe8d59ffe91e21a285adf607250c6cafaaf2b"
+    },
+    {
+      "path": "examples/17 Duplicate risk.json",
+      "sha": "9dc6764659b9d2659b8602e34216c0e1eacc7625"
+    },
+    {
+      "path": "attack_data/enterprise.json",
+      "sha": "681223f2a4499589dd29ffb00ef4db9670deb1d5"
+    },
+    {
+      "path": "report.css",
+      "sha": "37fa3a864b82eff74a66ce07cf2102b0cdfdd4e3"
+    },
+    {
+      "path": "coverage_report.css",
+      "sha": "f52ea439be531baff6cc00764c91b82da43c2271"
+    },
+    {
+      "path": "rule_report.css",
+      "sha": "d4c1e133ce03d66e418bf016130e3b7a096e57bc"
+    },
+    {
+      "path": "interview.css",
+      "sha": "29607ec1055a5583fba6c65f795eeaf291c35618"
+    },
+    {
+      "path": "trend_report.css",
+      "sha": "a2f41ea1212755cd3bb09aef0449017cc9cb8cfb"
+    },
+    {
+      "path": "static/benchmark.json",
+      "sha": "86704fe0f55add639d1e8cc55b986fa015c45e40"
+    }
+  ]
+}
