@@ -12,7 +12,7 @@ RUN python -m pip install --no-cache-dir --disable-pip-version-check -r requirem
     && chmod -R a+rX /opt/pw-browsers
 
 LABEL org.opencontainers.image.title="MissedSignal" \
-      org.opencontainers.image.version="1.0.0" \
+      org.opencontainers.image.version="1.0.1" \
       org.opencontainers.image.authors="Adrian Choy (@adrianckc)" \
       org.opencontainers.image.licenses="PolyForm-Noncommercial-1.0.0" \
       org.opencontainers.image.source="https://github.com/adrianckc/MissedSignal-Public"

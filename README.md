@@ -1,4 +1,4 @@
-# MissedSignal · v1.0
+# MissedSignal · v1.0.1
 
 [繁體中文](README.zh-HK.md) · [Technical guide](docs/TECHNICAL.md) · [All eight tools](https://github.com/adrianckc/SOC-Investigation-Portfolio) · [License](LICENSE)
 
@@ -37,7 +37,7 @@ To transfer a case from this app, open **SOC workflow · Export this stage** und
 
 The standalone `POST /workflow/stage` accepts the original case JSON as a `document` string, `tenant`, `subject` and `confirmed: true`. It replays the inputs and emits a `soc-stage/v1` packet. Its checksum is an integrity check only. Keep it private and verify scope independently.
 
-**Why did the 10:05 run miss a sign-in the platform received at 10:03?** Open the [offline interview kit](samples/portfolio/MissedSignal-v1.0.0-interview.zip), extract the whole ZIP and open `index.html`. No server, model or SIEM account is needed. Or open **Interview demo** from the [running workspace](http://127.0.0.1:8765/demo).
+**Why did the 10:05 run miss a sign-in the platform received at 10:03?** Open the [offline interview kit](samples/portfolio/MissedSignal-v1.0.1-interview.zip), extract the whole ZIP and open `index.html`. No server, model or SIEM account is needed. Or open **Interview demo** from the [running workspace](http://127.0.0.1:8765/demo).
 
 ![MissedSignal demo showing event time, receipt, search visibility and three query windows](samples/portfolio/dashboard.png)
 
@@ -47,11 +47,15 @@ The standalone `POST /workflow/stage` accepts the original case JSON as a `docum
 
 | Show the project | Start here |
 |---|---|
-| Interview | [English speaking notes](samples/portfolio/MissedSignal-v10-interview-en.pdf) · [香港繁體中文講稿](samples/portfolio/MissedSignal-v10-interview-zh-HK.pdf) · [Demo and Q&A](samples/portfolio/README.md) |
+| Interview | [English speaking notes](samples/portfolio/MissedSignal-v1.0.1-interview-en.pdf) · [香港繁體中文講稿](samples/portfolio/MissedSignal-v1.0.1-interview-zh-HK.pdf) · [Demo and Q&A](samples/portfolio/README.md) |
 | Run the lab | [Docker Compose](DEPLOYMENT.md) · [Native Python](#try-the-lab) · [Optional local AI](#local-ai-is-optional) |
 | Review the evidence | [Regression benchmark](benchmarks/RESULTS.md) · [Multi-cause investigations](#investigate-multiple-causes) · [Export profiles](#import-a-new-siem) |
 
-面試時可先解壓 [離線示範套件](samples/portfolio/MissedSignal-v1.0.0-interview.zip)，開啟 `index.html`，按 **繁體中文**。示範只使用合成資料。切換匯出格式、調整回溯時段，再比較額外延遲 120 秒同 121 秒嘅結果。兩份三頁講稿都放喺 `briefs/`。
+面試時可先解壓 [離線示範套件](samples/portfolio/MissedSignal-v1.0.1-interview.zip)，開啟 `index.html`，按 **繁體中文**。示範只使用合成資料。切換匯出格式、調整回溯時段，再比較額外延遲 120 秒同 121 秒嘅結果。兩份三頁講稿都放喺 `briefs/`。
+
+## v1.0.1 · Indexed Python replay
+
+Larger replay workloads now use a time-window index; small workloads keep the direct scan. Existing evidence semantics and resource caps are unchanged. No Rust dependency. The portable interview kit and its PDFs are refreshed for v1.0.1; earlier screenshots and sample reports are retained as historical examples. See [implementation, verification and rollback](docs/INDEXED_REPLAY.md).
 
 ## Local Docker deployment
 
@@ -62,7 +66,7 @@ docker compose exec -T app python doctor.py --port 8765 --require-ai-off --pdf
 
 Open [the local workspace](http://127.0.0.1:8765) or [the three-minute demo](http://127.0.0.1:8765/demo). Stop with `docker compose down`. The default deployment includes Chromium and CJK fonts for English and Traditional Chinese PDF exports. It runs one non-root, read-only application container and publishes only on host loopback.
 
-**Deployment scope** · v1.0 targets a trusted, single-user workstation. Keep it off public and shared networks. There is no authentication or tenant isolation. The twelve export profiles cover ten platform presets, generic rows and custom mappings. The lab performs offline replay and makes no live SIEM changes. [Read the deployment, verification and recovery guide](DEPLOYMENT.md) before loading your own exports.
+**Deployment scope** · v1.0.1 targets a trusted, single-user workstation. Keep it off public and shared networks. There is no authentication or tenant isolation. The twelve export profiles cover ten platform presets, generic rows and custom mappings. The lab performs offline replay and makes no live SIEM changes. [Read the deployment, verification and recovery guide](DEPLOYMENT.md) before loading your own exports.
 
 ## Detection Failure Intelligence & Preventive Analytics
 

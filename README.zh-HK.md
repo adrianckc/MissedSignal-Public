@@ -1,4 +1,6 @@
-# MissedSignal · 漏報排查
+# MissedSignal v1.0.1 · 漏報排查
+
+v1.0.1 對較大型的重播工作採用時間索引，小型工作保留直接掃描。原有證據判定及資料上限不變，毋須 Rust。新版離線面試套件及 PDF 已更新；較早的截圖與報告保留作歷史示例。詳見[引擎、驗證及回退](docs/INDEXED_REPLAY.md)。
 
 [English overview](README.md) · [English technical guide](docs/TECHNICAL.md) · [八個工具的示範及截圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 

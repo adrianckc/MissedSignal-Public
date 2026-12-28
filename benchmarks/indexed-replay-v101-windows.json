@@ -1,0 +1,118 @@
+{
+  "baseline_commit": "66c1c3e1adf6fa12ba3c4c114dfd33eacad7ed80",
+  "candidate_release": "1.0.1",
+  "python": "3.14.0",
+  "system": "Windows",
+  "method": "Warmed, alternating 9-run median of replay only; normalized input already loaded; full output exact comparison; excludes validation, JSON, API, browser and PDF time.",
+  "caveat": "Single workstation synthetic workloads; possible other host activity. No universal speed or memory claim.",
+  "cases": [
+    {
+      "case": "small",
+      "events": 10,
+      "runs": 3,
+      "lookback_minutes": 5,
+      "event_run_pairs": 30,
+      "samples_ms": {
+        "original": [
+          0.0201,
+          0.019,
+          0.0186,
+          0.0182,
+          0.0186,
+          0.0187,
+          0.0185,
+          0.018,
+          0.0175
+        ],
+        "candidate": [
+          0.0244,
+          0.0216,
+          0.0204,
+          0.0187,
+          0.0191,
+          0.0186,
+          0.0194,
+          0.0197,
+          0.0194
+        ]
+      },
+      "median_ms": {
+        "original": 0.0186,
+        "candidate": 0.0194
+      },
+      "speedup": 0.9587628865979381
+    },
+    {
+      "case": "sparse-pair-cap",
+      "events": 1000,
+      "runs": 250,
+      "lookback_minutes": 1,
+      "event_run_pairs": 250000,
+      "samples_ms": {
+        "original": [
+          15.4668,
+          15.7476,
+          15.7431,
+          15.6364,
+          15.4654,
+          15.5705,
+          15.6502,
+          15.5495,
+          15.2978
+        ],
+        "candidate": [
+          1.7336,
+          1.5297,
+          1.5531,
+          1.5834,
+          1.5751,
+          1.5512,
+          1.5728,
+          1.5661,
+          1.5924
+        ]
+      },
+      "median_ms": {
+        "original": 15.5705,
+        "candidate": 1.5728
+      },
+      "speedup": 9.89986012207528
+    },
+    {
+      "case": "dense-pair-cap",
+      "events": 1000,
+      "runs": 250,
+      "lookback_minutes": 10080,
+      "event_run_pairs": 250000,
+      "samples_ms": {
+        "original": [
+          19.153,
+          19.0831,
+          18.7659,
+          18.8996,
+          18.9351,
+          19.1347,
+          19.3303,
+          19.2546,
+          18.9877
+        ],
+        "candidate": [
+          5.4418,
+          5.4283,
+          5.3949,
+          5.3492,
+          5.3342,
+          5.3371,
+          5.4705,
+          5.4248,
+          5.3754
+        ]
+      },
+      "median_ms": {
+        "original": 19.0831,
+        "candidate": 5.3949
+      },
+      "speedup": 3.5372481417635178
+    }
+  ]
+}

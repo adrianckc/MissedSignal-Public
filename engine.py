@@ -1,4 +1,5 @@
 """Evidence-bounded replay of one scoped, scheduled count rule."""
+from bisect import bisect_right
 from collections import Counter
 from adapters import read_export, read_runs
 from diagnostics import diagnose, shared_findings, validate_trial
@@ -8,7 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field, AwareDatetime, PrivateAttr, V
 from sigma_rules import Program, compile_rule
 
 NAME = "MissedSignal"
-RELEASE = "1.0.0"
+RELEASE = "1.0.1"
 PORT = 8765
 PROFILES = {
     "generic": ("time", "ingested"),
@@ -253,15 +254,38 @@ def pipeline(c, run, buckets, prediction, trial, estimates):
     return stages
 
 
+class _WindowIndex:
+    """Sorted event-time index, returning candidates in original evidence order.
+
+    normalize() supplies UTC-aware datetimes. Bisect preserves the original
+    open-left, closed-right clock boundaries without float conversion.
+    """
+    def __init__(self, events):
+        self.entries = list(events.items())
+        self.order = sorted(range(len(self.entries)), key=lambda i: self.entries[i][1][0])
+        self.times = [self.entries[i][1][0] for i in self.order]
+
+    def between(self, start, end):
+        lo = bisect_right(self.times, start)
+        hi = bisect_right(self.times, end)
+        if lo == 0 and hi == len(self.entries):
+            return self.entries
+        return (self.entries[i] for i in sorted(self.order[lo:hi]))
+
+
 def replay(c, events, minutes, trial=False):
+    # Short or single-run replays keep the inexpensive direct scan. For larger
+    # workloads index event time only; the original eligibility and verdict
+    # calculations below are shared. Existing validated pair caps still apply.
+    index = _WindowIndex(events) if len(c.runs) > 1 and len(events) * len(c.runs) > 1000 else None
     results = []
     for run in c.runs:
         start = run.end - timedelta(minutes=minutes)
         buckets = {k: [] for k in ("matched", "late", "unknown", "missing", "other")}
         estimates = 0
-        for ref, (t, available, ingested, missing, other) in events.items():
-            if not start < t <= run.end:
-                continue
+        selected = (index.between(start, run.end) if index is not None else
+                    ((ref, event) for ref, event in events.items() if start < event[0] <= run.end))
+        for ref, (t, available, ingested, missing, other) in selected:
             visible = available or (ingested if c.estimate else None)
             if other:
                 group = "other"

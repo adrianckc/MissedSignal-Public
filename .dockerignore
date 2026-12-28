@@ -52,8 +52,8 @@
 !rules/authentication/revisions.json
 !rules/authentication/suite.json
 !rules_api.py
-!samples/portfolio/MissedSignal-v10-interview-en.pdf
-!samples/portfolio/MissedSignal-v10-interview-zh-HK.pdf
+!samples/portfolio/MissedSignal-v1.0.1-interview-en.pdf
+!samples/portfolio/MissedSignal-v1.0.1-interview-zh-HK.pdf
 !showcase.py
 !sigma_rules.py
 !stage_exchange.py

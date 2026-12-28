@@ -14,6 +14,7 @@ from trend_demo import demo_history
 from trend_report import monthly_report
 from trends import Review, evaluate as review_trends
 from interview import interview_html
+from engine import RELEASE
 
 
 def main():
@@ -29,14 +30,14 @@ def main():
     for lang in ("en","zh-HK"):
         options = Options(language=lang,zone="HKT")
         layer = navigator_layer(coverage,lang)
-        (out/f"MissedSignal-v10-layer-{lang}.json").write_text(
+        (out/f"MissedSignal-v{RELEASE}-layer-{lang}.json").write_text(
             json.dumps(layer,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
         for name,doc in [("case",html_report(report,options,synthetic=True)),
                          ("coverage",coverage_html(coverage,options,synthetic=True)),
                          ("rules",change_report(package,result,options,synthetic=True)),
                          ("trends",monthly_report(trends,options)),
                          ("interview",interview_html(lang))]:
-            path = out / f"MissedSignal-v10-{name}-{lang}"
+            path = out / f"MissedSignal-v{RELEASE}-{name}-{lang}"
             path.with_suffix(".html").write_text(doc,encoding="utf8")
             path.with_suffix(".pdf").write_bytes(pdf_report(doc))
             print(path.name, "ready")
