@@ -6,7 +6,7 @@ v1.0.2 升級 FastAPI 0.135.4 及 Starlette 1.11.2，處理已報告的依賴漏
 
 v1.0.1 對較大型的重播工作採用時間索引，小型工作保留直接掃描。原有證據判定及資料上限不變，毋須 Rust。新版離線面試套件及 PDF 已更新；較早的截圖與報告保留作歷史示例。詳見[引擎、驗證及回退](docs/INDEXED_REPLAY.md)。
 
-獨立可選本機 MCP mcp-v1.0.0 與偵測覆核 Skill 使用目前 v1.1.0 引擎（原為 v1.0.1），預設只接受合成案例，不連接真實 SIEM 或部署規則。[安裝及使用範圍](docs/MCP.md)。MCP 依賴與網頁應用程式分開。
+本版 checkout 的可選本機 MCP 與偵測覆核 Skill 使用 v1.1.0 引擎，預設只接受合成案例，不連接真實 SIEM 或部署規則。獨立 mcp-v1.0.0 正式標籤仍固定使用 v1.0.1 引擎，本次不重新發佈該標籤。[安裝及使用範圍](docs/MCP.md)。MCP 依賴與網頁應用程式分開。
 
 [English overview](README.md) · [English technical guide](docs/TECHNICAL.md) · [八個工具的示範及截圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
