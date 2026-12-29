@@ -41,7 +41,7 @@
 !report.css
 !reporting.py
 !requirements-pdf.txt
-!requirements.txt
+!requirements-runtime.txt
 !rule_checks.py
 !rule_report.css
 !rule_report.py
@@ -52,8 +52,8 @@
 !rules/authentication/revisions.json
 !rules/authentication/suite.json
 !rules_api.py
-!samples/portfolio/MissedSignal-v1.0.1-interview-en.pdf
-!samples/portfolio/MissedSignal-v1.0.1-interview-zh-HK.pdf
+!samples/portfolio/MissedSignal-v1.0.2-interview-en.pdf
+!samples/portfolio/MissedSignal-v1.0.2-interview-zh-HK.pdf
 !showcase.py
 !sigma_rules.py
 !stage_exchange.py

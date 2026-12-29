@@ -1,8 +1,10 @@
-# MissedSignal v1.0.1 · 漏報排查
+# MissedSignal v1.0.2 · 漏報排查
+
+v1.0.2 升級 FastAPI 0.135.4 及 Starlette 1.11.2，處理已報告的依賴漏洞；原有重播及本機防護維持不變。詳見[依賴安全維護及驗證](docs/DEPENDENCY_SECURITY.md)。
 
 v1.0.1 對較大型的重播工作採用時間索引，小型工作保留直接掃描。原有證據判定及資料上限不變，毋須 Rust。新版離線面試套件及 PDF 已更新；較早的截圖與報告保留作歷史示例。詳見[引擎、驗證及回退](docs/INDEXED_REPLAY.md)。
 
-獨立可選本機 MCP mcp-v1.0.0 與偵測覆核 Skill 使用原有 v1.0.1 引擎，預設只接受合成案例，不連接真實 SIEM 或部署規則。[安裝及使用範圍](docs/MCP.md)。原有應用程式、CLI 及 Docker 不變。
+獨立可選本機 MCP mcp-v1.0.0 與偵測覆核 Skill 使用目前 v1.0.2 引擎（原為 v1.0.1），預設只接受合成案例，不連接真實 SIEM 或部署規則。[安裝及使用範圍](docs/MCP.md)。MCP 依賴與網頁應用程式分開。
 
 [English overview](README.md) · [English technical guide](docs/TECHNICAL.md) · [八個工具的示範及截圖](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md)
 
@@ -42,7 +44,7 @@ docker compose up --build --wait --wait-timeout 120
 在這個目錄建立並啟用 Python 3.12 虛擬環境。第二行會輸出 JSON 分析結果，第三行會啟動網頁。按 Ctrl+C 停止服務。
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-runtime.txt
 python app.py "examples/01 Late arrival.json"
 python app.py
 ```
@@ -65,11 +67,12 @@ python app.py
 
 ## 如何驗證
 
-安裝 `requirements.txt` 所列的 Python 套件後，保持預設 Compose 服務運行，在原始碼目錄執行 `python doctor.py --port 8765 --require-ai-off --pdf`。這項測試會核實服務狀態、模擬資料重播、預設關閉 AI，以及中英文 HTML 和 PDF 輸出。
+安裝 `requirements-runtime.txt` 所列的 Python 套件後，保持預設 Compose 服務運行，在原始碼目錄執行 `python doctor.py --port 8765 --require-ai-off --pdf`。這項測試會核實服務狀態、模擬資料重播、預設關閉 AI，以及中英文 HTML 和 PDF 輸出。
 
 開發測試使用 Python 3.12 及 Node.js 22。Linux 可能需要另裝 Chromium 的系統套件。Windows 的瀏覽器測試會使用 Microsoft Edge。
 
 ```sh
+python -m pip install -r requirements.txt
 python -m unittest -v
 python benchmark.py --check
 python rulebook.py check --require-approved

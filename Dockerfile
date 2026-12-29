@@ -4,7 +4,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers
 WORKDIR /app
 
-COPY requirements.txt requirements-pdf.txt ./
+COPY requirements-runtime.txt requirements-pdf.txt ./
 RUN python -m pip install --no-cache-dir --disable-pip-version-check -r requirements-pdf.txt \
     && python -m playwright install --with-deps --only-shell chromium \
     && apt-get install -y --no-install-recommends fonts-noto-cjk \
@@ -12,7 +12,7 @@ RUN python -m pip install --no-cache-dir --disable-pip-version-check -r requirem
     && chmod -R a+rX /opt/pw-browsers
 
 LABEL org.opencontainers.image.title="MissedSignal" \
-      org.opencontainers.image.version="1.0.1" \
+      org.opencontainers.image.version="1.0.2" \
       org.opencontainers.image.authors="Adrian Choy (@adrianckc)" \
       org.opencontainers.image.licenses="PolyForm-Noncommercial-1.0.0" \
       org.opencontainers.image.source="https://github.com/adrianckc/MissedSignal-Public"

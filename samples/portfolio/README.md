@@ -1,6 +1,6 @@
-# MissedSignal v1.0.1 · Interview kit
+# MissedSignal v1.0.2 · Interview kit
 
-[Download the offline ZIP](MissedSignal-v1.0.1-interview.zip) · [English speaking notes](MissedSignal-v1.0.1-interview-en.pdf) · [香港繁體中文講稿](MissedSignal-v1.0.1-interview-zh-HK.pdf) · [Docker guide](../../DEPLOYMENT.md)
+[Download the offline ZIP](MissedSignal-v1.0.2-interview.zip) · [English speaking notes](MissedSignal-v1.0.2-interview-en.pdf) · [香港繁體中文講稿](MissedSignal-v1.0.2-interview-zh-HK.pdf) · [Docker guide](../../DEPLOYMENT.md)
 
 Extract the entire archive and open `index.html` in a current desktop browser. Keep `briefs/en.pdf` or `briefs/zh-HK.pdf` handy for a screen share without JavaScript. **Speaking notes** opens a printable page from the extracted kit. The hosted [demo](http://127.0.0.1:8765/demo) offers a PDF download. Both versions use the same synthetic replay data. The offline kit has no import, model or server dependency.
 
@@ -47,12 +47,13 @@ npm run build
 python report_demo.py
 ```
 
-Inspect all three pages of each `output/pdf/MissedSignal-v1.0.1-interview-*.pdf` alongside the matching HTML. Copy only those two reviewed synthetic PDFs to `samples/portfolio/`. Chromium versions and fonts can affect pagination. Then rebuild and verify.
+Inspect all three pages of each `output/pdf/MissedSignal-v1.0.2-interview-*.pdf` alongside the matching HTML. Copy only those two reviewed synthetic PDFs to `samples/portfolio/`. Chromium versions and fonts can affect pagination. Then rebuild and verify.
 
 ```sh
 python portfolio.py build
 python portfolio.py check
 python doctor.py
+python -m pip install -r requirements.txt
 python -m unittest -q
 python rulebook.py check --require-approved
 python benchmark.py --check
@@ -61,9 +62,13 @@ python smoke.py
 
 The builder uses an explicit file list and normalized text. The verifier checks filenames, sizes, regular-file modes and contents against the checkout, including a SHA-256 manifest inside the ZIP. After extraction, `sha256sum -c SHA256SUMS` checks the files on Linux. Use a trusted copy of the repository to establish provenance. The manifest is unsigned. The browser test exercises the ZIP with networking disabled and access to local storage blocked.
 
+## What's new in v1.0.2
+
+The portable interview kit and PDF briefs identify v1.0.2; web dependency security maintenance leaves replay and scenario outcomes unchanged. See [dependency security](../../docs/DEPENDENCY_SECURITY.md).
+
 ## What's new in v1.0.1
 
-The interpreter kit and PDF briefs now identify v1.0.1. See [indexed replay](../../docs/INDEXED_REPLAY.md); earlier illustrations and v1.0.0 files remain historical examples.
+The interview kit and PDF briefs introduced v1.0.1 labels. See [indexed replay](../../docs/INDEXED_REPLAY.md); earlier illustrations and v1.0.0 files remain historical examples.
 
 ## What's new in v1.0
 

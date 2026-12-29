@@ -14,12 +14,21 @@ from showcase import demo_case
 HEADERS = {"X-Local-Review": "1"}
 
 
+def _successful(response):
+    # The runtime uses HTTPX; newer Starlette TestClient uses HTTPX2 and
+    # its HTTPStatusError is a different class. A non-2xx response is a
+    # failed probe regardless of the client, including redirects.
+    if not 200 <= response.status_code < 300:
+        raise ValueError("Unsuccessful HTTP probe")
+    return response
+
+
 def online(client, pdf=False, require_ai_off=False):
     def live():
-        return client.get("/health/live").raise_for_status().json() == dict(status="live", release=RELEASE)
+        return _successful(client.get("/health/live")).json() == dict(status="live", release=RELEASE)
 
     def ready():
-        reply = client.get("/health/ready").raise_for_status().json()
+        reply = _successful(client.get("/health/ready")).json()
         return (
             reply["status"] == "ready"
             and reply["release"] == RELEASE
@@ -27,12 +36,12 @@ def online(client, pdf=False, require_ai_off=False):
         )
 
     def replay(p):
-        reply = client.post("/analyze", json=demo_case(p), headers=HEADERS).raise_for_status().json()
+        reply = _successful(client.post("/analyze", json=demo_case(p), headers=HEADERS)).json()
         return reply["profile"] == p and valid_replay(reply)
 
     def export(lang, kind):
         payload = dict(case=demo_case("sentinel"), options=dict(language=lang, masked=True))
-        reply = client.post("/reports/" + kind, json=payload, headers=HEADERS).raise_for_status()
+        reply = _successful(client.post("/reports/" + kind, json=payload, headers=HEADERS))
         if reply.headers.get("X-Report-AI") != "off":
             return False
         if kind == "pdf":
@@ -43,15 +52,15 @@ def online(client, pdf=False, require_ai_off=False):
         "live": live,
         "ready": ready,
         "local_guard": lambda: client.post("/analyze", json={}).status_code == 403,
-        "demo": lambda: 'id="exercise"' in client.get("/demo").raise_for_status().text,
+        "demo": lambda: 'id="exercise"' in _successful(client.get("/demo")).text,
     }
     if require_ai_off:
-        probes["ai_off"] = lambda: client.get("/examples").raise_for_status().json()["ai"] is False
+        probes["ai_off"] = lambda: _successful(client.get("/examples")).json()["ai"] is False
     for profile in PROFILES_ORDER:
         probes["replay/" + profile] = lambda p=profile: replay(p)
     for language in BRIEFS:
         probes["brief/" + language] = lambda lang=language: is_pdf(
-            client.get(f"/briefs/{lang}.pdf").raise_for_status().content
+            _successful(client.get(f"/briefs/{lang}.pdf")).content
         )
         probes["html/" + language] = lambda lang=language: export(lang, "html")
         if pdf:

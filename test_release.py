@@ -110,17 +110,21 @@ class Readiness(TestCase):
             self.assertEqual(failures, {"pdf/en", "pdf/zh-HK"})
 
     def test_doctor_does_not_send_input_to_an_unrecognized_process(self):
-        requests = []
+        # A redirect, client error, or server error must all stop the doctor
+        # before case data is sent. Runtime HTTPX does not follow redirects.
+        for status in (302, 403, 503):
+            with self.subTest(status=status):
+                requests = []
 
-        def respond(request):
-            requests.append(request)
-            return httpx.Response(302, headers={"location": "https://example.invalid/"})
+                def respond(request):
+                    requests.append(request)
+                    return httpx.Response(status, headers={"location": "https://example.invalid/"})
 
-        with httpx.Client(
-            base_url="http://127.0.0.1:8765", transport=httpx.MockTransport(respond)
-        ) as client:
-            self.assertEqual(online(client, pdf=True), {"live": False})
-        self.assertEqual([r.url.path for r in requests], ["/health/live"])
+                with httpx.Client(
+                    base_url="http://127.0.0.1:8765", transport=httpx.MockTransport(respond)
+                ) as client:
+                    self.assertEqual(online(client, pdf=True), {"live": False})
+                self.assertEqual([r.url.path for r in requests], ["/health/live"])
 
     def test_cli_nonzero_on_failure_and_bad_arguments(self):
         with redirect_stdout(StringIO()) as output, patch("doctor.checks", return_value={"replay": False}):

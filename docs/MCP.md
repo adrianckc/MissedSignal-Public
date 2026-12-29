@@ -1,12 +1,11 @@
 # MissedSignal local MCP + detection-review Skill
 
 The optional adapter release **mcp-v1.0.0** wraps the existing deterministic
-**MissedSignal engine v1.0.1** (schema version 1). It is trusted-local,
+**MissedSignal engine v1.0.2** (originally v1.0.1; schema version 1). It is trusted-local,
 read-only, stdio-only and supports the 17 public synthetic examples by default.
 It does not run a model, contact a SIEM, query live data, load arbitrary files,
 make network requests, execute arbitrary commands, create tickets, deploy rules
-or grant operational approval. The original UI, CLI, Docker and default runtime
-requirements remain unchanged. PolyForm Noncommercial 1.0.0, NOTICE and separate
+or grant operational approval. The adapter remains independent of the UI, CLI, Docker and web runtime. PolyForm Noncommercial 1.0.0, NOTICE and separate
 third-party terms remain in force.
 
 ## Install separately
@@ -25,8 +24,7 @@ dependency source. The optional profile pins Pydantic and PyYAML to the
 existing engine versions plus official MCP SDK 1.30.0; never install it into
 the web application's environment. The web app's FastAPI and HTTP-server
 dependencies are not required by, or audited as part of, this MCP-only profile.
-The default application still uses `requirements.txt`. No app dependency
-security fixes are implied by this adapter release.
+The current application uses `requirements-runtime.txt` and has separate [web dependency maintenance](DEPENDENCY_SECURITY.md). The adapter SDK, protocol and optional requirements remain unchanged.
 
 ### Project-scoped local Codex configuration
 
@@ -119,7 +117,7 @@ browser/PDF and Docker isolation. The optional MCP CI audits its own resolved
 dependencies, not the separate web application environment.
 
 To remove the integration, disable/remove only the MCP registration in your
-client and stop its server. The core app/CLI/Docker and v1.0.1 interview archive
+client and stop its server. The core app/CLI/Docker and versioned interview archives
 retain their original instructions and behavior.
 
 ## 香港繁體中文摘要

@@ -4,6 +4,7 @@ Run from the repository root with the application requirements installed. The CL
 
 ```sh
 python benchmark.py --check
+python -m pip install -r requirements.txt
 python -m unittest -v
 ```
 

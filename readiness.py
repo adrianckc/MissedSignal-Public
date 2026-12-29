@@ -9,7 +9,7 @@ from rulebook import load_package
 from showcase import demo_case
 
 ROOT = Path(__file__).resolve().parent
-BRIEFS = {lang: f"samples/portfolio/MissedSignal-v1.0.1-interview-{lang}.pdf" for lang in ("en", "zh-HK")}
+BRIEFS = {lang: f"samples/portfolio/MissedSignal-v1.0.2-interview-{lang}.pdf" for lang in ("en", "zh-HK")}
 
 
 def valid_replay(report):

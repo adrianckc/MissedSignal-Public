@@ -39,7 +39,7 @@ For a port conflict, set `MISSEDSIGNAL_PORT` to a free local port before startin
 Use a Python 3.12 virtual environment in the checkout. Activate it before the following commands. The second command prints the findings as JSON. The third starts the browser workspace. Stop it with Ctrl+C.
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-runtime.txt
 python app.py "examples/01 Late arrival.json"
 python app.py
 ```
@@ -53,6 +53,7 @@ With the default Compose service running and the Python requirements installed, 
 For a full development check, use Python 3.12 and Node.js 22. On Linux, install Chromium's system dependencies as needed. On Windows the existing browser tests select Microsoft Edge. The following steps run from the checkout.
 
 ```sh
+python -m pip install -r requirements.txt
 python -m unittest -v
 python benchmark.py --check
 python rulebook.py check --require-approved

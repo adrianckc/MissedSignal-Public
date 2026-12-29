@@ -14,7 +14,7 @@ reports retain schema version 1, with only the release label changing.
 
 ## Regression evidence
 
-Run `python -m unittest -v` and `python benchmark.py --check`.
+Install the source checkout's development/test profile (`requirements.txt`), then run `python -m unittest -v` and `python benchmark.py --check`.
 `test_indexed_replay.py` verifies canonical full-report SHA-256 digests frozen
 before the implementation changed, from v1.0.0 source commit
 `66c1c3e1adf6fa12ba3c4c114dfd33eacad7ed80`, excluding only the release label.

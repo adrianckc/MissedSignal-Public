@@ -1,0 +1,148 @@
+{
+  "date_hkt": "2026-12-29",
+  "baseline_commit": "8387d923981aa879f8e5fae116615e2e3409612f",
+  "candidate_app_release": "1.0.2",
+  "platform": "Windows, Python 3.14.0",
+  "audit": "pip-audit 2.10.1 --strict --disable-pip --no-deps, actual resolved packages; advisory database at audit time",
+  "manifests": {
+    "requirements.txt": {
+      "baseline_normalized_sha256": "65eaa0b3647d8e08f5cb0c3cf45e6a0f3ae73dd1c997ae6e36eebaeefa8d9379",
+      "candidate_normalized_sha256": "3eb0c761a261ba5b8482ac0742bf6aef34662306f4c84e8c53317c3f07f3b1bf"
+    },
+    "requirements-pdf.txt": {
+      "baseline_normalized_sha256": "4a29985d83896c29c9eb9af9b070635fce193252d627dd5ca739088db7b51600",
+      "candidate_normalized_sha256": "60fbd12d10724f32d93e216c34ccad35f04e6d527613e8bebd2231cbff367224"
+    },
+    "requirements-mcp.txt": {
+      "baseline_normalized_sha256": "60cef4a62e96113a9dda6444a529a1ba5dd2d626573e9934fd630efa02d5a783",
+      "candidate_normalized_sha256": "60cef4a62e96113a9dda6444a529a1ba5dd2d626573e9934fd630efa02d5a783"
+    },
+    "Dockerfile": {
+      "baseline_normalized_sha256": "b5b6272b03017066516ac34687c82feff090ba275ecec0d6545278a2841fc3fa",
+      "candidate_normalized_sha256": "4b5248495d580e9e22d385c10d399f8c221261356fb370cc93efde1f00ecd4dc"
+    },
+    "requirements-runtime.txt": {
+      "candidate_normalized_sha256": "c78968acf96adcade987d723fade56f09cdf0fd2a2cfd82fa5e89f474106c97a"
+    }
+  },
+  "profiles": {
+    "baseline_runtime_pdf": {
+      "normalized_freeze_sha256": "219a1698271df4ea346259b86f2eaa4f41b4062a7037660fbceb90525c13b645",
+      "packages": [
+        "annotated-doc==0.0.7",
+        "annotated-types==0.9.0",
+        "anyio==4.16.0",
+        "certifi==2026.11.20",
+        "click==8.5.1",
+        "fastapi==0.128.8",
+        "greenlet==3.5.6",
+        "h11==0.16.0",
+        "httpcore==1.0.9",
+        "httpx==0.28.1",
+        "idna==3.22",
+        "playwright==1.60.0",
+        "pydantic==2.12.5",
+        "pydantic_core==2.41.5",
+        "pyee==13.0.1",
+        "PyYAML==6.0.3",
+        "starlette==0.52.1",
+        "typing-inspection==0.4.5",
+        "typing_extensions==4.16.0",
+        "uvicorn==0.40.0"
+      ],
+      "findings": [
+        {
+          "package": "starlette",
+          "version": "0.52.1",
+          "ids": [
+            "PYSEC-2026-161",
+            "PYSEC-2026-2280",
+            "PYSEC-2026-2281",
+            "PYSEC-2026-248",
+            "PYSEC-2026-249"
+          ],
+          "rows": 10
+        }
+      ]
+    },
+    "candidate_runtime_pdf": {
+      "normalized_freeze_sha256": "f9c56c16c1b0059e97ea97263d8d4071d244fbaa6045851210e1bf68e5848366",
+      "packages": [
+        "annotated-doc==0.0.7",
+        "annotated-types==0.9.0",
+        "anyio==4.16.0",
+        "certifi==2026.11.20",
+        "click==8.5.1",
+        "fastapi==0.135.4",
+        "greenlet==3.5.6",
+        "h11==0.16.0",
+        "httpcore==1.0.9",
+        "httpx==0.28.1",
+        "idna==3.22",
+        "playwright==1.60.0",
+        "pydantic==2.12.5",
+        "pydantic_core==2.41.5",
+        "pyee==13.0.1",
+        "PyYAML==6.0.3",
+        "starlette==1.11.2",
+        "typing-inspection==0.4.5",
+        "typing_extensions==4.16.0",
+        "uvicorn==0.40.0"
+      ],
+      "findings": []
+    },
+    "candidate_test_pdf": {
+      "normalized_freeze_sha256": "72701d92bce4b6887be5483a4f4c686a00aa34bb4ec81a2240ee97640358cae3",
+      "packages": [
+        "annotated-doc==0.0.7",
+        "annotated-types==0.9.0",
+        "anyio==4.16.0",
+        "certifi==2026.11.20",
+        "click==8.5.1",
+        "fastapi==0.135.4",
+        "greenlet==3.5.6",
+        "h11==0.16.0",
+        "httpcore==1.0.9",
+        "httpcore2==2.18.2",
+        "httpx==0.28.1",
+        "httpx2==2.18.2",
+        "idna==3.22",
+        "playwright==1.60.0",
+        "pydantic==2.12.5",
+        "pydantic_core==2.41.5",
+        "pyee==13.0.1",
+        "PyYAML==6.0.3",
+        "starlette==1.11.2",
+        "truststore==0.10.5",
+        "typing-inspection==0.4.5",
+        "typing_extensions==4.16.0",
+        "uvicorn==0.40.0"
+      ],
+      "findings": []
+    }
+  },
+  "runtime_pdf_version_delta": {
+    "fastapi": [
+      "0.128.8",
+      "0.135.4"
+    ],
+    "starlette": [
+      "0.52.1",
+      "1.11.2"
+    ]
+  },
+  "test_pdf_extra_delta": {
+    "httpcore2": [
+      null,
+      "2.18.2"
+    ],
+    "httpx2": [
+      null,
+      "2.18.2"
+    ],
+    "truststore": [
+      null,
+      "0.10.5"
+    ]
+  }
+}
