@@ -55,6 +55,8 @@ The standalone `POST /workflow/stage` accepts the original case JSON as a `docum
 
 ## Optional local MCP and detection-review Skill
 
+**Optional event-driven lab:** [SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md) accepts signed, fixed synthetic events for the pinned standalone MissedSignal engine via a shared local-only HTTP gateway, with persistent deduplication, bounded queue/retries and human review. It is a separate optional capability, not a live integration or operational approval; existing app/CLI/MCP behavior remains unchanged.
+
 The optional mcp-v1.0.0 adapter wraps the current v1.0.2 engine (originally v1.0.1), supports only fixed synthetic examples by default and never queries a live SIEM or deploys rules. [Setup, boundaries, tool contract and repository-scoped Skill](docs/MCP.md). The MCP-only dependency profile is independent of the web app.
 
 ## v1.0.2 · Web dependency security maintenance
