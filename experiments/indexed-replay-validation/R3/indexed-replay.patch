@@ -1,0 +1,57 @@
+diff --git a/engine.py b/engine.py
+--- a/engine.py
++++ b/engine.py
+@@ -1,4 +1,5 @@
+ """Evidence-bounded replay of one scoped, scheduled count rule."""
++import os
+ from bisect import bisect_right
+ from collections import Counter
+ from adapters import read_export, read_runs
+@@ -254,6 +255,10 @@
+     return stages
+ 
+ 
++# Startup setting only. "scan" and unknown values disable indexing.
++_REPLAY_MODE = os.getenv("MISSEDSIGNAL_REPLAY", "current")
++
++
+ class _WindowIndex:
+     """Sorted event-time index, returning candidates in original evidence order.
+ 
+@@ -277,7 +282,11 @@
+     # Short or single-run replays keep the inexpensive direct scan. For larger
+     # workloads index event time only; the original eligibility and verdict
+     # calculations below are shared. Existing validated pair caps still apply.
+-    index = _WindowIndex(events) if len(c.runs) > 1 and len(events) * len(c.runs) > 1000 else None
++    eligible = len(c.runs) > 1 and len(events) * len(c.runs) > 1000
++    use_index = eligible and (_REPLAY_MODE == "current" or
++                              (_REPLAY_MODE == "guarded" and len(c.runs) >= 6
++                               and 32 <= len(events) <= 16_384))
++    index = _WindowIndex(events) if use_index else None
+     results = []
+     for run in c.runs:
+         start = run.end - timedelta(minutes=minutes)
+diff --git a/docs/INDEXED_REPLAY.md b/docs/INDEXED_REPLAY.md
+--- a/docs/INDEXED_REPLAY.md
++++ b/docs/INDEXED_REPLAY.md
+@@ -11,6 +11,20 @@
+ visibility, explicit estimate mode, threshold, run status, observed alerts and
+ tickets, diagnostic and trial verdicts retain the original semantics. All
+ reports retain schema version 1, with only the release label changing.
++
++## Optional local replay policy
++
++Set `MISSEDSIGNAL_REPLAY` before starting Python. Restart after changes.
++
++- `current` (default) keeps the selection policy above.
++- `guarded` additionally requires at least 6 runs and 32 to 16,384 normalized
++  events. This also bounds the number of entries in the optional index.
++  These are provisional cutoffs. Few-run sorted cases may lose speed.
++- `scan` or any unrecognized value disables indexing, including trials and
++  related rules. No request can override the policy.
++
++The historical timing table below predates this change. Compare each mode
++with the unmodified engine.
+ 
+ ## Regression evidence
+ 

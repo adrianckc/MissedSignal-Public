@@ -1,0 +1,97 @@
+diff --git a/engine.py b/engine.py
+--- a/engine.py
++++ b/engine.py
+@@ -1,4 +1,6 @@
+ """Evidence-bounded replay of one scoped, scheduled count rule."""
++import os
++from itertools import compress
+ from bisect import bisect_right
+ from collections import Counter
+ from adapters import read_export, read_runs
+@@ -254,6 +256,10 @@
+     return stages
+ 
+ 
++# Read once at startup. Unknown values select the scan fallback.
++_REPLAY_MODE = os.getenv("MISSEDSIGNAL_REPLAY", "current")
++
++
+ class _WindowIndex:
+     """Sorted event-time index, returning candidates in original evidence order.
+ 
+@@ -270,14 +276,49 @@
+         hi = bisect_right(self.times, end)
+         if lo == 0 and hi == len(self.entries):
+             return self.entries
++        if _REPLAY_MODE == "guarded" and hi - lo > len(self.entries) // 2:
++            # Mark the smaller complement, then iterate in original evidence order.
++            keep = bytearray(b"\x01") * len(self.entries)
++            for i in self.order[:lo]:
++                keep[i] = 0
++            for i in self.order[hi:]:
++                keep[i] = 0
++            return compress(self.entries, keep)
+         return (self.entries[i] for i in sorted(self.order[lo:hi]))
++
++
++class _OrderedWindows:
++    """Few runs on already ordered evidence need no sort or ordinal map."""
++    def __init__(self, events, times):
++        self.entries = list(events.items())
++        self.times = times
++
++    def between(self, start, end):
++        return self.entries[bisect_right(self.times, start):bisect_right(self.times, end)]
++
++
++def _choose_index(events, runs):
++    if _REPLAY_MODE == "current":
++        return _WindowIndex(events)
++    if _REPLAY_MODE != "guarded" or not 32 <= len(events) <= 16_384:
++        return None
++    if runs >= 6:
++        return _WindowIndex(events)
++    times = []
++    for event in events.values():
++        t = event[0]
++        if times and t < times[-1]:
++            return None
++        times.append(t)
++    return _OrderedWindows(events, times)
+ 
+ 
+ def replay(c, events, minutes, trial=False):
+     # Short or single-run replays keep the inexpensive direct scan. For larger
+     # workloads index event time only; the original eligibility and verdict
+     # calculations below are shared. Existing validated pair caps still apply.
+-    index = _WindowIndex(events) if len(c.runs) > 1 and len(events) * len(c.runs) > 1000 else None
++    index = (_choose_index(events, len(c.runs))
++             if len(c.runs) > 1 and len(events) * len(c.runs) > 1000 else None)
+     results = []
+     for run in c.runs:
+         start = run.end - timedelta(minutes=minutes)
+diff --git a/docs/INDEXED_REPLAY.md b/docs/INDEXED_REPLAY.md
+--- a/docs/INDEXED_REPLAY.md
++++ b/docs/INDEXED_REPLAY.md
+@@ -11,6 +11,21 @@
+ visibility, explicit estimate mode, threshold, run status, observed alerts and
+ tickets, diagnostic and trial verdicts retain the original semantics. All
+ reports retain schema version 1, with only the release label changing.
++
++## Optional startup policy
++
++Set MISSEDSIGNAL_REPLAY before starting Python, then restart after changes.
++The default current preserves the policy above. scan and unrecognized values
++use the existing linear scan. No request can override this setting.
++
++The experimental guarded option keeps single runs and up to 1,000 pairs on
++the same direct scan. It limits indexes to 32 through 16,384 events. With
++two through five runs, it uses binary search on the evidence only after
++checking the entire event-time sequence is nondecreasing. Any inversion
++selects the direct scan. With more runs it uses the existing index. For
++partial windows containing over half the events, guarded filters the
++original sequence by excluding positions outside the window. Earlier
++Windows timings below predate the experimental policy.
+ 
+ ## Regression evidence
+ 
