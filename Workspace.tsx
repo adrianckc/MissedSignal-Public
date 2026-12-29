@@ -65,6 +65,11 @@ export function Workspace({report:r,time,minutes,estimate,initialRun=0,initialEv
         {!!r.trial.length&&<button aria-pressed={trial} onClick={()=>{setTrial(true);pick(null)}}>Trial · {minutes}m</button>}
       </div>
     </div>
+    <div className="replay-context" data-replay-context aria-live="polite">
+      <div><span className="replay-caption">Selected run</span><span data-mode>{trial?"Trial":"Baseline"} · {index+1} / {runs.length}</span></div>
+      <div><span className="replay-caption">{trial?"Modeled prediction":"Baseline finding"}</span><span className={tone(trial?run.prediction:run.result)}>{(trial?run.prediction:run.result).replaceAll("_"," ")}</span></div>
+      <p data-model-boundary>Predicted matches are not recorded alerts. Trial results never establish delivery.</p>
+    </div>
     <div className="steps">{run.stages.map((s,i)=>
       <button key={s.label} className={tone(s.state)} aria-pressed={active===i}
         onClick={()=>{pick(i);point("")}}>

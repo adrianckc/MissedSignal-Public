@@ -228,6 +228,14 @@ def main():
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 page.goto(f"http://127.0.0.1:{port}")
                 page.locator(".metrics").wait_for()
+                assert "Baseline" in page.locator("[data-mode]").inner_text()
+                page.locator("[data-search-evidence]").fill("EV-01")
+                assert page.locator("[data-evidence-list] tbody tr").count() == 1
+                page.locator("[data-search-evidence]").fill("nonexistent-synthetic-event")
+                assert page.locator("[data-evidence-empty]").is_visible()
+                page.locator("[data-clear-evidence]").click()
+                assert page.locator("[data-evidence-list] tbody tr").count() == 2
+                assert page.evaluate("document.activeElement.id === 'evidence-query'")
                 if args.refresh_previews:
                     page.screenshot(path="preview.png", full_page=True)
                 Path("tmp").mkdir(exist_ok=True)
@@ -251,6 +259,8 @@ def main():
                 page.locator("button.track").nth(1).click()
                 assert "outside window" in page.locator(".eventDetail summary").inner_text()
                 page.get_by_role("button", name="Trial · 10m").click()
+                assert "Trial" in page.locator("[data-mode]").inner_text()
+                assert "not recorded alerts" in page.locator("[data-model-boundary]").inner_text()
                 assert "matched" in page.locator(".eventDetail summary").inner_text()
                 page.get_by_role("button", name="Focus window").click()
                 assert page.locator("button.track").count() == 1

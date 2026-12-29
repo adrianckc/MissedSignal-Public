@@ -1,5 +1,5 @@
 import {Workspace, type Report} from "./Workspace"
-import {useState} from "react"
+import {useState,useRef} from "react"
 import {Diagnostics} from "./Diagnostics"
 export const subtitle="v1.0.2 · Cross-SIEM investigation"
 const hints:Record<string,string>={
@@ -71,6 +71,26 @@ export function Controls({data:d,update}:{data?:Data,update:(v:Data)=>void}){
 export function Results(props:{report:Data,time:(s:string)=>string,data:Data}){
  return <Review key={props.report.input_sha256} {...props}/>
 }
+function EvidenceTable({timeline,source,time}:{timeline:Data[],source:string,time:(s:string)=>string}){
+ const [query,setQuery]=useState("")
+ const input=useRef<HTMLInputElement>(null)
+ const needle=query.trim().toLowerCase()
+ const visible=timeline.filter(x=>!needle||[x.id,...x.missing].some(value=>String(value).toLowerCase().includes(needle)))
+ return <>
+ <h2>Evidence timeline · {source}</h2>
+ <div className="evidence-filter">
+   <label htmlFor="evidence-query">Find evidence by reference or missing field</label>
+   <input id="evidence-query" data-search-evidence ref={input} type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="e.g. EV-01"/>
+   <button data-clear-evidence onClick={()=>{setQuery("");input.current?.focus()}}>Clear</button>
+   <span role="status">{visible.length} / {timeline.length} events</span>
+ </div>
+ <p className="evidence-scroll-hint" id="evidence-scroll-hint">Scroll sideways to see every timestamp and missing field.</p>
+ <div className="scroll" data-evidence-list role="region" aria-label="Evidence timeline" aria-describedby="evidence-scroll-hint" tabIndex={0}><table><thead><tr><th>Ref</th><th>Event</th><th>Ingest / receipt</th><th>Searchable</th><th>Missing fields</th></tr></thead><tbody>
+ {visible.map(x=><tr key={x.id}><td>{x.id}</td><td>{time(x.time)}</td><td>{time(x.ingested)}</td><td>{time(x.available)}</td><td>{x.missing.join(", ")||"—"}</td></tr>)}
+ </tbody></table></div>
+ {!visible.length&&<p data-evidence-empty>{timeline.length?"No matching events. Clear the search to see all evidence.":"No timeline events supplied."}</p>}
+ </>
+}
 function Review({report,time,data:input}:{report:Data,time:(s:string)=>string,data:Data}){
  const [rule,setRule]=useState(0)
  const [target,setTarget]=useState({run:0,event:"",rev:0})
@@ -100,8 +120,5 @@ function Review({report,time,data:input}:{report:Data,time:(s:string)=>string,da
  <h2>Replay comparison</h2>
  <div className="scroll"><table><thead><tr><th>Window</th><th>Predicted matches</th><th>Distinct events</th><th>Repeated event hits</th></tr></thead>
  <tbody>{r.comparison.map((x:Data,i:number)=><tr key={i}><td>{i?"Trial":"Baseline"} · {x.minutes} min</td><td>{x.matches}</td><td>{x.unique_events}</td><td>{x.repeat_event_hits}</td></tr>)}</tbody></table></div>
- <h2>Evidence timeline · {r.source}</h2>
- <div className="scroll"><table><thead><tr><th>Ref</th><th>Event</th><th>Ingest / receipt</th><th>Searchable</th><th>Missing fields</th></tr></thead><tbody>
- {r.timeline.map((x:Data)=><tr key={x.id}><td>{x.id}</td><td>{time(x.time)}</td><td>{time(x.ingested)}</td><td>{time(x.available)}</td><td>{x.missing.join(", ")||"—"}</td></tr>)}
- </tbody></table></div></>
+ <EvidenceTable key={rule} timeline={r.timeline} source={r.source} time={time}/></>
 }
