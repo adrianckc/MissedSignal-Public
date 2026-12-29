@@ -1,6 +1,6 @@
-# Indexed replay policy validation · 2026-12-29
+# Indexed replay policy validation for v1.0.2 · 2026-12-29
 
-**Keep the [existing replay policy](INDEXED_REPLAY.md) in v1.0.2.** Both proposed alternatives preserved report contents and met the memory limits. Both failed repeatable latency checks. The proposed modes remain experimental and are unavailable in this release.
+**The v1.0.2 review recommended keeping the [existing replay policy](INDEXED_REPLAY.md).** This historical evaluation tested [commit 62e0a07](https://github.com/adrianckc/MissedSignal-Public/commit/62e0a0721015140ece2ae9b5a4f163abc98c57c2) with the v1.0.2 engine. Both proposed alternatives preserved report contents and met the memory limits, but both failed repeatable latency checks. Neither mode shipped in v1.0.2. This review did not test v1.1.0.
 
 ## What changed in the experiments
 
