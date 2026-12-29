@@ -1,0 +1,5 @@
+# Optional local stdio integration; install into a separate environment.
+# Same core versions as the app; no FastAPI or web-app dependencies are required here.
+pydantic==2.12.5
+PyYAML==6.0.3
+mcp==1.30.0

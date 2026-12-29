@@ -53,6 +53,10 @@ The standalone `POST /workflow/stage` accepts the original case JSON as a `docum
 
 面試時可先解壓 [離線示範套件](samples/portfolio/MissedSignal-v1.0.1-interview.zip)，開啟 `index.html`，按 **繁體中文**。示範只使用合成資料。切換匯出格式、調整回溯時段，再比較額外延遲 120 秒同 121 秒嘅結果。兩份三頁講稿都放喺 `briefs/`。
 
+## Optional local MCP and detection-review Skill
+
+The optional mcp-v1.0.0 adapter wraps engine v1.0.1, supports only fixed synthetic examples by default and never queries a live SIEM or deploys rules. [Setup, boundaries, tool contract and repository-scoped Skill](docs/MCP.md). The original app, CLI and Docker remain unchanged.
+
 ## v1.0.1 · Indexed Python replay
 
 Larger replay workloads now use a time-window index; small workloads keep the direct scan. Existing evidence semantics and resource caps are unchanged. No Rust dependency. The portable interview kit and its PDFs are refreshed for v1.0.1; earlier screenshots and sample reports are retained as historical examples. See [implementation, verification and rollback](docs/INDEXED_REPLAY.md).

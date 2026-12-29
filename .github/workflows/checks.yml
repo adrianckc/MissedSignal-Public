@@ -30,6 +30,7 @@ jobs:
             BASE_SHA="$(git rev-parse --verify HEAD^ 2>/dev/null || true)"
           fi
           python rulebook.py check --require-approved --base "$BASE_SHA" | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: python -c "import importlib.util as u; assert u.find_spec('mcp') is None"
       - run: python -m unittest -v
       - name: Verify monthly analytics and run the synthetic delay test
         run: |
@@ -73,12 +74,14 @@ jobs:
           test "$(docker compose port app 8765)" = "127.0.0.1:8765"
           docker compose exec -T app python - <<'PY'
           import os
+          import importlib.util
           from pathlib import Path
           assert os.getuid() == 10001
           assert os.statvfs("/app").f_flag & os.ST_RDONLY
           status = dict(line.split(":", 1) for line in Path("/proc/self/status").read_text().splitlines() if ":" in line)
           assert int(status["CapEff"], 16) == 0 and int(status["NoNewPrivs"]) == 1
           assert not os.getenv("SOC_LOCAL_MODEL")
+          assert importlib.util.find_spec("mcp") is None and not Path("mcp_server.py").exists()
           assert not any(Path(name).exists() for name in (".git", ".env", "node_modules", "output", "private", "smoke.py", "test_deployment.py"))
           for name in ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"):
               assert Path(name).is_file() and Path(name).stat().st_size > 0
@@ -104,6 +107,8 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -c "import importlib.util as u; assert u.find_spec('mcp') is None"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -m unittest -v
       - name: Verify benchmark, readiness and interview archive
         run: |
@@ -117,3 +122,41 @@ jobs:
           python -m pip install -r requirements-pdf.txt
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python smoke.py
+
+  optional-mcp:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check optional isolated MCP and real stdio client protocol
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m venv "$RUNNER_TEMP/mcp-runtime"
+          if [[ "$RUNNER_OS" == "Windows" ]]; then
+            mcp_python="$RUNNER_TEMP/mcp-runtime/Scripts/python.exe"
+          else
+            mcp_python="$RUNNER_TEMP/mcp-runtime/bin/python"
+          fi
+          "$mcp_python" -m pip install --only-binary=:all: -r requirements-mcp.txt
+          "$mcp_python" -m pip check
+          "$mcp_python" -c "import importlib.util as u; assert u.find_spec('fastapi') is None"
+          "$mcp_python" -m unittest -v test_mcp_adapter mcp_protocol_test
+          "$mcp_python" -m pip freeze > "$RUNNER_TEMP/mcp-installed.txt"
+      - name: Audit only resolved optional MCP runtime dependencies
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m venv "$RUNNER_TEMP/audit"
+          "$RUNNER_TEMP/audit/bin/python" -m pip install pip-audit==2.10.1
+          "$RUNNER_TEMP/audit/bin/python" -m pip_audit --strict --disable-pip --no-deps -r "$RUNNER_TEMP/mcp-installed.txt"
