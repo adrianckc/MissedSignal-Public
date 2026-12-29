@@ -1,7 +1,7 @@
 import {Workspace, type Report} from "./Workspace"
 import {useState,useRef} from "react"
 import {Diagnostics} from "./Diagnostics"
-export const subtitle="v1.0.2 · Cross-SIEM investigation"
+export const subtitle="v1.1.0 · Cross-SIEM investigation"
 const hints:Record<string,string>={
  qradar:"Ariel events · deviceTime is the source clock. Map startTime explicitly if required. endTime is storage only.",
  sentinel:"Log Analytics tables · choose a table for multi-table responses. Use actual execution times including scheduling delays.",

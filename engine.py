@@ -9,7 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field, AwareDatetime, PrivateAttr, V
 from sigma_rules import Program, compile_rule
 
 NAME = "MissedSignal"
-RELEASE = "1.0.2"
+RELEASE = "1.1.0"
 PORT = 8765
 PROFILES = {
     "generic": ("time", "ingested"),

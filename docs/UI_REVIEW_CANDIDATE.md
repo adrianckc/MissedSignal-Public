@@ -1,6 +1,6 @@
-# Replay UI candidate
+# Replay UI review for v1.1.0
 
-Base: 62e0a0721015140ece2ae9b5a4f163abc98c57c2. Review branch only, no version bump.
+Base: 62e0a0721015140ece2ae9b5a4f163abc98c57c2. Initial review candidate 7ca03398987d430804735a2e4e44b65d4951fb92 was evaluated before the formal v1.1.0 label update.
 
 The detection pipeline keeps the selected run and its baseline/trial distinction visible. A modeled match is not a recorded alert. Evidence search filters display by reference or missing field; the keyboard-focusable horizontal table preserves actual timestamp strings on narrow screens. No change to analysis, event-window semantics, alerts or outputs.
 

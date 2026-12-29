@@ -23,7 +23,7 @@ class ExportTests(unittest.TestCase):
                 self.assertEqual(r["runs"][0]["prediction"], "LATE_ARRIVAL")
                 self.assertEqual(r["trial"][1]["prediction"], "MATCH")
                 self.assertEqual(r["runs"][0]["ticket"], None)
-                self.assertEqual(r["release"], "1.0.2")
+                self.assertEqual(r["release"], "1.1.0")
 
     def test_analysis_does_not_modify_original_evidence(self):
         for c in self.cases:

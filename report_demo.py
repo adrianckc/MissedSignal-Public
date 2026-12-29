@@ -38,8 +38,8 @@ def main():
                          ("trends",monthly_report(trends,options)),
                          ("interview",interview_html(lang))]:
             path = out / f"MissedSignal-v{RELEASE}-{name}-{lang}"
-            path.with_suffix(".html").write_text(doc,encoding="utf8")
-            path.with_suffix(".pdf").write_bytes(pdf_report(doc))
+            Path(str(path) + ".html").write_text(doc,encoding="utf8")
+            Path(str(path) + ".pdf").write_bytes(pdf_report(doc))
             print(path.name, "ready")
 
 

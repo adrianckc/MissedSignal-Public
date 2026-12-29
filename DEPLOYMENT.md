@@ -1,4 +1,4 @@
-# Running MissedSignal v1.0.2 on a trusted workstation
+# Running MissedSignal v1.1.0 on a trusted workstation
 
 Use the [portable interview demo](samples/portfolio/README.md) if you only need to present the synthetic case. The following deployment runs the full investigation workspace, including report generation, without a SIEM account or an AI service.
 

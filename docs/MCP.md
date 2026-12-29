@@ -1,7 +1,7 @@
 # MissedSignal local MCP + detection-review Skill
 
 The optional adapter release **mcp-v1.0.0** wraps the existing deterministic
-**MissedSignal engine v1.0.2** (originally v1.0.1; schema version 1). It is trusted-local,
+**MissedSignal engine v1.1.0** (originally v1.0.1; schema version 1). It is trusted-local,
 read-only, stdio-only and supports the 17 public synthetic examples by default.
 It does not run a model, contact a SIEM, query live data, load arbitrary files,
 make network requests, execute arbitrary commands, create tickets, deploy rules
