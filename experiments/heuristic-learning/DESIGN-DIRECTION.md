@@ -1,0 +1,24 @@
+# Heuristic Learning — shared project design direction
+
+Adopted by Adrian on 2027-01-02 (HKT). Applies to future suitable project designs and iterations, not a requirement to add AI to every feature. This document is the consolidated engineering direction; the individual project READMEs record actual experiment results. This branch is a candidate/documentation reference, not a product release.
+
+## Principle
+Use AI during development to generate hypotheses, discover failure patterns, propose minimal readable heuristics or deterministic code, and select informative experiments. Use verified evidence to decide whether a change is accepted. Prefer a deterministic, local, efficient runtime for security/privacy/operational decisions when it can solve the problem. A model is optional when genuinely needed, not a default runtime requirement. GPU-assisted local development can be useful, but a shipped program should not require the GPU or a paid model merely to execute a fixed rule.
+
+## Default engineering workflow (where applicable)
+1. Define the problem, the target behavior and what would falsify the proposed improvement. Identify threat, safety, privacy, usability, latency and cost constraints.
+2. Record the approved baseline, source version, test conditions and independent truth labels; preserve unknown or missing evidence instead of labeling it clean.
+3. Use development cases to isolate failure modes. Ask AI to suggest simple explainable alternatives, including no change; compare with a simple non-AI baseline.
+4. Freeze independent holdout scenario families, expected outcomes and hashes before evaluating a candidate. Distinguish unique scenarios versus adapter encodings, paired derivatives, synthetic cases and production data. Fix the candidate before the first holdout run. Do not tune thresholds against the holdout.
+5. Run the actual implementation on supported environments. Measure relevant misses, false positives, uncertainty, repeat-event counts, correctness, human effort, runtime, resource use and complexity; prove no source/data mutation or unsafe outcome.
+6. Enforce strict safety and regression gates. A recall gain with a new benign trigger does not warrant promotion. An uncertain or failed gate remains explicit. Keep approved behavior if the candidate fails; document the rejected hypothesis as useful evidence. A new proposal starts with a fresh holdout.
+7. Preserve provenance; test cross-platform behavior, signed/unsigned artifacts, release traceability and rollback where relevant. Human approval or independently measured usability is needed when product claims depend on human judgement. Synthetic or machine-driven UI tests are not human Beta evidence.
+8. Only a candidate with the required gates passed is eligible for human review. Never auto-merge, deploy, publish a release or relax an existing security control. Keep private data local and do not transmit real evidence without permission.
+
+## Project-specific application
+- MissedSignal: replay detection hypotheses using independent case labels, event/receipt/run timing and trusted exercise provenance. Current 12-minute candidate was **rejected** because of one new benign trigger; retain approved R3. [Round-2 evidence gate](round2-evidence/ROUND2-EVIDENCE-GATE.md).
+- BeforeSend: learn from observed false positives and misses to refine offline metadata/privacy hints, not upload customer documents to an LLM. Preserve source, output scope, partial/no-clearance semantics and independent sample evidence. Chinese-label phone improvement, 300 different public originals and paired renamed controls, native Office rendering and synthetic Beta kit are documented in the separate BeforeSend candidate. Human Beta and signing remain independent gates.
+- ClosureLens: derive advisory actions from verified incident facts, distinguish zero observed activity from a contradicted assertion, keep evidence/coverage and citation gates intact. The initial external-guidance 24-case study exposed four action-routing differences, deliberately repaired in local candidate and evaluated on a fresh 16-case holdout. Actual analyst A/B time and judgement require human participants, not synthetic scoring.
+
+## Scope and constraints
+This direction is reusable for future projects, particularly rule-based detection, classification, privacy and triage. Where no reliable truth labels, baseline or meaningful independent holdout can be specified, do not pretend Heuristic Learning is validated. Choose research, a small reversible prototype, or no feature change. Broader model training or generative workflows may still be appropriate when justified by actual evidence, resources and permission. This document does not grant new tool permissions or approval for production deployment, repository merges, releases, or external sharing.

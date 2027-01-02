@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "scenario_family_id": "unique independent family",
+  "classification": "confirmed_incident | confirmed_benign_retry | authorized_exercise | unknown",
+  "label_provenance": {
+    "source": "independent adjudicator or approved lab schedule",
+    "status": "confirmed | unknown",
+    "evidence_reference": "local sanitized receipt, no private source data"
+  },
+  "scope": {
+    "subject": "pseudonymous identity",
+    "start_utc": "ISO8601",
+    "end_utc": "ISO8601"
+  },
+  "evidence_coverage": {
+    "status": "complete | partial | failed | unknown",
+    "source_reference": "local sanitized manifest",
+    "observed_start_utc": "ISO8601",
+    "observed_end_utc": "ISO8601"
+  },
+  "events": [
+    {
+      "id": "pseudonymous",
+      "event_utc": "ISO8601",
+      "ingested_utc": "ISO8601 or null",
+      "available_utc": "ISO8601 or null",
+      "outcome": "success | failure | unknown",
+      "authorization_reference": "separate trusted exercise receipt or null"
+    }
+  ],
+  "runs": [
+    {
+      "scheduled_utc": "ISO8601",
+      "cutoff_utc": "ISO8601",
+      "status": "ok | failed | unknown"
+    }
+  ],
+  "exercise_authorization": {
+    "record_id": "independent receipt or null",
+    "scope_match": "yes | no | unknown",
+    "valid_from_utc": "ISO8601 or null",
+    "expires_utc": "ISO8601 or null",
+    "verified": "yes | no | unknown"
+  },
+  "admission": "Missing labels or timing are unknown; not proof of benign or malicious behavior. No rule promotion without strict regression gates."
+}
