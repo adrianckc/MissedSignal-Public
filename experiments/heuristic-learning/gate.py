@@ -1,5 +1,5 @@
 """Reject candidates with a new false positive, lost correct label, or extra repeats."""
-import json
+import json, sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
@@ -19,6 +19,10 @@ if __name__=="__main__":
     data=json.loads((ROOT/"holdout-results.json").read_text(encoding="utf-8"))
     result=gate(data)
     print(json.dumps(result,indent=2))
-    (ROOT/"gate-result.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
+    target=ROOT/"gate-result.json"
+    if "--verify" in sys.argv[1:]:
+        assert result==json.loads(target.read_text(encoding="utf-8")), "gate result changed"
+    else:
+        target.write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
     # The lab is expected to reject the candidate, not change the production rule.
     assert not result["promote"]

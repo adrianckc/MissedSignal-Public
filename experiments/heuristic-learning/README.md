@@ -22,3 +22,5 @@ python experiments/heuristic-learning/gate.py
 python rulebook.py check --require-approved
 ```
 The generated gate verifies a rejected candidate; it is not approval, deployment, or an independent human reviewer.
+
+CI: `python -m unittest -v test_heuristic_learning` replays all three suites against frozen semantic evidence (ignoring incidental elapsed time) and verifies the recorded rejection without rewriting fixtures or result JSON.

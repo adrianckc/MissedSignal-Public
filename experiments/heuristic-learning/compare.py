@@ -41,5 +41,12 @@ def main():
                 "median_wall_ms":round(median(durations)*1000,2),"rows":rows}
         results[name]=result
         print(name,result["family_counts"],"repeat",result["repeat_event_hits"],"regressions",result["regressed_vs_r3"],"ms",result["median_wall_ms"])
-    (ROOT/f"{split}-results.json").write_text(json.dumps(results,indent=2)+"\n",encoding="utf-8")
+    target=ROOT/f"{split}-results.json"
+    if "--verify" in sys.argv[2:]:
+        expected=read(target)
+        def semantic(data):
+            return {name:{k:v for k,v in row.items() if k!="median_wall_ms"} for name,row in data.items()}
+        assert semantic(results)==semantic(expected), "frozen replay evidence changed"
+    else:
+        target.write_text(json.dumps(results,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__":main()
