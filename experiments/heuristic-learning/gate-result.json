@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "strictly_fewer_misses": true,
+    "no_new_false_positives": false,
+    "no_more_repeats": true,
+    "no_regressions": false,
+    "no_unknown_reclassification": true,
+    "fewer_false_positives_than_naive": true,
+    "no_profile_divergence": true
+  },
+  "promote": false
+}

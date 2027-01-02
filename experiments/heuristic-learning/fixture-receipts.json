@@ -1,0 +1,17 @@
+{
+  "development": {
+    "sha256": "8bd5eb073722a57d1cb4184d58fe114c169746cfb4934477fcd0c4d38f970431",
+    "families": 6,
+    "expected_unknown": [
+      "incomplete-export"
+    ]
+  },
+  "holdout": {
+    "sha256": "fb4cfeecfb82440556ff7464306475155f31f510101e46523c622968e9c66346",
+    "families": 15,
+    "expected_unknown": [
+      "unknown-incomplete",
+      "unknown-approval-evidence"
+    ]
+  }
+}

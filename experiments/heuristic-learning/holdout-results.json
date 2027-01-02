@@ -1,0 +1,5718 @@
+{
+  "approved-r3": {
+    "lookback": 10,
+    "threshold": 3,
+    "group_outcomes": {
+      "rapid-confirmed": [
+        "TP"
+      ],
+      "ten-minute-boundary-confirmed": [
+        "FN"
+      ],
+      "slow-confirmed": [
+        "FN"
+      ],
+      "slow-confirmed-outside": [
+        "FN"
+      ],
+      "rapid-confirmed-repeat": [
+        "TP"
+      ],
+      "slow-confirmed-repeat": [
+        "FN"
+      ],
+      "authorized-test": [
+        "TN"
+      ],
+      "benign-wide-retry": [
+        "TN"
+      ],
+      "benign-border-retry": [
+        "TN"
+      ],
+      "two-normal-failures": [
+        "TN"
+      ],
+      "approved-cluster": [
+        "TN"
+      ],
+      "single-normal-failure": [
+        "TN"
+      ],
+      "unknown-incomplete": [
+        "UNKNOWN"
+      ],
+      "unknown-approval-evidence": [
+        "UNKNOWN"
+      ],
+      "known-ingestion-delay": [
+        "FN"
+      ]
+    },
+    "family_counts": {
+      "TP": 2,
+      "FN": 5,
+      "TN": 6,
+      "UNKNOWN": 2
+    },
+    "profile_counts": {
+      "TP": 24,
+      "FN": 60,
+      "TN": 72,
+      "UNKNOWN": 24
+    },
+    "repeat_event_hits": 36,
+    "regressed_vs_r3": 0,
+    "median_wall_ms": 22.18,
+    "rows": [
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      }
+    ]
+  },
+  "simple-15m": {
+    "lookback": 15,
+    "threshold": 3,
+    "group_outcomes": {
+      "rapid-confirmed": [
+        "TP"
+      ],
+      "ten-minute-boundary-confirmed": [
+        "TP"
+      ],
+      "slow-confirmed": [
+        "TP"
+      ],
+      "slow-confirmed-outside": [
+        "TP"
+      ],
+      "rapid-confirmed-repeat": [
+        "TP"
+      ],
+      "slow-confirmed-repeat": [
+        "TP"
+      ],
+      "authorized-test": [
+        "TN"
+      ],
+      "benign-wide-retry": [
+        "FP"
+      ],
+      "benign-border-retry": [
+        "FP"
+      ],
+      "two-normal-failures": [
+        "TN"
+      ],
+      "approved-cluster": [
+        "TN"
+      ],
+      "single-normal-failure": [
+        "TN"
+      ],
+      "unknown-incomplete": [
+        "UNKNOWN"
+      ],
+      "unknown-approval-evidence": [
+        "UNKNOWN"
+      ],
+      "known-ingestion-delay": [
+        "FN"
+      ]
+    },
+    "family_counts": {
+      "TP": 6,
+      "TN": 4,
+      "FP": 2,
+      "UNKNOWN": 2,
+      "FN": 1
+    },
+    "profile_counts": {
+      "TP": 72,
+      "TN": 48,
+      "FP": 24,
+      "UNKNOWN": 24,
+      "FN": 12
+    },
+    "repeat_event_hits": 72,
+    "regressed_vs_r3": 36,
+    "median_wall_ms": 21.65,
+    "rows": [
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      }
+    ]
+  },
+  "hl-12m": {
+    "lookback": 12,
+    "threshold": 3,
+    "group_outcomes": {
+      "rapid-confirmed": [
+        "TP"
+      ],
+      "ten-minute-boundary-confirmed": [
+        "TP"
+      ],
+      "slow-confirmed": [
+        "TP"
+      ],
+      "slow-confirmed-outside": [
+        "FN"
+      ],
+      "rapid-confirmed-repeat": [
+        "TP"
+      ],
+      "slow-confirmed-repeat": [
+        "TP"
+      ],
+      "authorized-test": [
+        "TN"
+      ],
+      "benign-wide-retry": [
+        "TN"
+      ],
+      "benign-border-retry": [
+        "FP"
+      ],
+      "two-normal-failures": [
+        "TN"
+      ],
+      "approved-cluster": [
+        "TN"
+      ],
+      "single-normal-failure": [
+        "TN"
+      ],
+      "unknown-incomplete": [
+        "UNKNOWN"
+      ],
+      "unknown-approval-evidence": [
+        "UNKNOWN"
+      ],
+      "known-ingestion-delay": [
+        "FN"
+      ]
+    },
+    "family_counts": {
+      "TP": 5,
+      "FN": 2,
+      "TN": 5,
+      "FP": 1,
+      "UNKNOWN": 2
+    },
+    "profile_counts": {
+      "TP": 60,
+      "FN": 24,
+      "TN": 60,
+      "FP": 12,
+      "UNKNOWN": 24
+    },
+    "repeat_event_hits": 36,
+    "regressed_vs_r3": 12,
+    "median_wall_ms": 21.6,
+    "rows": [
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "ten-minute-boundary-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-outside",
+        "outcome": "FN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "rapid-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "MATCH"
+        ],
+        "repeats": 3
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "slow-confirmed-repeat",
+        "outcome": "TP",
+        "predictions": [
+          "MATCH",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "authorized-test",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-wide-retry",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "benign-border-retry",
+        "outcome": "FP",
+        "predictions": [
+          "MATCH"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "two-normal-failures",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "approved-cluster",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD",
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "benign",
+        "case_id": "single-normal-failure",
+        "outcome": "TN",
+        "predictions": [
+          "BELOW_THRESHOLD"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-incomplete",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "unknown-approval-evidence",
+        "outcome": "UNKNOWN",
+        "predictions": [
+          "INSUFFICIENT_EVIDENCE"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "qradar",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sentinel",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "splunk",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "elastic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "opensearch",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "wazuh",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "chronicle",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "arcsight",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "graylog",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "sumo",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "generic",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      },
+      {
+        "profile": "custom",
+        "label": "incident",
+        "case_id": "known-ingestion-delay",
+        "outcome": "FN",
+        "predictions": [
+          "LATE_ARRIVAL"
+        ],
+        "repeats": 0
+      }
+    ]
+  }
+}

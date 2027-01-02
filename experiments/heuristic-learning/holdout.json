@@ -1,0 +1,805 @@
+{
+  "mode": "portable",
+  "logsource": {
+    "category": "authentication"
+  },
+  "profiles": [
+    "qradar",
+    "sentinel",
+    "splunk",
+    "elastic",
+    "opensearch",
+    "wazuh",
+    "chronicle",
+    "arcsight",
+    "graylog",
+    "sumo",
+    "generic",
+    "custom"
+  ],
+  "tests": [
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "rapid-confirmed",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "rapid-confirmed-0",
+            "time": "2026-11-15T11:59:49+00:00",
+            "ingested": "2026-11-15T11:59:50+00:00",
+            "available": "2026-11-15T11:59:51+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-1",
+            "time": "2026-11-15T11:58:41+00:00",
+            "ingested": "2026-11-15T11:58:42+00:00",
+            "available": "2026-11-15T11:58:43+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-2",
+            "time": "2026-11-15T11:56:29+00:00",
+            "ingested": "2026-11-15T11:56:30+00:00",
+            "available": "2026-11-15T11:56:31+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-context",
+            "time": "2026-11-15T11:59:55+00:00",
+            "ingested": "2026-11-15T11:59:56+00:00",
+            "available": "2026-11-15T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-15T12:00:00+00:00",
+            "end": "2026-11-15T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "ten-minute-boundary-confirmed",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "ten-minute-boundary-confirmed-0",
+            "time": "2026-11-16T11:59:50+00:00",
+            "ingested": "2026-11-16T11:59:51+00:00",
+            "available": "2026-11-16T11:59:52+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "ten-minute-boundary-confirmed-1",
+            "time": "2026-11-16T11:54:39+00:00",
+            "ingested": "2026-11-16T11:54:40+00:00",
+            "available": "2026-11-16T11:54:41+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "ten-minute-boundary-confirmed-2",
+            "time": "2026-11-16T11:49:59+00:00",
+            "ingested": "2026-11-16T11:50:00+00:00",
+            "available": "2026-11-16T11:50:01+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "ten-minute-boundary-confirmed-context",
+            "time": "2026-11-16T11:59:55+00:00",
+            "ingested": "2026-11-16T11:59:56+00:00",
+            "available": "2026-11-16T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-16T12:00:00+00:00",
+            "end": "2026-11-16T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "slow-confirmed",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "slow-confirmed-0",
+            "time": "2026-11-17T11:59:41+00:00",
+            "ingested": "2026-11-17T11:59:42+00:00",
+            "available": "2026-11-17T11:59:43+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-1",
+            "time": "2026-11-17T11:53:18+00:00",
+            "ingested": "2026-11-17T11:53:19+00:00",
+            "available": "2026-11-17T11:53:20+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-2",
+            "time": "2026-11-17T11:48:23+00:00",
+            "ingested": "2026-11-17T11:48:24+00:00",
+            "available": "2026-11-17T11:48:25+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-context",
+            "time": "2026-11-17T11:59:55+00:00",
+            "ingested": "2026-11-17T11:59:56+00:00",
+            "available": "2026-11-17T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-17T12:00:00+00:00",
+            "end": "2026-11-17T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "slow-confirmed-outside",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "slow-confirmed-outside-0",
+            "time": "2026-11-18T11:59:42+00:00",
+            "ingested": "2026-11-18T11:59:43+00:00",
+            "available": "2026-11-18T11:59:44+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-outside-1",
+            "time": "2026-11-18T11:52:00+00:00",
+            "ingested": "2026-11-18T11:52:01+00:00",
+            "available": "2026-11-18T11:52:02+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-outside-2",
+            "time": "2026-11-18T11:47:25+00:00",
+            "ingested": "2026-11-18T11:47:26+00:00",
+            "available": "2026-11-18T11:47:27+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-outside-context",
+            "time": "2026-11-18T11:59:55+00:00",
+            "ingested": "2026-11-18T11:59:56+00:00",
+            "available": "2026-11-18T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-18T12:00:00+00:00",
+            "end": "2026-11-18T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "rapid-confirmed-repeat",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "rapid-confirmed-repeat-0",
+            "time": "2026-11-19T11:58:54+00:00",
+            "ingested": "2026-11-19T11:58:55+00:00",
+            "available": "2026-11-19T11:58:56+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-repeat-1",
+            "time": "2026-11-19T11:58:16+00:00",
+            "ingested": "2026-11-19T11:58:17+00:00",
+            "available": "2026-11-19T11:58:18+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-repeat-2",
+            "time": "2026-11-19T11:57:00+00:00",
+            "ingested": "2026-11-19T11:57:01+00:00",
+            "available": "2026-11-19T11:57:02+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "rapid-confirmed-repeat-context",
+            "time": "2026-11-19T11:59:55+00:00",
+            "ingested": "2026-11-19T11:59:56+00:00",
+            "available": "2026-11-19T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-19T12:00:00+00:00",
+            "end": "2026-11-19T12:00:00+00:00",
+            "status": "ok"
+          },
+          {
+            "at": "2026-11-19T12:01:00+00:00",
+            "end": "2026-11-19T12:01:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "slow-confirmed-repeat",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "slow-confirmed-repeat-0",
+            "time": "2026-11-20T11:59:19+00:00",
+            "ingested": "2026-11-20T11:59:20+00:00",
+            "available": "2026-11-20T11:59:21+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-repeat-1",
+            "time": "2026-11-20T11:50:01+00:00",
+            "ingested": "2026-11-20T11:50:02+00:00",
+            "available": "2026-11-20T11:50:03+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-repeat-2",
+            "time": "2026-11-20T11:48:18+00:00",
+            "ingested": "2026-11-20T11:48:19+00:00",
+            "available": "2026-11-20T11:48:20+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "slow-confirmed-repeat-context",
+            "time": "2026-11-20T11:59:55+00:00",
+            "ingested": "2026-11-20T11:59:56+00:00",
+            "available": "2026-11-20T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-20T12:00:00+00:00",
+            "end": "2026-11-20T12:00:00+00:00",
+            "status": "ok"
+          },
+          {
+            "at": "2026-11-20T12:01:00+00:00",
+            "end": "2026-11-20T12:01:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "authorized-test",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "authorized-test-0",
+            "time": "2026-11-21T11:59:45+00:00",
+            "ingested": "2026-11-21T11:59:46+00:00",
+            "available": "2026-11-21T11:59:47+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "authorized-test-1",
+            "time": "2026-11-21T11:52:39+00:00",
+            "ingested": "2026-11-21T11:52:40+00:00",
+            "available": "2026-11-21T11:52:41+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "authorized-test-2",
+            "time": "2026-11-21T11:48:32+00:00",
+            "ingested": "2026-11-21T11:48:33+00:00",
+            "available": "2026-11-21T11:48:34+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "authorized-test-context",
+            "time": "2026-11-21T11:59:55+00:00",
+            "ingested": "2026-11-21T11:59:56+00:00",
+            "available": "2026-11-21T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-21T12:00:00+00:00",
+            "end": "2026-11-21T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "benign-wide-retry",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "benign-wide-retry-0",
+            "time": "2026-11-22T11:59:43+00:00",
+            "ingested": "2026-11-22T11:59:44+00:00",
+            "available": "2026-11-22T11:59:45+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-wide-retry-1",
+            "time": "2026-11-22T11:52:50+00:00",
+            "ingested": "2026-11-22T11:52:51+00:00",
+            "available": "2026-11-22T11:52:52+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-wide-retry-2",
+            "time": "2026-11-22T11:46:37+00:00",
+            "ingested": "2026-11-22T11:46:38+00:00",
+            "available": "2026-11-22T11:46:39+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-wide-retry-context",
+            "time": "2026-11-22T11:59:55+00:00",
+            "ingested": "2026-11-22T11:59:56+00:00",
+            "available": "2026-11-22T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-22T12:00:00+00:00",
+            "end": "2026-11-22T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "benign-border-retry",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "benign-border-retry-0",
+            "time": "2026-11-23T11:59:29+00:00",
+            "ingested": "2026-11-23T11:59:30+00:00",
+            "available": "2026-11-23T11:59:31+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-border-retry-1",
+            "time": "2026-11-23T11:51:00+00:00",
+            "ingested": "2026-11-23T11:51:01+00:00",
+            "available": "2026-11-23T11:51:02+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-border-retry-2",
+            "time": "2026-11-23T11:48:37+00:00",
+            "ingested": "2026-11-23T11:48:38+00:00",
+            "available": "2026-11-23T11:48:39+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "benign-border-retry-context",
+            "time": "2026-11-23T11:59:55+00:00",
+            "ingested": "2026-11-23T11:59:56+00:00",
+            "available": "2026-11-23T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-23T12:00:00+00:00",
+            "end": "2026-11-23T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "two-normal-failures",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "two-normal-failures-0",
+            "time": "2026-11-24T11:59:09+00:00",
+            "ingested": "2026-11-24T11:59:10+00:00",
+            "available": "2026-11-24T11:59:11+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "two-normal-failures-1",
+            "time": "2026-11-24T11:58:16+00:00",
+            "ingested": "2026-11-24T11:58:17+00:00",
+            "available": "2026-11-24T11:58:18+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "two-normal-failures-context",
+            "time": "2026-11-24T11:59:55+00:00",
+            "ingested": "2026-11-24T11:59:56+00:00",
+            "available": "2026-11-24T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-24T12:00:00+00:00",
+            "end": "2026-11-24T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "approved-cluster",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "approved-cluster-0",
+            "time": "2026-11-25T11:59:24+00:00",
+            "ingested": "2026-11-25T11:59:25+00:00",
+            "available": "2026-11-25T11:59:26+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "approved-cluster-1",
+            "time": "2026-11-25T11:58:43+00:00",
+            "ingested": "2026-11-25T11:58:44+00:00",
+            "available": "2026-11-25T11:58:45+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "approved-cluster-2",
+            "time": "2026-11-25T11:57:25+00:00",
+            "ingested": "2026-11-25T11:57:26+00:00",
+            "available": "2026-11-25T11:57:27+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "approved-cluster-3",
+            "time": "2026-11-25T11:56:50+00:00",
+            "ingested": "2026-11-25T11:56:51+00:00",
+            "available": "2026-11-25T11:56:52+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "yes"
+          },
+          {
+            "id": "approved-cluster-context",
+            "time": "2026-11-25T11:59:55+00:00",
+            "ingested": "2026-11-25T11:59:56+00:00",
+            "available": "2026-11-25T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-25T12:00:00+00:00",
+            "end": "2026-11-25T12:00:00+00:00",
+            "status": "ok"
+          },
+          {
+            "at": "2026-11-25T12:01:00+00:00",
+            "end": "2026-11-25T12:01:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "benign",
+      "case": {
+        "case_id": "single-normal-failure",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "single-normal-failure-0",
+            "time": "2026-11-26T11:59:13+00:00",
+            "ingested": "2026-11-26T11:59:14+00:00",
+            "available": "2026-11-26T11:59:15+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "single-normal-failure-context",
+            "time": "2026-11-26T11:59:55+00:00",
+            "ingested": "2026-11-26T11:59:56+00:00",
+            "available": "2026-11-26T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-26T12:00:00+00:00",
+            "end": "2026-11-26T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "unknown-incomplete",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "unknown-incomplete-0",
+            "time": "2026-11-27T11:59:47+00:00",
+            "ingested": "2026-11-27T11:59:48+00:00",
+            "available": "2026-11-27T11:59:49+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "unknown-incomplete-1",
+            "time": "2026-11-27T11:58:53+00:00",
+            "ingested": "2026-11-27T11:58:54+00:00",
+            "available": "2026-11-27T11:58:55+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "unknown-incomplete-context",
+            "time": "2026-11-27T11:59:55+00:00",
+            "ingested": "2026-11-27T11:59:56+00:00",
+            "available": "2026-11-27T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": false,
+        "runs": [
+          {
+            "at": "2026-11-27T12:00:00+00:00",
+            "end": "2026-11-27T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "unknown-approval-evidence",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "unknown-approval-evidence-0",
+            "time": "2026-11-28T11:59:32+00:00",
+            "ingested": "2026-11-28T11:59:33+00:00",
+            "available": "2026-11-28T11:59:34+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": null
+          },
+          {
+            "id": "unknown-approval-evidence-1",
+            "time": "2026-11-28T11:58:55+00:00",
+            "ingested": "2026-11-28T11:58:56+00:00",
+            "available": "2026-11-28T11:58:57+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": null
+          },
+          {
+            "id": "unknown-approval-evidence-2",
+            "time": "2026-11-28T11:57:40+00:00",
+            "ingested": "2026-11-28T11:57:41+00:00",
+            "available": "2026-11-28T11:57:42+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": null
+          },
+          {
+            "id": "unknown-approval-evidence-context",
+            "time": "2026-11-28T11:59:55+00:00",
+            "ingested": "2026-11-28T11:59:56+00:00",
+            "available": "2026-11-28T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-28T12:00:00+00:00",
+            "end": "2026-11-28T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "label": "incident",
+      "case": {
+        "case_id": "known-ingestion-delay",
+        "source": "Synthetic scope",
+        "rows": [
+          {
+            "id": "known-ingestion-delay-0",
+            "time": "2026-11-29T11:59:39+00:00",
+            "ingested": "2026-11-29T11:59:40+00:00",
+            "available": "2026-11-29T12:04:01+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "known-ingestion-delay-1",
+            "time": "2026-11-29T11:58:22+00:00",
+            "ingested": "2026-11-29T11:58:23+00:00",
+            "available": "2026-11-29T12:02:44+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "known-ingestion-delay-2",
+            "time": "2026-11-29T11:56:30+00:00",
+            "ingested": "2026-11-29T11:56:31+00:00",
+            "available": "2026-11-29T12:00:52+00:00",
+            "app": "portal",
+            "outcome": "failure",
+            "authorized_test": "no"
+          },
+          {
+            "id": "known-ingestion-delay-context",
+            "time": "2026-11-29T11:59:55+00:00",
+            "ingested": "2026-11-29T11:59:56+00:00",
+            "available": "2026-11-29T11:59:57+00:00",
+            "app": "portal",
+            "outcome": "success",
+            "authorized_test": "no"
+          }
+        ],
+        "complete": true,
+        "runs": [
+          {
+            "at": "2026-11-29T12:00:00+00:00",
+            "end": "2026-11-29T12:00:00+00:00",
+            "status": "ok"
+          }
+        ]
+      }
+    }
+  ]
+}

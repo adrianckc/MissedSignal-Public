@@ -1,0 +1,5 @@
+[
+  {"id":"approved-r3","lookback":10,"threshold":3},
+  {"id":"simple-15m","lookback":15,"threshold":3},
+  {"id":"hl-12m","lookback":12,"threshold":3}
+]
